@@ -5,13 +5,16 @@ type: software
 authors:
   - family-names: Gomez
     given-names: Kevin Alexander
-    affiliation: "Khalifa University of Science and Technology"
+    affiliation: "King Fahd University of Petroleum and Minerals"
   - family-names: Koeshidayatullah
     given-names: Ardiansyah
+    affiliation: "King Fahd University of Petroleum and Minerals"
   - family-names: Zoheir
     given-names: Basem
+    affiliation: "King Fahd University of Petroleum and Minerals"
   - family-names: Gamaleldien
     given-names: Hamed
+    affiliation: "Khalifa University of Science and Technology"
 version: 1.0.0
 doi: 10.5281/zenodo.24763800
 date-released: 2026-12-03
