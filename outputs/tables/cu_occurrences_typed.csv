@@ -1,0 +1,1102 @@
+MODS,Eng_Name,Occ_Status,Gitology,Type,Major_Comm,Minor_Comm,Longitude,Latitude,Terrane
+MODS 0741,SHAIB UMM ALAQI(WADI ALAGI),Occurrence,Unclassified,Other / unclassified,Nickel,Chromium; Copper; Gossan,37.83947222,24.30316944,Midyan
+MODS 0342,DULU (DILAN)UMM SURAYHAH-SW(MERETABA),Occurrence,Unclassified,Other / unclassified,Lead,Silver; Copper; Zinc; Barites,37.845,24.305,Midyan
+MODS 0736,SHAIB UMM SHAJARAT-S1(WADI KAMAL;JABAL ASH SHERAT),Prospect,Unclassified,Other / unclassified,Nickel,Chromium; Cobalt; Copper; Gossan,37.78705556,24.33,Midyan
+MODS 0737,SHAIB UMM SHAJARAT-SE(JABAL ASH SHERAT),Prospect,,Other / unclassified,Nickel,Copper; Cobalt; Chromium; Titanium; Gossan,37.79052778,24.33286111,Midyan
+MODS 0732,JABAL AL MISBER-S(JABAL ASH SHERAT),Prospect,Unclassified,Other / unclassified,Nickel,Chromium; Copper; Cobalt; Platinum; Gossan,37.79772222,24.33969444,Midyan
+MODS 0740,SHAIB UMM SHAJARAT-W(JABAL ASH SHERAT),Occurrence,Unclassified,Other / unclassified,Copper,Nickel; Gossan,37.76861111,24.34083333,Midyan
+MODS 0729,JABAL AL MISBER(JABAL MARAGHAH),Occurrence,Unclassified,Other / unclassified,Nickel,Chromium; Cobalt; Copper; Gossan,37.80138889,24.355,Midyan
+MODS 0726,ABAR MAKHZUM-SE(WADI MAHLLAH),Occurrence,Unclassified,Other / unclassified,Copper,Cobalt; Nickel; Chromium; Gossan,37.83638889,24.37944444,Midyan
+MODS 0725,ABAR MAKHZUM-E(WADI KAMAL;WADI MAHALLAH),Prospect,Unclassified,Other / unclassified,Nickel,Copper; Gossan,37.82844444,24.38491667,Midyan
+MODS 0724,ABAR MAKHZUM(WADI MAKHZUM),Occurrence,Unclassified,Other / unclassified,Copper,Nickel; Chromium; Cobalt; Gossan,37.81083333,24.38527778,Midyan
+MODS 3161,"WADI KHUMAL-E(WADI KAMAL,WADI KHUSHERMAH)",Prospect,Unclassified,Other / unclassified,Gossan,Copper,37.83222222,24.40638889,Midyan
+MODS 0713,"WADI KHUMAL(WADI KAMAL,WADI KHUSHERMAH)",Prospect,Bushveld Fe-Ti-V,Other / unclassified,Copper,Titanium; Nickel; Chromium; Cobalt; Gossan,37.81919444,24.40852778,Midyan
+MODS 4953,JIBAL AL MALAS (MAKKAH ROAD),Prospect,Unclassified,Other / unclassified,Gold,Copper,39.55130556,21.36833333,Jiddah
+MODS 0710,BAHRAH (WESTERN BAHRAH GOSSAN),Prospect,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Copper,Silver; Zinc; Gold; Lead,39.55897222,21.39391667,Jiddah
+MODS 3021,WADI MADRAKAH (SW) (WADI FAYIDAH EAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Molybdenum,Copper,39.83333333,21.86666667,Jiddah
+MODS 4930,JABAL ABU DHIYAB (JABAL ABU DHIYAB PROSPECT),Occurrence,Unclassified,Other / unclassified,Copper,,39.58333333,22.30444444,Jiddah
+MODS 1181,JABAL ABU MUSHT (ABU UMM SHUT),Occurrence,Unclassified,Other / unclassified,Gold,Copper; Gossan,39.50569444,22.28894444,Jiddah
+MODS 4934,JABAL ABU MUSHT-NE1 (JIBAL AL HAMRA PROSPECT),Occurrence,Unclassified,Other / unclassified,Copper,Lead; Zinc; Gold; Pyrite,39.53447222,22.30002778,Jiddah
+MODS 3681,JABAL ABU MUSHT-NE2 (ABU UMM SHUT EAST),Prospect,Unclassified,Other / unclassified,Copper,Lead; Zinc; Manganese,39.54472222,22.30861111,Jiddah
+MODS 0410,JABAL SAMRAN,Prospect,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper,39.53327778,22.34427778,Jiddah
+MODS 0676,YOUSUF,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Gold; Silver,39.48577778,22.35411111,Jiddah
+MODS 4944,WADI AL LUSUB (WADI AL LUSUB SOUTH),Occurrence,Volcanic,VMS / volcanogenic,Gossan,Copper; Gold; Quartz,39.55972222,22.32833333,Jiddah
+MODS 4929,JABAL AS SUFRAN (WADI AL BIHAYR PROSPECT),Occurrence,Unclassified,Other / unclassified,Copper,Lead; Zinc; Gold; Pyrite,39.65833333,22.36666667,Jiddah
+MODS 1253,AD DUWWARAH (AD DAWARA),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Zinc,39.71694444,22.39333333,Jiddah
+MODS 4926,WADI SHAJIYAH (WADI SHAJIAH PROSPECT),Occurrence,Volcanic,VMS / volcanogenic,Copper,Lead; Zinc; Silver,39.74583333,22.47472222,Jiddah
+MODS 4925,ABU SULUKH PROSPECT,Occurrence,Volcanic,VMS / volcanogenic,Copper,Zinc,39.74583333,22.47527778,Jiddah
+MODS 4924,WADI ASH SHATBA (WADI AL SHATBAN),Prospect,Volcanic massive sulfide (VMS); Volcanic,VMS / volcanogenic,Copper,Zinc; Gold; Silver; Lead,39.61027778,22.49194444,Jiddah
+MODS 0412,JABAL AL HAMAR (HAMAR),Prospect,Sediment - hosted cu; Volcanic sedimentary,VMS / volcanogenic,Copper,Gold; Zinc; Gossan,39.61541667,22.49313889,Jiddah
+MODS 4928,WADI QIDRA (WADI QIDRA PROSPECT),Occurrence,Unclassified,Other / unclassified,Copper,Lead; Zinc; Gold; Pyrite,39.69722222,22.4975,Jiddah
+MODS 1384,WADI ZUFUR-N (WADI THUFER),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Zinc; Copper,39.63527778,22.50222222,Jiddah
+MODS 1256,WADI ZUFUR (WADI THUFER),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Zinc; Copper; Silver,39.62966667,22.50511111,Jiddah
+MODS 1180,JABAL BAHRAN (BAHRAN GOSSAN),Prospect,Unclassified,Other / unclassified,Copper,Gold; Silver,39.74777778,22.50613889,Jiddah
+MODS 4927,WADI SHAJIYAH-S (WADI SHAJIYAH SOUTH PROSPECT),Occurrence,Volcanic,VMS / volcanogenic,Copper,Lead; Zinc,39.67916667,22.50861111,Jiddah
+MODS 1252,WADI QIDRA (WADI JIDRAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Zinc,39.69525,22.51377778,Jiddah
+MODS 0675,JABAL BAYDAN (WADI SHUGEA AREA),Prospect,Volcanic massive sulfide (VMS); Hydrothermal,VMS / volcanogenic,Copper,Zinc; Gold; Silver,39.74944444,22.5145,Jiddah
+MODS 0669,WUTAYLAH (WUTAILEH GOSSAN),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc; Gossan; Silver,39.65055556,22.51666667,Jiddah
+MODS 4931,JABAL BAHRAN PROSPECT,Occurrence,Unclassified,Other / unclassified,Copper,Gold; Silver,39.765,22.51666667,Jiddah
+MODS 4933,JABAL BAYDAN (JABAL BAYDAN PROSPECT),Occurrence,Unclassified,Other / unclassified,Copper,Lead; Zinc; Gold; Pyrite,39.73583333,22.53361111,Jiddah
+MODS 4923,AL MARAYSI-S (ALMARAYSI SOUTH PROSPECT),Prospect,Volcanic massive sulfide (VMS); Volcanic,VMS / volcanogenic,Copper,Lead; Zinc; Silver,39.64388889,22.5345,Jiddah
+MODS 3514,JABAL BAYDAN-E (WADI SHAJIYAH),Occurrence,Unclassified,Other / unclassified,Barites,Copper; Lead; Zinc,39.76416667,22.535,Jiddah
+MODS 1251,SHAIB AD DADA (JIBALAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper,39.66791667,22.53738889,Jiddah
+MODS 1248,WADI QIDRA (WADI JIDRAH NORTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper,39.68744444,22.54716667,Jiddah
+MODS 1250,WADI HUWARAH-S (BRUMAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper,39.68836111,22.54780556,Jiddah
+MODS 0413,AL MARAYSI (AL MARASIA),Prospect,Volcanic; Unclassified,Other / unclassified,Gold,Silver; Copper; Zinc; Gossan,39.66502778,22.55413889,Jiddah
+MODS 1249,WADI HUWARAH (MAXIFA),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper,39.69675,22.55427778,Jiddah
+MODS 4922,WADI HAMLUQ (HAMLUQ AREA PROSPECT),Occurrence,Volcanic,VMS / volcanogenic,Copper,Lead; Zinc; Gold,39.67944444,22.58025,Jiddah
+MODS 0411,JABAL SHAYBAN,Prospect,Epithermal; Volcanic; Hydrothermal,Epithermal (Al Amar type),Zinc,Gold; Silver; Copper,39.749,22.58272222,Jiddah
+MODS 1255,JABAL SHAYBAN-SE (UMM SANI),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Gossan,39.75136111,22.58355556,Jiddah
+MODS 1258,JABAL SHAYBAN-NE1 (MATOBER),Prospect,Hydrothermal,"Hydrothermal, unspecified",Gossan,Gold; Copper,39.76538889,22.59825,Jiddah
+MODS 1257,JABAL SHAYBAN-NE2 (WADI SAQ),Prospect,Hydrothermal,"Hydrothermal, unspecified",Copper,,39.76602778,22.60080556,Jiddah
+MODS 4921,WADI QIRAYAH (WADI QIRAYAH PROSPECT),Occurrence,Unclassified,Other / unclassified,Copper,Lead; Zinc; Gold,39.80361111,22.64416667,Jiddah
+MODS 5651,SHAIB UMM AL MISHAZIN-W,Prospect,Hydrothermal,"Hydrothermal, unspecified",Copper,Silver,39.90686,22.74605556,Jiddah
+MODS 1260,JABAL AS SILIKAH (AS SILIKAH),Occurrence,Unclassified,Other / unclassified,Copper,,39.73605556,22.89891667,Jiddah
+MODS 0674,WADI HAMM (MADIFAT HAM),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,39.77925,22.95213889,Jiddah
+MODS 3474,AYN AL YISIRAH (Al Madiq),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc; Lead; Gossan,39.60522806,23.31080556,Hijaz
+MODS 5582,SHAIB AL FURASH,Prospect,Epigenetic,Other / unclassified,Copper,Gold; Silver,39.62126389,23.41456389,Hijaz
+MODS 4506,WADI AS SAYILAH-NW  (JABAL RAMRAM E),Occurrence,Unclassified,Other / unclassified,Silver,Copper; Molybdenum,40.7185,23.33630556,Jiddah
+MODS 2282,WADI AS SAYILAH (JABAL AD DABA),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,40.72358333,23.34308333,Jiddah
+MODS 0355,JABAL RAYAN NORTH,Occurrence,Unclassified,Other / unclassified,Copper,,40.79177778,23.39872222,Jiddah
+MODS 1185,JIBAL AS SUFRAH (JABEL AS SOFRA),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,40.91511111,23.459,Jiddah
+MODS 4821,JIBAL LAHAF (LAHUF PROSPECT),Prospect,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Lead; Silver,40.77108333,23.47525,Jiddah
+MODS 4938,JIBAL LAHAF (LAHUF MAIN STOCKWOR),Prospect,Volcanic,VMS / volcanogenic,Gold,Copper; Zinc; Silver,40.77108333,23.47525,Jiddah
+MODS 0515,JABAL LAHAF (LAHUF),Prospect,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Copper,Silver; Gold,40.7705,23.48016667,Jiddah
+MODS 0365,MAHD ADH-DHAHAB SOUTH,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,40.88805556,23.49833333,Jiddah
+MODS 0003,MAHD ADH DHAHAB,Underground mine,"Epithermal Au,Ag-Zn-Cu barite; Hydrothermal",Epithermal (Al Amar type),Gold,Silver; Zinc; Copper,40.86111111,23.50555556,Jiddah
+MODS 0452,AL BARI (BARI),Prospect,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Silver; Copper; Lead,41.16880556,23.35152778,Jiddah
+MODS 4653,AL BARI (BARI),Occurrence,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Copper,Tin; Zinc; Silver,41.18036111,23.36319444,Jiddah
+MODS 3352,JIBAL AD DIYAHIN -N1 (JABAL HADB DAHIN),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Fluorite,41.22261111,23.54155556,Jiddah
+MODS 3358,SHAIB AL HUFAYR (JABAL HABD DAHIN),Occurrence,Volcanic,VMS / volcanogenic,Barites,Copper,41.28027778,23.58638889,Jiddah
+MODS 4504,JABAL RAMRAM-NW (JABAL RAMRAM C),Occurrence,Unclassified,Other / unclassified,Silver,Copper; Lead; Molybdenum,40.65725,23.48913889,Jiddah
+MODS 0360,JIBAL AL GHUWAYSHAT (JABAL ARARAN),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,40.72213889,23.51183333,Jiddah
+MODS 0362,WADI JURAYSIYAH-W,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,40.81666667,23.55277778,Jiddah
+MODS 0361,WADI AL JURAYSIYAH (WADI JURAYSSIYAH EAST),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Copper,,40.84672222,23.56861111,Jiddah
+MODS 2216,JIBAL UMM AD DAMAR (UMM AD DAMAR SOUTH),Prospect,Stratiform deposits,Other / unclassified,Copper,Gossan,41.05819444,23.65505556,Jiddah
+MODS 0018,JIBAL UMM AD DAMAR -S (UMM AD DAMARSOUTH),Prospect,Volcanic massive sulfide (VMS); Volcanic,VMS / volcanogenic,Copper,Zinc; Silver,41.05980556,23.65747222,Jiddah
+MODS 2215,JIBAL UMM AD DAMAR (UMM AD DAMAR SOUTH),Prospect,Stratiform deposits; Volcanic,Other / unclassified,Copper,Silver; Lead; Zinc,41.04811111,23.66475,Jiddah
+MODS 0017,JIBAL UMM AD DAMAR -N (UMM AD DAMAR NORTH),Prospect,Volcanic,VMS / volcanogenic,Copper,Silver; Zinc,41.05327778,23.67525,Jiddah
+MODS 0352,DULAYAT AL MIHTAJBAH (JABAL AL MOHTAJEB),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,40.31472222,23.61916667,Jiddah
+MODS 0348,JIBAL ABU  RIMTHAH (JABAL SAYID NORTHWEST),Occurrence,Volcanic; Volcanic sedimentary,VMS / volcanogenic,Copper,,40.72119444,23.98847222,Hijaz
+MODS 0001,JABAL SAYID,Underground mine,Volcanic hosted  Cu-as -Sb; Volcanic massive sulfide (VMS); Volcanic sedimentary,VMS / volcanogenic,Copper,Silver; Zinc; Gold,40.93616667,23.84261111,Jiddah
+MODS 0712,JABAL SAYID - S2,Mine,Volcanic sedimentary,VMS / volcanogenic,Copper,Zinc; Gold; Silver,40.94011111,23.84877778,Jiddah
+MODS 1414,UMM SAFIYAH,Prospect,Volcanic sedimentary,VMS / volcanogenic,Copper,,40.96258333,23.85091667,Jiddah
+MODS 1259,JIBAL FUKHDHA (WADI UKAZ),Occurrence,Unclassified,Other / unclassified,Copper,,39.16155556,22.90166667,Hijaz
+MODS 5634,SHAIB AL FURASH-N  (Al Madiq),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Silver,39.6155555556,23.423,Hijaz
+MODS 3165,WADI SHIB(AL HAMRA'),Occurrence,Unclassified,Other / unclassified,Silver,Copper,38.98333333,23.89027778,Hijaz
+MODS 1060,WADI AL HINU (AN NUMRAHNIYAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Pyrite,Copper; Lead; Zinc,39.55025,23.97377778,Hijaz
+MODS 0727,"JIBAL ASH SHAZI (WADI KAMAL,WADI ASH SHATHI)",Prospect,Unclassified,Other / unclassified,Copper,Nickel; Chromium; Cobalt; Gossan,37.84944444,24.41055556,Midyan
+MODS 0728,SHAIB ASH SHAZI(WADI ASH SHATHI),Occurrence,Unclassified,Other / unclassified,Copper,Titanium; Nickel; Cobalt; Gossan,37.85027778,24.42222222,Hijaz
+MODS 0722,WADI KHUMAL-NW (WADI KHUSHERMAH),Occurrence,Unclassified,Other / unclassified,Copper,Titanium; Nickel; Vanadium; Gossan,37.80883333,24.42753056,Midyan
+MODS 4577,WADI AGIL(WADI KAMAL),Occurrence,Unclassified,Other / unclassified,Copper,Nickel,37.78833333,24.44472222,Midyan
+MODS 0457,WADI AL GHUMYIR,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Lead; Zinc; Silver,37.39888889,25.00805556,Midyan
+MODS 0435,AL UWAYNID (AL UWAYRID),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Lead; Zinc; Silver,37.44422222,25.11347222,Midyan
+MODS 0461,BIR AL MUQARIN (UMM LAJJ),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Zinc; Copper; Lead; Silver,37.37611111,25.17416667,Midyan
+MODS 0417,WADI AL HAIL (UMM LAJJ),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Lead,Zinc; Copper,37.38388889,25.18416667,Midyan
+MODS 0456,WADI AL HAIL-E (UMM LAJJ),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Zinc; Copper; Lead; Silver,37.40169444,25.20472222,Midyan
+MODS 3393,QALAT AL HAFIRAH (MAHATTAT HAFIRAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Lead; Zinc; Silver,39.41,24.57305556,Hijaz
+MODS 4990,WADI SINAN -SW,Occurrence,Unclassified,Other / unclassified,Copper,,38.16638889,24.74111111,Hijaz
+MODS 4989,WADI SINAN,Occurrence,Unclassified,Other / unclassified,Copper,Lead; Zinc,38.18294444,24.7495,Hijaz
+MODS 4179,SHAIB MUDHAYYIL-SE  (MUTAHEEL SOUTHEAST),Occurrence,Unclassified,Other / unclassified,Gold,Silver; Copper,39.68416667,24.92916667,Hijaz
+MODS 0263,JIBAL AS SARD (AL M'NAFISH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Silver; Zinc; Lead; Copper,38.35916667,25.17777778,Hijaz
+MODS 0418,MUTAYNAT AL QUMAYRA (UMM LAJJ),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Copper; Lead; Zinc; Silver,37.33638889,25.21555556,Midyan
+MODS 0442,JABAL GHURABAH-S (UMM LAJJ),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Zinc; Copper; Lead; Silver,37.31944444,25.22194444,Midyan
+MODS 0459,JABAL GHURABAH (JABAL GHARABAH),Prospect,Unclassified,Other / unclassified,Copper,Nickel,37.31841667,25.22483333,Midyan
+MODS 0441,TUR AL HAIL (UMM LAJJ),Occurrence,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Zinc; Copper; Lead; Silver,37.32238889,25.23077778,Midyan
+MODS 0438,WADI MARAKH (UMM LAJJ),Occurrence,Replacement deposits,Other / unclassified,Zinc,Lead; Copper; Silver; Gold,37.28125,25.31138889,Midyan
+MODS 0455,JIBAL MARAKH (UMM LAJJ),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Lead; Zinc; Silver,37.39391667,25.35916667,Midyan
+MODS 0462,JIBAL MARAKAH-N  (UMM LAJJ),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Lead; Zinc; Copper; Silver,37.39902778,25.36055556,Midyan
+MODS 0440,AN NUAYLAH (UMM LAJJ),Occurrence,Sedimentary rocks,Other / unclassified,Gossan,Zinc; Lead; Copper; Silver; Gold,37.27138889,25.37,Midyan
+MODS 0340,DULAYAT QAWZ (WADI MURAYKHAT SOUTHEAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,37.30980556,25.39402778,Midyan
+MODS 0336,SHAIB RATIYAH  (WADI MURAYKHAT SOUTHWEST),Occurrence,Unclassified,Other / unclassified,Copper,,37.265,25.39805556,Midyan
+MODS 0436,JIBAL AL HIMAM (AL HAMMAM),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Copper; Lead; Zinc,37.38727778,25.43116667,Midyan
+MODS 0437,WADI AMQ (UMM LAJJ),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Copper; Zinc; Lead; Silver,37.41777778,25.46944444,Midyan
+MODS 0454,SHAIB AN NUSAY (UMM LAJJ),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Lead; Zinc; Silver,37.31138889,25.47472222,Midyan
+MODS 0341,JABAL DHAYLAN-SE (JABAL DHAYLAN),Prospect,Sedimentary rocks,Other / unclassified,Copper,Lead; Zinc,37.20522222,25.48036111,Midyan
+MODS 0453,SHAIB  AT TUNDUBIYAH (UMM LAJJ),Occurrence,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Zinc; Copper; Lead; Silver,37.30055556,25.48430556,Midyan
+MODS 0339,JABAL DHAYLAN-NW1 (JABAL DHAYLAN),Prospect,Unclassified,Other / unclassified,Copper,Lead; Zinc,37.16138889,25.53852778,Midyan
+MODS 2083,SHAIB MUHAYFIR (MUHAYFIR),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Lead; Zinc; Silver,37.31105556,25.68947222,Midyan
+MODS 1273,UMM  FUQUR (UMM FAQUR),Occurrence,Unclassified,Other / unclassified,Gold,Copper,37.98333333,26.21666667,Hijaz
+MODS 2082,BIR SUWAYQAH (SUWAYQAH),Occurrence,Low-sulfide Au-quartz vein; Hydrothermal,Vein / shear-zone,Gold,Lead; Zinc; Silver,37.25891667,25.80347222,Midyan
+MODS 4178,SHAIB MUDHAYYIL-SE1 (MUTAHEEL CENTRAL),Occurrence,Unclassified,Other / unclassified,Gold,Silver; Copper,39.6925,24.93416667,Hijaz
+MODS 1063,SHAIB MUDHAYYIL (MUTHAHEEL),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Lead; Silver,39.67736111,24.94411111,Hijaz
+MODS 1061,JIBAL AN NUMRANIYAH (AL NUMRAHNIYAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Lead; Zinc,39.56936111,24.96094444,Hijaz
+MODS 0656,MAHATTAT AT TUWAYRAH (TUWAYRAH MINE),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,38.60013889,25.89088889,Hijaz
+MODS 0660,WADI DAA (WAD THAA),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,38.43111111,26.03861111,Hijaz
+MODS 2223,SHAIB UNAYM (WADI AJAL SOUTH),Occurrence,Unclassified,Other / unclassified,Copper,Silver; Iron; Gossan,38.35763889,26.04430556,Hijaz
+MODS 1065,HUMRAT ARAK (JABAL AR RAYAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc; Molybdenum; Lead; Silver; Gold,39.51572222,25.00025,Hijaz
+MODS 2317,WADI AL WADI (AL WADI WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Iron,39.20833333,25.65027778,Hijaz
+MODS 0659,JIBAL ZUMURRUT-S (QAL'AT ZUMURRUD SOUTH),Prospect,Hydrothermal,"Hydrothermal, unspecified",Lead,Zinc; Copper; Silver; Gold,38.39027778,26.12194444,Hijaz
+MODS 0658,QALAT ZUMURRUT (QAL'AT ZUMURRUD NORTH),Prospect,Epithermal,Epithermal (Al Amar type),Gold,Lead; Copper; Silver,38.39888889,26.17694444,Hijaz
+MODS 2010,JIBAL IJAL (WADI AJAL),Prospect,Volcanic sedimentary,VMS / volcanogenic,Copper,Gold; Iron; Gossan,38.2575,26.17741667,Hijaz
+MODS 2225,SAHL MUTRAN (SAHL AL MATRAN),Prospect,Sedimentary rocks,Other / unclassified,Iron,Copper; Gossan,38.28772222,26.26111111,Hijaz
+MODS 0673,AL MASANI ';WADI HIZMAH (AL-MASANE),Underground mine,Volcanic massive sulfide (VMS); Volcanic,VMS / volcanogenic,Copper,Silver; Zinc; Gold,43.85916667,18.13638889,Asir
+MODS 2004,WADI SHAYBAH(AL HAJIRAH),Prospect,Volcanic,VMS / volcanogenic,Copper,Silver,43.72777778,18.16666667,Asir
+MODS 1360,DHAHAR (EAST),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Copper,Zinc; Gold; Silver,43.74444444,18.22361111,Asir
+MODS 1361,DHAHAR (WEST),Prospect,Volcanic sedimentary,VMS / volcanogenic,Copper,Silver; Zinc; Gold,43.73888889,18.22361111,Asir
+MODS 2164,WADI TILHAM (MILHA EAST),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Copper,44.07519444,18.32525,Asir
+MODS 2656,SHAIB AL HIFAH-N (MILHA QUARTZ VEIN),Occurrence,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Copper,,44.16222222,18.42602778,Asir
+MODS 2657,WADI AL MALAH (MILHA QUARTZ VEIN),Occurrence,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Copper,,44.16119444,18.42638889,Asir
+MODS 0671,SHAIB LIHIFAH (JABAL AL MUTBIG),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Tungsten,Copper,43.92383333,18.79555556,Asir
+MODS 0613,AS SUBAYKHAH,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,43.31666667,19.11666667,Asir
+MODS 2015,B'IR UMM AD DIBA',Prospect,Unclassified,Other / unclassified,Nickel,Copper,43.55222222,19.12366667,Asir
+MODS 3111,GHURRAN AL HASHIM (GHORAN AL HASHIM),Prospect,Unclassified,Other / unclassified,Zinc,Copper,43.62,19.26111111,Asir
+MODS 3043,ALAWI  WADI RIIL (ALOO),Occurrence,( Low - sulfide Au- quartz veine); Auriferous quartz-vein,Vein / shear-zone,Gold,Zinc; Copper,43.63,19.29947222,Asir
+MODS 3112,HANASH (SOUTH),Prospect,Unclassified,Other / unclassified,Zinc,Copper,43.6,19.32777778,Asir
+MODS 3044,JIBAL TAYYIB AL ISIM (ASH SHAJJAH),Occurrence,Auriferous quartz-vein; Low-sulfide Au-quartz vein,Vein / shear-zone,Zinc,Copper; Gold,43.63483333,19.33186111,Asir
+MODS 1302,WADI SHUNUKAH (WADI QAD'),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,42.09155556,18.47858333,Asir
+MODS 1311,WADI DAMA (JABAL BARKUK NORTHEAST),Occurrence,Unclassified,Other / unclassified,Copper,,42.15333333,18.85416667,Asir
+MODS 1391,WADI AD DAWSH (AL FARAH),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Silver; Copper,42.4,19.33333333,Asir
+MODS 1392,ALAWJA-N2 (AL OJA0),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper,42.41666667,19.36666667,Asir
+MODS 3939,ALAWJA-SW (AL FARSHA),Occurrence,Unclassified,Other / unclassified,Copper,Gold,42.35833333,19.11944444,Asir
+MODS 1390,ALAWJA-S (FARSHAT AL HARBAN),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Silver,42.37833333,19.12833333,Asir
+MODS 0684,WADI AL AWJA (AN NIMAS),Occurrence,Unclassified,Other / unclassified,Gold,Silver; Copper,42.38166667,19.15555556,Asir
+MODS 1393,WADI AL AWJA-N (LORELON),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Silver; Copper,42.38333333,19.2,Asir
+MODS 3895,WADI AL AWJA-N1 (LORELON NORTH),Occurrence,Unclassified,Other / unclassified,Gold,Copper,42.38333333,19.21388889,Asir
+MODS 0871,AL MIHDITH  (M'HADAT SHAMAL),Occurrence,Unclassified,Other / unclassified,Gold,Silver; Copper,42.81322222,19.15733333,Asir
+MODS 0991,AL KHADRA,Occurrence,Unclassified,Other / unclassified,Copper,Zinc,42.83333333,19.25,Asir
+MODS 0683,JABAL AD DUR (JABAL ADH DHOUR),Occurrence,Unclassified,Other / unclassified,Copper,Zinc; Gossan,42.03866667,19.43805556,Asir
+MODS 2717,WADI AL MAYTHA (WADI TAAL 2),Occurrence,Unclassified,Other / unclassified,Silver,Copper,42.3125,19.82916667,Asir
+MODS 2719,WADI AL MUSAMMA (WADI AL MIYAH 5),Occurrence,Unclassified,Other / unclassified,Silver,Copper,42.17916667,19.84166667,Asir
+MODS 2718,WADI UMM RAKHA (WADI TAAL 3),Occurrence,Unclassified,Other / unclassified,Silver,Copper,42.3,19.84166667,Asir
+MODS 2721,WADI AL JUNAH (HANIYAT),Occurrence,Unclassified,Other / unclassified,Silver,Copper; Zinc; Gold,42.34166667,19.92083333,Asir
+MODS 0649,AL HAJAR,Open pit mine,Hydrothermal,"Hydrothermal, unspecified",Gold,Silver; Copper; Zinc,42.01361111,19.98105556,Asir
+MODS 1349,MUHADDAD,Prospect,Stratiform deposits; Volcanic massive sulfide (VMS); Volcanic,VMS / volcanogenic,Copper,Silver; Gold; Zinc; Lead,42.65219444,19.68608333,Asir
+MODS 1347,SHAIB AS SADR (HAZIM),Occurrence,Unclassified,Other / unclassified,Copper,Lead; Tungsten; Gold; Pyrite,42.51666667,19.89166667,Asir
+MODS 5425,SHAIB AL MIHWAZ,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper,43.1855,20.07208333,Asir
+MODS 0625,JIBAL SHIQAYB (ASH SHA'IB),Deposit,Sedimentary rocks; Sedimentary exhalative Zn-Pb,Other / unclassified,Zinc,Copper; Gold,43.664,19.243,Asir
+MODS 2014,"JABAL SAHABIYAH (MUWAYQIRAH,)",Prospect,Volcanic sedimentary,VMS / volcanogenic,Zinc,Lead; Copper; Iron,43.64469444,19.36969444,Asir
+MODS 3041,UMM AL HIRJAN (HARJAN),Prospect,Volcanic sedimentary,VMS / volcanogenic,Zinc,Copper,43.56111111,19.39305556,Asir
+MODS 3042,ASH SHINA'AH,Occurrence,Unclassified,Other / unclassified,Zinc,Copper; Lead,43.63347222,19.61302778,Asir
+MODS 2655,SHAIB AL HIFAH (MILHA QUARTZ VEIN),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.16227778,18.42563889,Asir
+MODS 2706,JABAL NUQBAN,Occurrence,Unclassified,Other / unclassified,Gossan,Copper,44.21894444,18.53413889,Asir
+MODS 1103,SHAIB AL HAWI (THAAN),Occurrence,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Copper; Silver,44.24775,20.91719444,Afif
+MODS 5426,AQRUN AL SUKHRAH,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper,43.47933333,20.18791667,Asir
+MODS 2848,SHAIB AL-QALTAH (WADI JUBYAN WEST),Occurrence,Unclassified,Other / unclassified,Copper,Silver,43.49944444,20.44069444,Asir
+MODS 3152,BURQ UMMAHAT RUJUD,Occurrence,Unclassified,Other / unclassified,Copper,,43.66955556,20.76711111,Asir
+MODS 1591,BIR ZAIN,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper,44.08333333,20.88333333,Afif
+MODS 0897,JADAIR AL HASHISHI (JABAL JEDAIR),Prospect,Unclassified,Other / unclassified,Nickel,Copper,43.48444,21.06408889,Asir
+MODS 4823,WADI SURUM-W (AL GOUMAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Silver; Gold,42.01694444,20.01916667,Asir
+MODS 1077,SHAIB AL MULAYYIH,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Gold,42.04666667,20.13944444,Asir
+MODS 1078,SHAIB AL MULAYYIH-N,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,42.04638889,20.14722222,Asir
+MODS 1114,SHAIB ABU RUMAYAH-E,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc,42.03333333,20.18333333,Asir
+MODS 2735,JABAL ABUTAQAH (JABAL AS SAWAD NORTH),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Copper,,42.57777778,20.24444444,Asir
+MODS 2739,SHAIB ABU RUBAT(JABAL AS SADAH SOUTH),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Silver,Copper; Lead; Zinc,42.53236111,20.24663889,Asir
+MODS 4575,BARQA AL JUNAH (AL-NAJIAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Silver,42.66336111,20.29138889,Asir
+MODS 0641,WADI SHIRS (SHMAYTAH),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Copper,Zinc; Gossan,42.00555556,20.18611111,Asir
+MODS 0640,SHAIB ABU RUMAYAH,Occurrence,Volcanic sedimentary,VMS / volcanogenic,Copper,Zinc; Gossan,42.01666667,20.19166667,Asir
+MODS 3109,JIBAL AL MISHK (JABAL HATE),Occurrence,Unclassified,Other / unclassified,Copper,,42.16055556,20.2975,Asir
+MODS 5005,SHAIB AL UJAYRDIAH,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Gold,42.36844444,20.62888889,Asir
+MODS 1120,SHAIB ABU SAHAM (HISHASHAT AL HAWI NORTH),Occurrence,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Copper,,42.59244444,20.69011111,Asir
+MODS 2828,HISHSHAT AL HUNAYNIYAH S,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Lead; Silver,42.85891667,20.74961111,Asir
+MODS 0650,HISHASHAT AL HAWI,Occurrence,Unclassified,Other / unclassified,Copper,Nickel,42.59247222,20.69030556,Asir
+MODS 3033,WADI AL WAWI (AL MIYAH),Prospect,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Copper,Lead; Zinc; Silver,42.64411111,20.71977778,Asir
+MODS 2012,WADI KHADDAN (WADI AL MIYAH),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Copper,Gold; Zinc; Lead,42.64677778,20.73061111,Asir
+MODS 2743,BIR AL UKHAYDIR-SE,Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Silver; Copper,42.42783333,20.75122222,Asir
+MODS 1117,BIR AL UKHAYDIR-S,Occurrence,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Copper,42.42283333,20.75508333,Asir
+MODS 1116,JABAL SALM,Occurrence,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Copper,42.39463889,20.77802778,Asir
+MODS 3308,WADI DAHAW,Occurrence,Unclassified,Other / unclassified,Copper,Gold; Silver,44.71611111,21.02483333,Afif
+MODS 3309,WADI AL HAMAL(FARHA),Occurrence,Unclassified,Other / unclassified,Copper,Silver; Gold,44.52777778,21.32083333,Afif
+MODS 0053,JIBAL AS SITARAH-S,Occurrence,Hydrothermal; Unclassified,"Hydrothermal, unspecified",Zinc,Silver; Copper; Gold; Lead,44.70877778,22.01991667,Afif
+MODS 0054,JIBAL AS SITARAH-S1,Occurrence,Hydrothermal; Unclassified,"Hydrothermal, unspecified",Zinc,Silver; Lead; Gold; Copper,44.6725,22.043,Afif
+MODS 0052,JIBAL AS SITARAH,Occurrence,Hydrothermal; Unclassified,"Hydrothermal, unspecified",Zinc,Silver; Lead; Copper,44.68625,22.05747222,Afif
+MODS 2196,HAMMAT AL ABDAH (HAMMAT UMM MUSNIFAH),Occurrence,Unclassified,Other / unclassified,Silver,Copper; Lead; Zinc,44.45861111,22.14861111,Afif
+MODS 0051,HIDAB AL MAGANIN (JABAL SALMEYA),Occurrence,Hydrothermal; Unclassified,"Hydrothermal, unspecified",Copper,Lead; Zinc,44.52094444,22.26805556,Afif
+MODS 0050,JIBAL HUMURRAH(JABAL AHMERA),Occurrence,Unclassified,Other / unclassified,Molybdenum,Silver; Lead; Tin; Copper; Zinc,44.59972222,22.37177778,Afif
+MODS 0102,SHAIB AR RUQUMAYAH(JABAL ZA'EN),Occurrence,Hydrothermal; Unclassified,"Hydrothermal, unspecified",Zinc,Copper,44.94816667,22.63758333,Afif
+MODS 3626,JABAL UMM SURAYHAH(JABAL ZA'EN SOUTH),Occurrence,Unclassified,Other / unclassified,Gold,Silver; Copper,44.96194444,22.69336111,Afif
+MODS 2263,JABAL BADR AL AHMAR,Occurrence,Unconformity U-Au; Hydrothermal,"Hydrothermal, unspecified",Copper,,45.3515,22.50822222,Afif
+MODS 4478,SUWAYDA ADH DHIAB(JABAL LACHKAR),Occurrence,Unclassified,Other / unclassified,Lead,Copper; Tungsten; Antimony,45.49605556,22.75186111,Ar Rayn
+MODS 0107,HISHSHAT UMM ABAL (WADI MARJAN),Occurrence,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Copper; Zinc,45.40280556,22.76361111,Ar Rayn
+MODS 2262,SUW AYDA AS SURRAH(WADI MARJAN SW),Occurrence,Hydrothermal; Unclassified,"Hydrothermal, unspecified",Copper,Lead; Silver,45.35219444,22.81802778,Ad Dawadimi
+MODS 0432,AL KHASHABI-E(WADI ARAKAH),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Copper,45.09683333,22.44325,Afif
+MODS 0664,SINAF ABU SINUN (BOSNUN MINE),Occurrence,Auriferous quartz-vein; Epithermal,Epithermal (Al Amar type),Copper,Lead; Zinc; Gold,44.65,22.73333333,Afif
+MODS 1615,SHAIB AR RUQMIYAH,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Lead,Copper; Gold,45.016,22.562,Afif
+MODS 1974,SHAIB AR RUQUMAYAH-SE(JABAL ZAEN),Occurrence,Unclassified,Other / unclassified,Gold,,44.98933333,22.62008333,Afif
+MODS 0010,AS SAKHIN,Prospect,Hydrothermal; Unclassified,"Hydrothermal, unspecified",Gold,Copper; Zinc; Chromium,45.202,22.72916667,Ad Dawadimi
+MODS 0323,WADI AS SURAYDIH (SW) (WADI SIRDAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Lead,45.08225,23.04863889,Ad Dawadimi
+MODS 0654,SHIBAN UMMAHAT QURDI-W(RAYYANIYAH),Prospect,Auriferous quartz-vein,Vein / shear-zone,Gold,Copper; Silver,44.14505556,21.00663889,Afif
+MODS 3307,SHAIB UMM MARKH (JABAL AL HAJIZAH NORTH),Occurrence,Volcanic,VMS / volcanogenic,Copper,,43.85572222,21.2365,Afif
+MODS 2654,SHAIB AL MURRAH -E (JABAL HAJIZAH),Occurrence,Unclassified,Other / unclassified,Copper,,43.58808333,21.09841667,Asir
+MODS 1595,JABALSHATHIR (JABAL ISHATA),Occurrence,Volcanic,VMS / volcanogenic,Gold,Copper,43.5,21.66666667,Afif
+MODS 5222,BIR AL KHUWAYRANIYAH,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,43.95077778,21.41136111,Afif
+MODS 3311,JIBAL AS SUWADAH (JABAL AS SIMAR),Occurrence,Unclassified,Other / unclassified,Gold,Copper; Silver,43.69166667,21.56055556,Afif
+MODS 3300,JIBAL FAHTHAN(DEMAR MOUNTAINS SOUTH),Occurrence,Unclassified,Other / unclassified,Gold,Silver; Copper; Lead,44.20488889,21.07802778,Afif
+MODS 4035,JIBAL AL ARFA (ZEMELAT UMM SERAIH),Occurrence,Unclassified,Other / unclassified,Gold,Copper; Lead; Silver,44.31686111,21.09238889,Afif
+MODS 1589,HIDAB AL MUZARRAR(BADWAH),Occurrence,Unclassified,Other / unclassified,Copper,,44.25688889,21.84944444,Afif
+MODS 0290,BIR AL HUMAYJAH,Occurrence,Hydrothermal; Unclassified,"Hydrothermal, unspecified",Copper,,44.36375,22.42155556,Afif
+MODS 2273,JAHID,Occurrence,Hydrothermal; Unclassified,"Hydrothermal, unspecified",Copper,,44.30722222,22.59,Afif
+MODS 2274,HIMAM UMM JUDAYR(JABAL UMM AL JADIR WEST),Occurrence,Hydrothermal; Unclassified,"Hydrothermal, unspecified",Copper,,44.3275,22.66944444,Afif
+MODS 2276,JABAL ADHQAN AL ATSHAN,Occurrence,Unclassified,Other / unclassified,Copper,,44.08861111,22.76913889,Afif
+MODS 0422,AL HUFAYYIRAH,Occurrence,Hydrothermal; Unclassified,"Hydrothermal, unspecified",Iron,Copper; Zinc,43.78544444,22.77991667,Afif
+MODS 0089,BURQ AR RADDADI(JABAL KIRSH),Prospect,Unclassified,Other / unclassified,Gossan,Copper; Zinc; Silver; Gold,43.63391667,23.01330556,Afif
+MODS 0090,ABAR AR RADDADI(JABAL KARSH WEST),Occurrence,Unclassified,Other / unclassified,Copper,Zinc; Molybdenum,43.58775,23.05880556,Afif
+MODS 0067,JIBAL RAGHABA-SW (JIBAL AR RAQABAH QUADRANGLE),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gossan,Copper; Lead; Zinc; Silver; Gold,43.28527778,23.14291667,Afif
+MODS 2292,SHAIB AL BUAAYBAT (AL BOWAIB WSW),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,43.37872222,23.15952778,Afif
+MODS 0092,SHAIB SILHAMAH (BIR SULAYMAN),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Lead; Copper; Molybdenum; Zinc; Silver; Tin,43.96891667,23.09222222,Afif
+MODS 2075,"DUWAYRAT UMM ABAL(JABAL ZAYDI,JABAL KHANZIR AREA)",Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,43.93888889,23.15416667,Afif
+MODS 2286,JABAL AZ ZAYDI AL ALA (JABAL ZAYDI),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,43.97463889,23.19261111,Afif
+MODS 2074,"JABAL AZ ZYADI AL ALA-NW (JABAL ZAYDI,AD DARAH)",Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Lead,43.96625,23.20880556,Afif
+MODS 0663,HADABAT AD DAGHMA(BAHFOR MINE),Occurrence,Hydrothermal; Unclassified,"Hydrothermal, unspecified",Silver,Copper; Lead; Zinc,44.63422222,22.80030556,Afif
+MODS 1620,AL HUFAYYIRAH (JABAL HAWSHAT IBN HUWAYL),Occurrence,Unclassified,Other / unclassified,Molybdenum,,44.93527778,22.81416667,Afif
+MODS 0106,SHAIB MARQAN (MARJAN),Occurrence,Auriferous quartz-vein; Low-sulfide Au-quartz vein,Vein / shear-zone,Gold,Copper,45.39980556,22.917,Ar Rayn
+MODS 6004,HIDAB AL MADABI,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper,45.46552778,23.01258333,Ar Rayn
+MODS 6003,SHAIB AL URAYJA,Occurrence,Magnitite-rich Fe-oxide Cu-Au (Kiruna-type),Fe-oxide Cu-Au,Copper,,45.41338889,23.05169444,Ar Rayn
+MODS 0318,JIBAL RUQAN (JABAL RUGA'AN),Prospect,Synorogenic -synvolcanic Ni- Cu; Hydrothermal,"Hydrothermal, unspecified",Copper,,45.27852778,23.06413889,Ar Rayn
+MODS 0313,JIBAL RUQAN (NE) JABAL RUGA'AN),Occurrence,Hydrothermal; Magnitite-rich Fe-oxide Cu-Au (Kiruna-type),Fe-oxide Cu-Au,Copper,,45.35030556,23.06511111,Ar Rayn
+MODS 0320,JABAL RUGA'AN,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.26627778,23.11425,Ar Rayn
+MODS 2199,AL FAWWARAH EAST  (FAWARAH EAST(SB301)),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Lead; Zinc,45.25072222,23.26544444,Ar Rayn
+MODS 2198,DIHAL HAMAD (JABAL IHAMER),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.11916667,23.10972222,Ad Dawadimi
+MODS 0327,BIR UMM ASH SHUTUN(S2) (BIR UMM ASH SHODDEN),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.09002778,23.34180556,Ad Dawadimi
+MODS 0326,BIR UMM ASH SHUTUN (BIR UMM ASH SHODDEN),Occurrence,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Copper,45.09177778,23.36630556,Ad Dawadimi
+MODS 2840,JABAL BITRAN ( SW),Prospect,Hydrothermal; Magnitite-rich Fe-oxide Cu-Au (Kiruna-type),Fe-oxide Cu-Au,Copper,,45.15394444,23.40827778,Ar Rayn
+MODS 4027,JABAL BITRAN SW PROSPECT (JABAL BITRAN SW 1),Prospect,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.15591667,23.41166667,Ar Rayn
+MODS 0325,SHAIB UMM ISHARAH (SE) (JABAL BITRAN),Occurrence,Hydrothermal; Hydrothermal Filling in Shear Zone,Vein / shear-zone,Copper,Lead; Zinc,45.09741667,23.41383333,Ad Dawadimi
+MODS 0314,WADI AR RUQUMIYAH  (IDSAS NORTH WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.11497222,23.419,Ad Dawadimi
+MODS 0319,AS SIHALIYAH (JABAL BITRAN),Occurrence,Unclassified,Other / unclassified,Osmium,Copper; Zinc; Gold,45.09166667,23.42305556,Ad Dawadimi
+MODS 1530,JABAL AL WUHAYTI(NE)  (AT TAYBI (XL4)),Occurrence,Hydrothermal; Hydrothermal Filling in Shear Zone,Vein / shear-zone,Copper,,45.01677778,23.43622222,Ad Dawadimi
+MODS 1609,QULBAN AL ARTAWI  (AL ARTAWI),Occurrence,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Gold,Zinc; Lead; Silver,44.47133333,23.45108333,Ad Dawadimi
+MODS 2087,ABAR SHUBAYRIMAH  (JABAL SABHAH NORTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Lead,Silver; Zinc,44.5725,23.48916667,Ad Dawadimi
+MODS 0321,SHAIB AL ANTARIYYAH (WADI AL ANTARIAH NORTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.23238889,23.40577778,Ar Rayn
+MODS 1509,HADBAT AS SIBA (HADABAT ES SEBAAH EAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.3895,23.57519444,Ar Rayn
+MODS 1506,AR RAYN (N) (HEJRAT JALAGMA NORTH (BH42),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.51483333,23.60119444,Ar Rayn
+MODS 0169,ABU HURAYM (ABU HORIM),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Zinc; Nickel,45.32661111,23.60127778,Ar Rayn
+MODS 0174,ASHHAB ADH DHIYAB (ASHAB ADH DHIAB),Prospect,Intrusion - related Au-Cu Vein; Hydrothermal,Vein / shear-zone,Zinc,Copper; Gold,45.28433333,23.60513889,Ar Rayn
+MODS 1510,ABU HURAYM (W1)(ABU HARIM),Occurrence,Hydrothermal; Hydrothermal Filling in Shear Zone,Vein / shear-zone,Copper,,45.31508333,23.60647222,Ar Rayn
+MODS 1355,JABAL AL MUNASSA (JABAL MINASSA),Occurrence,Hydrothermal Filling in Shear Zone,Vein / shear-zone,Copper,,45.09863889,23.54041667,Ar Rayn
+MODS 0172,UMM JAFR (UMM DZAFFAR SOUTH),Prospect,Hydrothermal; Hydrothermal Filling in Shear Zone; Magnitite-rich Fe-oxide Cu-Au (Kiruna-type),Fe-oxide Cu-Au,Zinc,Copper; Chromium; Nickel,45.10447222,23.57894444,Ar Rayn
+MODS 0170,UMM JAFR (UMM DZAFFAR NORTH),Prospect,Hydrothermal; Hydrothermal Filling in Shear Zone; Magnitite-rich Fe-oxide Cu-Au (Kiruna-type),Fe-oxide Cu-Au,Zinc,Iron; Copper,45.10713889,23.59033333,Ar Rayn
+MODS 1507,UMM JAFR_W (UMM DZAFFAR NORTH),Occurrence,Hydrothermal; Hydrothermal Filling in Shear Zone,Vein / shear-zone,Copper,,45.04633333,23.59097222,Ad Dawadimi
+MODS 1351,UMM ASH SHUBRUM (MEGZAL SOUTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.1228,23.6306,Ar Rayn
+MODS 0171,WADI AL FURU (UMM ESH SHASH),Occurrence,Porphyry Cu-Au-Mo; Volcanic; Hydrothermal Filling in Shear Zone,Porphyry,Copper,Lead; Zinc; Silver,45.102225,23.659225,Ar Rayn
+MODS 1521,BIR MULAYH (NE1)  (HAMMAT UMM SHOBROM (BH16)),Occurrence,Low-sulfide Au-quartz vein; Hydrothermal,Vein / shear-zone,Copper,,45.16972222,23.6706,Ar Rayn
+MODS 1516,WADI AL FURU (S2) (ESHASH SOUTH (BH24),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc; Gold,45.1589,23.67865556,Ar Rayn
+MODS 1515,WADI AL FURU (S1) (UMM ESHASH),Occurrence,Porphyry Cu-Au-Mo; Hydrothermal,Porphyry,Copper,Gold; Silver,45.10493056,23.67933056,Ar Rayn
+MODS 2229,SHAIB AL LIF AL JANUBI(AT TAIBI)  (AT TAIBY),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc; Silver,44.98083333,23.69194444,Ad Dawadimi
+MODS 1358,UMM NAKHLAH (S) (JABAL UMM AL KHALA),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Iron,Copper,45.13575,23.70863889,Ar Rayn
+MODS 1159,DULAYAT AL UKAYTHAL (JABAL AL ATHL),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Lead; Zinc; Silver,44.38797222,23.22491667,Afif
+MODS 0127,HISHSHAT UMM QUSUR(W) (UMM QUSUR),Occurrence,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Silver; Lead; Copper,44.26683333,23.40280556,Afif
+MODS 2287,MADHARIB AD DIHASIYAH (JABAL ZAYDI),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Molybdenum; Zinc; Silver,43.96502778,23.21455556,Afif
+MODS 2311,JABAL AL GHUTHAYRA (JABAL HENTAG WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.04377778,23.72908333,Afif
+MODS 2310,RAWDAT QARARAH AL GHARBIYAH (JABAL HENTAG ST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.09055556,23.73027778,Afif
+MODS 2309,NUFAYYID QARADAN (JABAL HENTAG WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.15155556,23.73352778,Afif
+MODS 5138,WADI AL GHUATHAYRA (JABAL  NETAQ),Prospect,Porphyry Cu -Au,Porphyry,Copper,Gold,44.09519444,23.73616667,Afif
+MODS 2291,JABAL AL ULAYYA (JABAL AL ELAYAH SW),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,43.3,23.20888889,Afif
+MODS 5495,JABAL AR RISS AL HILU,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Lead,43.44773056,23.33707778,Afif
+MODS 0061,ABAR AD DIHASIYAH  (BIR ADH DHIRSSIYAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc,43.51122222,23.87927778,Afif
+MODS 3129,JABAL UMM LIDDAM  (JABAL KHAWAR EAST),Occurrence,Unclassified,Other / unclassified,Gold,Copper; Lead; Zinc; Silver,43.49537,24.04332,Afif
+MODS 5515,RAWDAT QARARAH AL GHABIYAH SOUTH (Swaj area),Prospect,Porphyry Cu -Au,Porphyry,Copper,Molybdenum; Gold,44.09602778,23.74938889,Afif
+MODS 5514,RAWDAT QARARAH AL GHABIYAH (Swaj area),Prospect,Porphyry Cu -Au,Porphyry,Copper,Gold; Molybdenum,44.11763889,23.76097222,Afif
+MODS 2308,SHAIB ABU SALAM (S)   (JABAL HENTAG WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.13583333,23.76111111,Afif
+MODS 2307,AS SAHAMIYAH  (JABAL HENTAG WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.11705,23.78705556,Afif
+MODS 2306,SHAIB ABU SALAM (N)  (JABAL HENTAG WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.1225,23.80508333,Afif
+MODS 0056,SHAIB UMM LIDAM  (JABAL HENTAG WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.11791667,23.82380556,Afif
+MODS 2305,SHAIB AD DAB (SE) 4  (JABAL HENTAG WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.11788889,23.85441667,Afif
+MODS 2302,SHAIB AD DAB-SE (JABAL HENTAG WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.0925,23.8575,Afif
+MODS 2304,SHAIB AD DAB (SE) 3  (JABAL HENTAG WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.10944444,23.85963889,Afif
+MODS 2303,SHAIB AD DAB (SE) 1   (JABAL HENTAG WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Silver,44.10183333,23.86105556,Afif
+MODS 2301,SHAIB UMM HABIYAH (E)  (JABAL HENTAG WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.101917,23.88255556,Afif
+MODS 2300,SHAIB AD DOB (NW)  (JABAL HENTAG WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.09297222,23.88675,Afif
+MODS 2299,SHAIB UMM HABIYAH (W)  (JABAL HENTAG WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.07527778,23.89694444,Afif
+MODS 2298,SHAIB ABU HASAK(JABAL HENTAG WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.00236111,23.91302778,Afif
+MODS 0057,JABAL ABU HASAK,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Silver; Copper; Lead; Zinc,44.0925,23.96027778,Afif
+MODS 1614,JABAL AL KHAWWAR (JABAL KHOWAR),Occurrence,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Copper,Pyrite,43.81388889,23.99166667,Afif
+MODS 3130,JABAL UMM LIDDAM -S (JABAL KHAWAR EAST),Occurrence,Unclassified,Other / unclassified,Gold,Zinc; Lead; Copper; Molybdenum,43.84246,24.05047,Afif
+MODS 2234,JABAL UMM LIDDAM -E (JABAL KHAWAR EAST),Occurrence,Unclassified,Other / unclassified,Gold,Copper; Silver,43.85258333,24.08861111,Afif
+MODS 2230,SHAIB AL UWAYJA (JABAL KHAWAR EAST),Occurrence,Unclassified,Other / unclassified,Gold,Copper; Lead; Silver,43.85555556,24.11844444,Afif
+MODS 3625,JABAL AL HAMMAH (SAMRAH THORAYH),Occurrence,Unclassified,Other / unclassified,Gold,Silver; Copper; Lead; Zinc; Molybdenum; Tungsten; Arsenic; Tin,43.77947222,24.25116667,Afif
+MODS 1590,AL BIJADIYAH (BDJADI),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Gold; Lead,43.76163889,24.29402778,Afif
+MODS 0850,HADABAT AL UWAYJA (JABAL AL AOUEJAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead,44.33602778,24.33286111,Ad Dawadimi
+MODS 0851,HADABAT AL UWAYJA-SE  (JABAL AL AOUEJAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead,44.335,24.33611111,Ad Dawadimi
+MODS 0156,HUDAYBAT AL KHUDANA (AR RDAINE),Prospect,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead; Zinc; Gold,44.27527778,24.35,Ad Dawadimi
+MODS 0809,HUDAYBAT AR RAJAJIL (UMM ERGABAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead; Zinc; Copper,44.38036111,24.356,Ad Dawadimi
+MODS 0145,SAMRAH (SAMRAH DISTRICT),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead; Zinc,44.33319444,24.35755556,Ad Dawadimi
+MODS 0814,SHAIB ABU DAAH (JABAL AL MANSHURAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Zinc,44.24969444,24.36108333,Ad Dawadimi
+MODS 0811,SHAIB HUMRUR-NW1 (UMM ERGABAH EAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Zinc; Lead; Copper,44.39080556,24.36305556,Ad Dawadimi
+MODS 0751,HADABAT AL MASLUKHAH (JABAL MANSHURAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead; Zinc; Copper,44.28286111,24.36494444,Ad Dawadimi
+MODS 0749,AL GILANI (E) (SAMRAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Lead,44.32963889,24.36616667,Ad Dawadimi
+MODS 0148,SAMRAH-NE4 (SAMRAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Zinc; Lead; Copper,44.37797222,24.36994444,Ad Dawadimi
+MODS 0799,SINFAN MUHARIBAH (SE) (AL ULOW SOUTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Gold; Zinc; Lead; Copper,44.37219444,24.41269444,Ad Dawadimi
+MODS 0121,GAHAB TAYR (GAHAB AT TAIR),Occurrence,Unclassified,Other / unclassified,Gold,Silver; Zinc; Lead; Wollastonite,44.48194444,23.59027778,Ad Dawadimi
+MODS 0120,SHAIB AL HISHAH (AL MOGRAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc; Lead,44.66944444,23.63472222,Ad Dawadimi
+MODS 4465,TUHAYY,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Tungsten,44.65438889,23.68152778,Ad Dawadimi
+MODS 1157,(AR RUWAYDAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Iron; Manganese,44.7025,23.75,Ad Dawadimi
+MODS 0064,UMM ASH SHALAHIB ZONE C,Prospect,"Epithermal Au,Ag-Zn-Cu barite",Epithermal (Al Amar type),Copper,Zinc; Iron; Gossan,45.09522222,23.7135,Ar Rayn
+MODS 0063,UMM ASH SHALAHIB ZONE A,Prospect,"Epithermal Au,Ag-Zn-Cu barite; Hydrothermal",Epithermal (Al Amar type),Copper,Gold,45.08891111,23.71395,Ar Rayn
+MODS 1511,UMM ASH SHALAHIB (EAST) (UMM ESH SHALAHIB),Occurrence,"Epithermal Au,Ag-Zn-Cu barite; Hydrothermal",Epithermal (Al Amar type),Copper,Lead; Zinc; Gold,45.0975,23.7147,Ar Rayn
+MODS 2094,UMM AS SHALAHIB ZONE E,Occurrence,"Epithermal Au,Ag-Zn-Cu barite; Volcanic; Hydrothermal; Hydrothermal Filling in Shear Zone",Epithermal (Al Amar type),Zinc,Copper; Lead; Silver,45.08611111,23.72361111,Ar Rayn
+MODS 0062,UMM ASH SHALAHIB ZONE D,Prospect,"Epithermal Au,Ag-Zn-Cu barite; Hydrothermal",Epithermal (Al Amar type),Gold,Copper,45.0939,23.7253,Ar Rayn
+MODS 1514,"UMM ASH SHALAHIB (WEST) (EL KHALA WEST,UMM ESH SHA",Occurrence,Unclassified,Other / unclassified,Iron,Copper,45.10194444,23.72741667,Ar Rayn
+MODS 0009,UMM ASH SHALAHIB (ZONE B),Prospect,"Epithermal Au,Ag-Zn-Cu barite; Volcanic sedimentary",Epithermal (Al Amar type),Gold,Copper; Zinc,45.09441389,23.7333,Ar Rayn
+MODS 1508,AS SIDRIYAH (BIR SIDRIYAH),Occurrence,Hydrothermal; Hydrothermal Filling in Shear Zone,Vein / shear-zone,Copper,,45.15388889,23.7411,Ar Rayn
+MODS 1523,SHAIB AL AMAR (AL AMAR SOUTH ),Occurrence,"Epithermal Au,Ag-Zn-Cu barite; Hydrothermal",Epithermal (Al Amar type),Copper,,45.06191944,23.76268056,Ar Rayn
+MODS 0162,HAMMAT AT TIN (HAMMAT AT TEEN),Occurrence,Auriferous quartz-vein; Hydrothermal; Hydrothermal Filling in Shear Zone,Vein / shear-zone,Copper,Gold,45.11033333,23.78138889,Ar Rayn
+MODS 0008,AL AMAR,Mine,"Epithermal Au,Ag-Zn-Cu barite; Volcanic; Hydrothermal",Epithermal (Al Amar type),Gold,Zinc; Copper,45.06954444,23.78161389,Ar Rayn
+MODS 3203,UMM AD DABA_SE (UMM AD DABAH),Occurrence,"Epithermal Au,Ag-Zn-Cu barite; Volcanic sedimentary",Epithermal (Al Amar type),Copper,Silver; Barites,45.0914,23.7969,Ar Rayn
+MODS 3204,AL AMAR AREA (UMM AD DABAH),Occurrence,"Epithermal Au,Ag-Zn-Cu barite; Volcanic sedimentary; Hydrothermal Filling in Shear Zone",Epithermal (Al Amar type),Copper,Zinc; Silver; Barites,45.08455556,23.81883333,Ar Rayn
+MODS 0071,UMM AD DABA (UMM AD DABAH),Prospect,"Epithermal Au,Ag-Zn-Cu barite",Epithermal (Al Amar type),Silver,Copper; Barites,45.08511111,23.83138889,Ar Rayn
+MODS 1522,AL HAJJAJI (AL HEDJA),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.22677778,23.67822222,Ar Rayn
+MODS 0075,SHAIB AL QADQAD (GITH GATH),Occurrence,Volcanic massive sulfide (VMS); Hydrothermal; Hydrothermal Filling in Shear Zone,VMS / volcanogenic,Zinc,Silver; Copper,45.32330556,23.71955556,Ar Rayn
+MODS 5103,SHAIB AL QADQAD (GITH GATH),Occurrence,Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Copper,,45.31861111,23.73113889,Ar Rayn
+MODS 5104,SHAIB UMM AL QATA (GITH GATH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.32108333,23.74011111,Ar Rayn
+MODS 1350,SHAIB HUJAYLA (HEJELA),Occurrence,Hydrothermal; Hydrothermal Filling in Shear Zone,Vein / shear-zone,Silver,Copper; Antimony,45.3472,23.8236,Ar Rayn
+MODS 0165,UMM AD DABA (N) (UMM AD DABAH),Prospect,"Epithermal Au,Ag-Zn-Cu barite",Epithermal (Al Amar type),Zinc,Copper,45.08619444,23.83722222,Ar Rayn
+MODS 2197,UMM AD DABA (NW) (UMM AD DABAH NW(TARGET 1),Prospect,"Epithermal Au,Ag-Zn-Cu barite",Epithermal (Al Amar type),Zinc,Copper; Lead; Silver,45.06878056,23.8438,Ar Rayn
+MODS 1524,SHAQRA AR RAMADIYAH (S)(JABAL AR RAMADIYAH SOUTH (MS6)),Occurrence,Hydrothermal; Hydrothermal Filling in Shear Zone,Vein / shear-zone,Copper,,45.0722,23.8444,Ar Rayn
+MODS 1512,SHAIB  ABU AWSHAZ (JABAL HAGRAN WEST),Occurrence,Hydrothermal; Hydrothermal Filling in Shear Zone,Vein / shear-zone,Copper,,45.14705556,23.85552778,Ar Rayn
+MODS 1528,SHAIB AL JUWAYYIF (S)  (AT TWAIF (MS3),Occurrence,Hydrothermal; Hydrothermal Filling in Shear Zone,Vein / shear-zone,Copper,,45.0519,23.8592,Ar Rayn
+MODS 1527,SHAIB AL JUWAYYIF  (AT TWAIF (MS3),Occurrence,Hydrothermal; Hydrothermal Filling in Shear Zone,Vein / shear-zone,Copper,,45.0508,23.8656,Ar Rayn
+MODS 1529,SHAQRA AR RAMADIYAH  (JABAL AR RAMADIYAH (MS1),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.0764,23.87,Ar Rayn
+MODS 1537,AL QUWAY (S) (JABAL HAGRAN WEST(GE 15),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Gold,45.13677778,23.87702778,Ar Rayn
+MODS 0122,SHAIB ABA AL IBLAN (UMM AL DDAM),Occurrence,Unclassified,Other / unclassified,Copper,Zinc; Wollastonite,44.68322222,23.79391667,Ad Dawadimi
+MODS 0125,SHAIB SUWAYHIB (UMM AL DDAM NORTHEAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Zinc; Lead,44.69019444,23.80536111,Ad Dawadimi
+MODS 0123,ASH SHUQRAN (UMM AL DDAM NORTHWEST),Occurrence,Unclassified,Other / unclassified,Copper,Zinc; Lead,44.64888889,23.81386111,Ad Dawadimi
+MODS 4467,(AR RUWAYDAH NORTH),Occurrence,Unclassified,Other / unclassified,Copper,,44.76172222,23.82436111,Ad Dawadimi
+MODS 1281,DAHLAT IBN HASAN (JABAL EITABY),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper,44.917,24.00091667,Ad Dawadimi
+MODS 2203,RI AL MISHAR (AT TAIBY(SW)),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.0142,23.89420278,Ar Rayn
+MODS 0163,RI AL MISHAR (AR RAMADIAH),Occurrence,Auriferous quartz-vein; Hydrothermal; Hydrothermal Filling in Shear Zone,Vein / shear-zone,Gold,Copper; Zinc,45.0522,23.9028,Ar Rayn
+MODS 1526,JABAL UMM AL FUHUD (WADI UMM AL FOHUD (MS4)),Occurrence,Hydrothermal; Hydrothermal Filling in Shear Zone,Vein / shear-zone,Copper,,45.02359722,23.9189,Ar Rayn
+MODS 1531,JABAL AL FAQISAH (AT TAYBI SOUTH),Occurrence,"Epithermal Au,Ag-Zn-Cu barite; Hydrothermal",Epithermal (Al Amar type),Copper,,45.01197222,23.91969444,Ar Rayn
+MODS 1353,AL QUWAY (QUDAY'IYAN),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Gold,45.13180833,23.92001944,Ar Rayn
+MODS 0164,JABAL AL WUHAYTI (JABAL AL UTAYBI (AT TAYBI),Prospect,"Epithermal Au,Ag-Zn-Cu barite; Hydrothermal; Hydrothermal Filling in Shear Zone",Epithermal (Al Amar type),Silver,Copper; Zinc,45.01691667,23.92394444,Ar Rayn
+MODS 1532,JABAL AL WUHAYTI(NE1) (AT TAYBI SOUTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.01452778,23.93322222,Ar Rayn
+MODS 1534,SHAIB UMM RAQABAH (AT TAYBI SOUTHEAST(MG1)),Occurrence,Hydrothermal; Hydrothermal Filling in Shear Zone,Vein / shear-zone,Copper,,45.06630556,23.93630556,Ar Rayn
+MODS 1536,AL QUWAY (E) (JABAL ASAFIR(GE16)),Occurrence,Hydrothermal; Magnitite-rich Fe-oxide Cu-Au (Kiruna-type),Fe-oxide Cu-Au,Copper,Chromium; Cobalt; Nickel,45.21128889,23.93823333,Ar Rayn
+MODS 1533,SHAIB MUHAYRIQAH (AT TAYBI SOUTHEAST (MG2)),Occurrence,Hydrothermal; Hydrothermal Filling in Shear Zone,Vein / shear-zone,Copper,,45.05141667,23.93858333,Ar Rayn
+MODS 1352,ABA AR RIHI (AL HAFIA),Occurrence,Hydrothermal Filling in Shear Zone; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Copper,Iron,45.03353889,23.96091667,Ar Rayn
+MODS 0173,JABAL AL UTAYBI (ABU AL BERRHI),Prospect,Porphyry Cu-Au-Mo; Hydrothermal Filling in Shear Zone,Porphyry,Copper,Zinc,45.00972222,23.96450278,Ar Rayn
+MODS 1538,JABAL AL UTAYBI (S) (AL EITABY(GE 13)),Occurrence,Porphyry Cu-Au-Mo; Hydrothermal; Hydrothermal Filling in Shear Zone,Porphyry,Copper,Gold,45.01383333,23.96966667,Ar Rayn
+MODS 0175,AL AWSHAZIYYAH (AUSSAGIYAH),Prospect,Auriferous quartz-vein,Vein / shear-zone,Gold,Copper,45.03216944,23.98585278,Ar Rayn
+MODS 0161,SHAIB MUTAYRHAH (RI' METTERHAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc; Iron,45.03936111,24.00513889,Ar Rayn
+MODS 0838,JABAL SHAMAL (JABAL SHEMAL),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Silver; Gold; Zinc,44.9814,24.0178,Ar Rayn
+MODS 0159,QALTAH (GUELTA),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Zinc,Copper,45.01038889,24.03913889,Ar Rayn
+MODS 5084,JABAL SHAMAL,Occurrence,,Other / unclassified,Copper,,44.97916667,24.01722222,Ar Rayn
+MODS 2236,NUKHAYLAN (NKHELAN(DR 88)),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Iron; Gold,44.9475,24.0269,Ad Dawadimi
+MODS 2093,MARQAN (MARJAN(DR 92),Prospect,"Epithermal Au,Ag-Zn-Cu barite; Volcanic; Hydrothermal",Epithermal (Al Amar type),Silver,Gold; Zinc; Copper; Lead,44.94702778,24.04411111,Ar Rayn
+MODS 0759,FIJHANI (FEIDHANNIE),Occurrence,Hydrothermal; Magnitite-rich Fe-oxide Cu-Au (Kiruna-type),Fe-oxide Cu-Au,Copper,Zinc; Iron,44.97194444,24.06211111,Ar Rayn
+MODS 0760,FIJHANI-W (FEIDHANNIE),Occurrence,Hydrothermal; Magnitite-rich Fe-oxide Cu-Au (Kiruna-type),Fe-oxide Cu-Au,Copper,,44.97597222,24.06622222,Ar Rayn
+MODS 0839,SHAIB AL HITLAWI(E) (FEIDHANNIE),Occurrence,Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Copper,Gold,44.97038333,24.08422222,Ar Rayn
+MODS 2204,SHAIB MARQAN-SE (MARJAN(5 KM NORTH(DR67),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.94180556,24.08744444,Ad Dawadimi
+MODS 0843,FIJHANI-SE (MENNAHI),Occurrence,Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Copper,,44.99575556,24.04523611,Ar Rayn
+MODS 0844,FIJHANI-SE1 (MENNAHI),Occurrence,Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Copper,,44.99861111,24.05,Ar Rayn
+MODS 0752,FIJHANI-SE2 (MENNAHI),Occurrence,Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Copper,Zinc; Iron,44.9986,24.0508,Ar Rayn
+MODS 0845,FIJHANI-SE4 (MENNAHI),Occurrence,Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Copper,Zinc; Iron; Gold,44.9986,24.0583,Ar Rayn
+MODS 0753,FIJHANI-SE6 (MENNAHI),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc; Iron; Gold,44.99711389,24.05907222,Ar Rayn
+MODS 0835,FIJHANI-SE-5 (MENNAHI),Occurrence,Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Copper,Silver; Zinc,44.98519444,24.05955556,Ar Rayn
+MODS 0142,FIJHANI-SE3 (MENNAHI),Occurrence,Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Zinc,Copper,44.99097222,24.05977778,Ar Rayn
+MODS 0701,SHAIB UMM THUMAM (MEHETMA SOUTHWEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.09722222,24.06433333,Ar Rayn
+MODS 0761,FIJHANI-NW (FEIDHANNIE),Occurrence,Hydrothermal; Magnitite-rich Fe-oxide Cu-Au (Kiruna-type),Fe-oxide Cu-Au,Copper,Gold; Zinc,44.98136111,24.06597222,Ar Rayn
+MODS 0758,RUDAYMAT AL KHANAQAH (RDEMAT EL KHANNAGAH,Occurrence,Hydrothermal; Magnitite-rich Fe-oxide Cu-Au (Kiruna-type),Fe-oxide Cu-Au,Copper,Zinc; Gold; Iron,44.99046667,24.06720833,Ar Rayn
+MODS 2235,SHAIB MARQAN-SE 2 (MARJAN(5 km north (DR 68)),Prospect,Volcanic massive sulfide (VMS); Hydrothermal,VMS / volcanogenic,Copper,Iron,44.94173333,24.08793333,Ad Dawadimi
+MODS 2233,SHAIB MARQAN-SE 1(MARJAN(5 KM NORTH,Occurrence,Volcanic massive sulfide (VMS); Hydrothermal,VMS / volcanogenic,Copper,,44.94269167,24.08944444,Ad Dawadimi
+MODS 0837,SHAIB MARQAN (WADI AL HARMALIYAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.93777778,24.09194444,Ad Dawadimi
+MODS 2231,SHAIB MARQAN-NE (MARJAN(10 KM NORTH (DR91),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.9517,24.0939,Ar Rayn
+MODS 2177,SHAIB MARQAN-NE 1(MARJAN(12KM NORTH;DHIS:MAR),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Iron,44.95611111,24.095,Ar Rayn
+MODS 2205,SHAIB MARQAN-NE2 (MARJAN(10 KM NORTH(DR67),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.9569,24.0969,Ar Rayn
+MODS 2232,SHAIB MARQAN-NE3 (MARJAN(10 KM NORTH (DR75),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.955,24.09805556,Ar Rayn
+MODS 0763,SHAIB AL GHURAYRI-W (WADI AL HARMALIYAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Manganese,44.96675,24.10336111,Ar Rayn
+MODS 0157,SHAIB AL GHURAYRI (WADI AL HARMALIYAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Silver; Zinc,44.96675,24.10336111,Ar Rayn
+MODS 0754,MASANI AL KHANAQAH,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.99394444,24.06847222,Ar Rayn
+MODS 0700,SHAIB ATH THUMAYYILAH (MEHETMA),Occurrence,Intrusion - related Au-Cu Vein; Hydrothermal,Vein / shear-zone,Copper,Chromium,45.12563889,24.09955556,Ar Rayn
+MODS 0840,SHAIB AL GHURAYRI(E)  (WADI AL HARMALIYAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.99361111,24.10611111,Ar Rayn
+MODS 1966,WADI AL WUHAYTI (WADI AL WEHAITY EAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.06011111,24.13411111,Ar Rayn
+MODS 1963,WADI AL WUHAYTI-SE (WADI AL WEHAITY),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.02702778,24.14480556,Ar Rayn
+MODS 1356,SHAIN IBN YAHYA-W (SW) (JABAL AL WEHAITI),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.0803,24.1464,Ar Rayn
+MODS 1969,WADI AL WUHAYTI (WADI AL WEHAITY(JF35)),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.0264,24.1475,Ar Rayn
+MODS 1973,AS SUDAYRI (SDERI(W-NW),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.0308,24.1564,Ar Rayn
+MODS 1967,SHAIN IBN YAHYA (SDERI),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Silver,45.09766667,24.16327778,Ar Rayn
+MODS 0841,SHAIB AL GHURAYRI-NW (WADI ABU MARWAH),Occurrence,Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Zinc,Iron; Silver; Copper; Gold,44.97265,24.12188889,Ar Rayn
+MODS 1987,JABAL AL UWAYQIR-S (DWAYRAH(JF 40)),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.9558,24.1353,Ar Rayn
+MODS 1983,JABAL AL UWAYQIR-S1 (DWAYRAH(JF42)),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.9692,24.1358,Ar Rayn
+MODS 1985,JABAL AL UWAYQIR-S2 (DWAYRAH(JF41),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.95406667,24.1379,Ar Rayn
+MODS 1964,JABAL AL UWAYQIR-S3 (DWAIRAH),Occurrence,Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Copper,,44.95977778,24.14230556,Ar Rayn
+MODS 1984,JABAL AL UWAYQIR-S4 (DWAYRAH(JF34),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.9597,24.1511,Ar Rayn
+MODS 1996,TALAT UMM JURF (DWAYRAH(JF43)),Occurrence,Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Copper,,44.97925,24.15866667,Ar Rayn
+MODS 1970,JABAL AL UWAYQIR-S 6 (DWAIRAH(JF44),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.97158333,24.16016667,Ar Rayn
+MODS 1971,JABAL AL UWAYQIR-S5 (DWAIRAH(JF47),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.97086667,24.16056667,Ar Rayn
+MODS 2000,AD DUWAYRAH-SW (DWAYRAH 2KM WSW(JF51),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.9764,24.165,Ar Rayn
+MODS 2001,AD DUWAYRAH-SW1 (DWAYRAH 1.5KM W (JF50),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.97758333,24.17291667,Ar Rayn
+MODS 1997,JABAL AL UWAYQIR-S7 (DWAYRAH 3KM W(JF 17),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.96625,24.17411111,Ar Rayn
+MODS 2002,AD DUWAYRAH (NW1) DWAYRAH (JF49),Occurrence,Hydrothermal; Magnitite-rich Fe-oxide Cu-Au (Kiruna-type),Fe-oxide Cu-Au,Copper,,44.978,24.17480556,Ar Rayn
+MODS 0762,SHAIB UMM UTHAYLAH (WADI LADDA),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Silver; Lead; Zinc; Copper,44.92461111,24.17533333,Ad Dawadimi
+MODS 2003,AD DUWAYRAH-NW2 (DWAYRAH 1.5 KM NW (JF48),Occurrence,Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Copper,Silver,44.97763889,24.17575,Ar Rayn
+MODS 1993,JABAL AL UWAYQIR-SE (DWAYRAH 2KM WNW(JF 16),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.9669,24.17722222,Ar Rayn
+MODS 0764,JABAL AL UWAYQIR-SE1 (WADI AL HARMALIYAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc,44.95441389,24.1781,Ar Rayn
+MODS 1968,SHAIB AS SUDAYRI ASH SHAMALI (SDERI W),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.10557222,24.1653,Ar Rayn
+MODS 1995,AD DUWAYRAH-S (DWAYRAH 4KM SW),Occurrence,Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Copper,,44.98288889,24.16863889,Ar Rayn
+MODS 0083,AD DUWAYRAH-SE1 (UMM AN NRHALE),Occurrence,Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Copper,Zinc,44.99025,24.17036111,Ar Rayn
+MODS 1957,AL MADARAH (AN NAKHUR(JF61)),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.05060278,24.17280278,Ar Rayn
+MODS 0076,AD DUWAYRAH (UMM HIDJA),Occurrence,Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Zinc,Copper; Iron,44.98141667,24.175,Ar Rayn
+MODS 0084,AD DUWAYRAH-E (MAKHIAT),Occurrence,Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Copper,,44.99033333,24.17551667,Ar Rayn
+MODS 1972,AL QIDRAWIYAH-W (SDERI(NW)),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.11158333,24.17602778,Ar Rayn
+MODS 0082,AD DUWAYRAH-N (UMM HAAMS EAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc,44.98439722,24.18,Ar Rayn
+MODS 1965,AL MADARAH-N (AN NAKHUR),Prospect,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.10680556,24.18636111,Ar Rayn
+MODS 1975,SHAIB AL AKHDER (AS SFAYRAT WEST),Prospect,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.10680556,24.18638889,Ar Rayn
+MODS 1962,MUTIAH -S (MUTI'AH SOUTH),Prospect,Volcanic massive sulfide (VMS); Volcanic sedimentary,VMS / volcanogenic,Zinc,Copper,45.06941667,24.19022222,Ar Rayn
+MODS 1976,MUTIAH-SE (MUTIAG NORTH;MUTI'AH E-SE(JF;DHIS:MUN)),Prospect,Volcanic massive sulfide (VMS),VMS / volcanogenic,Zinc,Copper,45.07719444,24.20075,Ar Rayn
+MODS 1959,SHAIB ABU MAHARIS-S (AS SFAYRAT),Occurrence,Sedimentary rocks,Other / unclassified,Copper,,45.12371944,24.20718056,Ar Rayn
+MODS 1958,SHAIB ABU MAHARIS (AS SFAYRAT(JF36;DHIS:ASF)),Occurrence,Magnitite-rich Fe-oxide Cu-Au (Kiruna-type); Unclassified,Fe-oxide Cu-Au,Copper,Iron,45.12524444,24.20934444,Ar Rayn
+MODS 1961,SHAIB ABU MAHARIS-N (AS SFAYRAT),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.1261,24.2161,Ar Rayn
+MODS 1960,SHAIB ABU MAHARIS-N1(AS SFAYRAT),Occurrence,Unclassified,Other / unclassified,Copper,Iron,45.12427778,24.21950833,Ar Rayn
+MODS 0080,MUTIAH(WADI MUTI-AH WEST),Occurrence,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Copper,,45.04752778,24.22038889,Ar Rayn
+MODS 0078,JABAL AL AQIR (JABAL AJAIR EAST),Prospect,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.9897,24.2267,Ar Rayn
+MODS 0079,JABAL AL UWAYQIR (UMM HAAMS NORTHWEST),Occurrence,Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Copper,,44.97110167,24.1872,Ar Rayn
+MODS 0081,JABAL HUTAYYIBAH (UMM HAAMS NORTH),Prospect,Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Copper,Zinc,44.97634722,24.18896111,Ar Rayn
+MODS 1982,JABAL AL UWAYQIR-NW (DWAYRAH(JF18),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.96,24.1925,Ar Rayn
+MODS 0823,SHAIB AL GHURABAH-N (QABRAN),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead,44.43375,24.19925,Ad Dawadimi
+MODS 0154,MASAL (MASEL),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Zinc,Copper,44.52908333,24.23763889,Ad Dawadimi
+MODS 0077,JABAL AL MUHRAQ (AL MAHTAG),Prospect,Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Copper,,45.01654444,24.2362,Ar Rayn
+MODS 1988,JABAL ABU RUKHAYM-W (KHNAIGUIYAH((AREA 4),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.04980833,24.24500833,Ar Rayn
+MODS 0086,ABU MARWAH,Occurrence,Auriferous quartz-vein; Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Gold,Copper; Zinc; Silver,44.99247222,24.24633333,Ar Rayn
+MODS 1977,SOUTH OF AL KHUNAYQIYAH FARM (KHNAIGUIYAH(AREA18;DHIS:KN),Occurrence,Volcanic massive sulfide (VMS); Hydrothermal,VMS / volcanogenic,Copper,,45.07294444,24.24883333,Ar Rayn
+MODS 4500,JABAL ABU RUKHAYM-E (KHNAIGIYAH),Prospect,Sedimentary rocks,Other / unclassified,Zinc,Copper,45.07294444,24.24883333,Ar Rayn
+MODS 1994,SOUTH WEST OF AL KHUNAYQIYAH FARM  (KHNAIGUIYAH(AREA 18; LAYE D),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Zinc,Manganese,45.0625,24.25083333,Ar Rayn
+MODS 0842,SHAIN DASMAN (WADI LADDA),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Zinc,Copper; Silver; Gold,44.9853,24.2564,Ar Rayn
+MODS 1980,WADI AL KHIS (KHNAIGUIYAH(AREA18;LAYERA)),Prospect,Volcanic sedimentary,VMS / volcanogenic,Copper,,45.0606,24.2567,Ar Rayn
+MODS 2265,WADI HARMALIYAH  (KHNAIGUIYAH AREA;DHIS:AK),Prospect,Hydrothermal,"Hydrothermal, unspecified",Zinc,Copper; Iron; Manganese,45.1128,24.2572,Ar Rayn
+MODS 1979,WEST AL KHUNAYQIYAH FARM (KHNAIGUIYAH(AREA18;LAYERA;DHIS:K1B),Prospect,Hydrothermal,"Hydrothermal, unspecified",Copper,Lead; Zinc; Manganese,45.06666667,24.26416667,Ar Rayn
+MODS 3150,ORE BODY4-E (KHNAIGUIYAH;),Prospect,Volcanic sedimentary,VMS / volcanogenic,Zinc,Silver; Lead; Copper,45.0922,24.2683,Ar Rayn
+MODS 2195,AL KHUNAYQIIYAH WEST ORE BODY 3 (KHNAIGUIYAH(AREA 1 WEST),Prospect,Unclassified,Other / unclassified,Manganese,Copper; Gold,45.08522222,24.26858333,Ar Rayn
+MODS 0769,SOUTH WEST-1 OF AL KHUNAYQIYAH FARM  (KHNAIGUIYAH),Prospect,Volcanic sedimentary,VMS / volcanogenic,Copper,Zinc; Barites,45.0528,24.2686,Ar Rayn
+MODS 1992,DAHLAT UMM HISHAH-S (BIR AL KHEAS W(JH52)),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,45.01388889,24.26861111,Ar Rayn
+MODS 0772,AL KHUNAYQIYAH SOUTH OF ORE BODY 2 (KHNAIGUIYAH),Mining Project,Hydrothermal,"Hydrothermal, unspecified",Zinc,Copper,45.09083333,24.26888889,Ar Rayn
+MODS 0766,JABAL AL AQIR (DWARA),Occurrence,Cu-Au Quartz-Carbonate vein/Shear; Hydrothermal,Vein / shear-zone,Copper,Zinc,45.00580556,24.27052778,Ar Rayn
+MODS 1991,DAHLAT UMM HISHAH-S1(SMERAN (JF70);BIR AL KHEAS AREA),Occurrence,Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Copper,,45.00869444,24.27080556,Ar Rayn
+MODS 1551,BIR AL KHIS (WADI LADDA(BH1),Occurrence,Low-sulfide Au-quartz vein; Hydrothermal,Vein / shear-zone,Silver,Copper,45.04272222,24.27341667,Ar Rayn
+MODS 2028,WADI KHIRAQIN ( RAYSH),Occurrence,Volcanic; Unclassified,Other / unclassified,Copper,,41.99980556,18.682,Asir
+MODS 0472,SAABAN (JABAL SA'ABAN),Prospect,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc,41.94275,18.87763889,Asir
+MODS 2029,AL MUNAYZIR,Occurrence,Volcanic; Unclassified,Other / unclassified,Copper,,41.91683333,18.94455556,Asir
+MODS 1189,WADI HUYAM (JABAL BAQARATAYN),Occurrence,Unclassified,Other / unclassified,Silver,Copper; Gold,41.7885,19.01913889,Asir
+MODS 2695,AL MEHDADAH,Prospect,Sedimentary exhalative Zn-Pb,Other / unclassified,Gossan,Silver; Copper; Gold; Zinc,41.79258333,19.12533333,Asir
+MODS 0469,WADI YABAH (YIBA),Prospect,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc; Gold,41.81641667,19.15575,Asir
+MODS 1188,WADI KARAWAN AL HASHRAJ (MUKAYLAH),Occurrence,Unclassified,Other / unclassified,Copper,Silver; Gold,41.70333333,19.24166667,Asir
+MODS 0474,WADI SHISA(SISHA),Occurrence,Unclassified,Other / unclassified,Copper,Molybdenum,41.56038889,19.20919444,Asir
+MODS 0476,AS SALLAH (SUQ AL KHAMIS),Occurrence,Unclassified,Other / unclassified,Copper,,41.53461111,19.21425,Asir
+MODS 2725,AL KHABARAH (SUQ AL ITHNAYN NORTH),Occurrence,Unclassified,Other / unclassified,Gold,Copper,41.56444444,19.91694444,Asir
+MODS 2724,WADI FIQ (WADI FIG 3),Occurrence,Unclassified,Other / unclassified,Copper,,41.52452778,19.95938889,Asir
+MODS 0029,WADI FIQ (WADI FIG),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Copper,Gold; Zinc; Gossan,41.51666667,20.0,Asir
+MODS 0028,BANI FARWAH (WADI FIQ SOUTH),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Copper,Zinc; Gold,41.51666667,20.05,Asir
+MODS 1186,WADI AL HAQU (MUKAYLAH),Occurrence,Unclassified,Other / unclassified,Copper,Silver,41.81333333,19.18833333,Asir
+MODS 1162,ASH SHAQIQ,Occurrence,Unclassified,Other / unclassified,Copper,,41.91677778,19.65025,Asir
+MODS 0036,JABAL AL HALA (AJIBAH 6KM EAST),Occurrence,Unclassified,Other / unclassified,Copper,,41.99136111,19.69577778,Asir
+MODS 1161,WADI ADAMAH-S (A'DEMA ASH SHAMRAN AREA),Occurrence,Unclassified,Other / unclassified,Copper,,41.93333333,19.76666667,Asir
+MODS 1092,WADI ADAMAH (WADI TALQ),Prospect,Unclassified,Other / unclassified,Copper,Zinc,41.93497222,19.78925,Asir
+MODS 1093,WADI ADAMAH-NW  (WADI FARSH),Occurrence,Unclassified,Other / unclassified,Copper,Silver; Gold,41.9,19.80663889,Asir
+MODS 1102,WADI RIMAH  (AL MAHTRIQ),Prospect,Unclassified,Other / unclassified,Copper,Zinc,41.96388889,19.82222222,Asir
+MODS 1094,SHAIB KARM-E (JABAL AL MUSH),Occurrence,Unclassified,Other / unclassified,Copper,,41.92777778,19.82777778,Asir
+MODS 0685,SHAIB KARM  (SHABAT AL HAMRA),Occurrence,Unclassified,Other / unclassified,Copper,Zinc; Gossan; Gold,41.91,19.82777778,Asir
+MODS 0646,ABU HADID,Prospect,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc; Silver; Gossan,41.98333333,19.83333333,Asir
+MODS 1187,AS SUDARAH (MUKAYLAH),Occurrence,Unclassified,Other / unclassified,Copper,Silver; Gold,41.71,19.34833333,Asir
+MODS 1163,AL BARIK (THURAYBAN),Occurrence,Unclassified,Other / unclassified,Copper,,41.71255556,19.60086111,Asir
+MODS 0709,WADI AL JUF (BUBIR),Occurrence,Unclassified,Other / unclassified,Lead,Silver; Zinc; Antimony; Copper,41.78386111,19.85066667,Asir
+MODS 1099,WADI THARAD (JABAL RUMUR),Occurrence,Sedimentary rocks,Other / unclassified,Copper,,41.75,20.16666667,Asir
+MODS 0648,ABU HADID-E (SHABAT AS SUQAH),Prospect,Volcanic,VMS / volcanogenic,Copper,Silver; Zinc,41.98333333,19.85,Asir
+MODS 0647,ABU HADID-E (SIQAM AS SAWAN),Prospect,Volcanic,VMS / volcanogenic,Copper,Silver; Gold; Zinc; Gossan,41.98333333,19.86666667,Asir
+MODS 1165,WADI SIQAM,Occurrence,Unclassified,Other / unclassified,Lead,Zinc; Copper; Silver,41.99152778,19.87163889,Asir
+MODS 1263,WADI SIQAM-NE (AL HASHIYAH),Occurrence,Unclassified,Other / unclassified,Gossan,Copper,41.99305556,19.8725,Asir
+MODS 1164,WADI RANYAH (WADI RANYAH PROSPECT),Occurrence,Unclassified,Other / unclassified,Copper,Silver,41.8,19.91666667,Asir
+MODS 0644,WADI AL KHANAQ (AL WAKABAN),Occurrence,Unclassified,Other / unclassified,Copper,Zinc; Gossan,41.98333333,19.91666667,Asir
+MODS 4822,WADI IBN AN NAA  (GO 14),Occurrence,Unclassified,Other / unclassified,Gossan,Gold; Copper; Iron,41.995,19.94,Asir
+MODS 0639,AL QADMAH (JADMAH),Mine,Unclassified,Other / unclassified,Copper,Silver; Gold; Zinc,41.97547222,19.98888889,Asir
+MODS 1073,WADI HANIF-S (BENGERDAN),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc,41.98405556,20.06558333,Asir
+MODS 4663,AL JUHFAH  (AL GOHAFA),Occurrence,Epithermal,Epithermal (Al Amar type),Gold,Copper; Lead; Zinc,41.93805556,20.08383333,Asir
+MODS 0642,WADI HANIF (QIRDAN),Occurrence,Volcanic,VMS / volcanogenic,Copper,Zinc; Gossan,41.975,20.11666667,Asir
+MODS 1076,WADI KUTAYNAH-S (ASSOUS),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Silver; Gold,41.96416667,20.14888889,Asir
+MODS 0027,JABAL AL ABLA (ABLAH BRECCIA PIPE),Prospect,Hydrothermal,"Hydrothermal, unspecified",Gold,Lead; Copper; Molybdenum; Fluorite,41.91716667,20.16477778,Asir
+MODS 1074,WADI KUTAYNAH-E (TENADEB),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc,41.99527778,20.16694444,Asir
+MODS 1075,WADI KUTAYNAH-NW (ASSOUS),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Silver,41.95805556,20.17222222,Asir
+MODS 0031,JABAL MURAYYI ( MURRYYI),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Silver,41.56666667,20.11666667,Asir
+MODS 0030,WADI KILWA (WADI KHADHRA),Prospect,Mafic and ultramafic intrustions; Hydrothermal,"Hydrothermal, unspecified",Copper,Silver; Nickel; Gossan; Basalt,41.45183333,20.15647222,Asir
+MODS 0032,UMM AR RIHI,Occurrence,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Silver; Zinc; Copper,41.52722222,20.16622222,Asir
+MODS 3465,JABAL AL ABLA-N (ABLAH),Occurrence,Unclassified,Other / unclassified,Copper,Lead,41.91491667,20.18369444,Asir
+MODS 1113,WADI IBN AN NAA (WADI ABINNAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead; Gold; Copper,41.93738889,20.19825,Asir
+MODS 1107,SHAIB TAYYIBAT AL ASM(GADMAT SHARIAN),Occurrence,,Other / unclassified,Copper,Zinc; Silver,42.00413889,20.21905556,Asir
+MODS 1079,WADI AL KHUDAYRA (WADI QURDAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.99583333,20.22055556,Asir
+MODS 1080,WADI AL KHUDAYRA (GHADMAT SHARYAN),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Silver,41.99583333,20.22055556,Asir
+MODS 0643,WADI AL HAJIJ  (AHDAIRAH),Occurrence,Volcanic,VMS / volcanogenic,Copper,Zinc,41.99027778,20.22083333,Asir
+MODS 1081,WADI AL HAJIJ-S (HAJEEJ MINE),Prospect,Hydrothermal,"Hydrothermal, unspecified",Copper,Silver; Zinc,41.96566667,20.22719444,Asir
+MODS 0645,WADI KUTAYNAH (IKTINAH),Prospect,Volcanic,VMS / volcanogenic,Copper,Zinc,41.96505556,20.23005556,Asir
+MODS 1115,SHAIB SHURAY,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.93272222,20.24991667,Asir
+MODS 0023,JABAL AL MUFALLAK (JABAL BUDIYAH),Occurrence,Stratiform deposits; Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Zinc,41.75,20.55,Asir
+MODS 1101,JABAL AL MUFALLAK (JABAL RAFA),Occurrence,Stratiform deposits,Other / unclassified,Copper,Silver,41.75,20.55,Asir
+MODS 0021,JABAL AL MUFALLAK (JABAL BUDIYAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Silver; Zinc,41.74677778,20.55047222,Asir
+MODS 5110,JABAL AYSAN  (Umm Mrouh),Occurrence,Volcanic,VMS / volcanogenic,Copper,,41.43797222,20.26933333,Asir
+MODS 0463,JABAL RABDHAN (RABATHAN),Prospect,Volcanic massive sulfide (VMS); Volcanic sedimentary,VMS / volcanogenic,Copper,Silver; Gold,41.40958333,20.41638889,Asir
+MODS 1106,SHAIB AL QURAHAH(ABU SYDRA),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Zinc; Copper; Gold,41.96561111,20.30486111,Asir
+MODS 1105,SHAIB AL KHIDR(AL MUKAISRAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Zinc; Silver; Copper; Lead,41.95819444,20.3375,Asir
+MODS 4487,SHAIB KHARBAQ (BMJ020),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper,41.88527778,21.43527778,Asir
+MODS 0044,HAWIL,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Quartz,41.46113889,21.03633333,Asir
+MODS 0022,JABAL AL MUFALLAK (JABAL BUDIYAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.74705556,20.55052778,Asir
+MODS 2685,AL IRQAYN (AL HERQAYN),Occurrence,Unclassified,Other / unclassified,Copper,,41.76388889,21.325,Asir
+MODS 1085,SHAIB AS SUHAYRA (SHU'AYR),Occurrence,Unclassified,Other / unclassified,Gold,Copper,41.74902778,21.37980556,Asir
+MODS 4523,AL HUDAYBA (WADI AL BAHRAH NORTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Iron; Silver; Copper,41.77916667,21.71944444,Asir
+MODS 4522,AL GHARIF-NW,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Barites,Copper; Zinc; Silver,41.74633333,21.75383333,Asir
+MODS 2726,JABAL AL HAYLAH-N (WADI QANUNAH 7),Occurrence,Unclassified,Other / unclassified,Copper,,41.40419444,19.08686111,Asir
+MODS 0475,JIBAL AL URM (WEST GOSSAN),Occurrence,Unclassified,Other / unclassified,Nickel,Copper; Zinc,41.30602778,19.13363889,Asir
+MODS 2705,UMM AR RAMTH-W (UMM AR RUMF),Prospect,Unclassified,Other / unclassified,Copper,Silver,41.35258333,19.15838889,Asir
+MODS 2729,JABAL UMM AR RAMTH-W 1 (WADI QANUNAH 3),Occurrence,Unclassified,Other / unclassified,Copper,,41.38661111,19.16347222,Asir
+MODS 0473,JABAL UMM AR RAMTH (SUQ AL KHAMIS WEST),Prospect,Unclassified,Other / unclassified,Copper,Gold,41.40488889,19.16633333,Asir
+MODS 2730,JABAL UMM AR RAMTH-N (WADI QANUNAH 2),Occurrence,Unclassified,Other / unclassified,Copper,Gold,41.40302778,19.17391667,Asir
+MODS 2727,JIBAL AL URM-NE (WADI QANUNAH 6),Occurrence,Unclassified,Other / unclassified,Copper,,41.34702778,19.17847222,Asir
+MODS 3887,WADI AL ASDA,Occurrence,Unclassified,Other / unclassified,Gold,Copper; Molybdenum; Arsenic; Silver,41.31861111,19.66930556,Asir
+MODS 3888,WADI AL ASDA-W,Occurrence,Unclassified,Other / unclassified,Silver,Copper; Lead; Zinc,41.31861111,19.66930556,Asir
+MODS 1342,JAFAN (JABAL AL HAMATIN),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Gold,41.36361111,20.10166667,Asir
+MODS 1341,AL MASHAYIAH  (ASSIFAR),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Gossan; Gold,41.34166667,20.10277778,Asir
+MODS 1320,AL QIHF (ARQUB AL HAZIM),Occurrence,Unclassified,Other / unclassified,Copper,Silver; Gossan,41.40361111,20.11111111,Asir
+MODS 1340,AL SALMAN (SHIB ASSIDAR),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Copper,,41.375,20.15277778,Asir
+MODS 1339,UMM AL KHABATH,Prospect,Unclassified,Other / unclassified,Copper,Zinc; Gossan; Silver,41.39222222,20.17305556,Asir
+MODS 1338,AL HIJRAN (JABAL NAHLAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.3,20.21944444,Asir
+MODS 1336,AL HIDWAN-S (HUSH AL SALMAN),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.3425,20.23277778,Asir
+MODS 3008,WADI ARAR (WADI IYAR),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Zinc,Copper,40.52927778,20.17661111,Asir
+MODS 3009,BIR MUTHIBAH-SW (BI'R AL MUTAYBAH ),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Silver; Zinc,40.29702778,20.28963889,Asir
+MODS 2831,BIR MUTHIBAH (BI'R AL MUTAYBAH 10/A ),Occurrence,Unclassified,Other / unclassified,Copper,,40.30616667,20.29452778,Asir
+MODS 5111,JABAL HIDA (HAGHA AL AALA),Occurrence,Volcanic,VMS / volcanogenic,Copper,Zinc,40.41588889,20.32433333,Asir
+MODS 2088,SHAIB ASH SHIHB (GHUMAYGAH NORTHWEST),Occurrence,Unclassified,Other / unclassified,Gossan,Zinc; Copper; Lead,40.35611111,20.32725,Asir
+MODS 1140,JABAL HIDA (NAKHL AN NILAH),Occurrence,Volcanic,VMS / volcanogenic,Silver,Copper; Gold,40.42130556,20.33147222,Asir
+MODS 1135,WADI MANSA-E (WADI MINSAH EAST),Occurrence,Unclassified,Other / unclassified,Copper,Lead,40.6375,20.34166667,Asir
+MODS 1335,AL HIDWAN (KHARB AL RAHYOUT),Occurrence,Unclassified,Other / unclassified,Copper,Gold; Silver,41.34194444,20.23972222,Asir
+MODS 1319,ALQARAH (BAYT AL FAGGAR),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.31472222,20.29277778,Asir
+MODS 1317,WADI QURAYSH (UMM AL MAHAL),Occurrence,Unclassified,Other / unclassified,Copper,,41.37222222,20.29694444,Asir
+MODS 0049,SHAIB MANDAHAH (WADI MANDAHAH,Prospect,Volcanic,VMS / volcanogenic,Gold,Zinc; Copper; Gossan,41.34861111,20.31805556,Asir
+MODS 0048,MAHAWIYAH  S-W (MA'ADAN),Prospect,Volcanic; Unclassified,Other / unclassified,Zinc,Silver; Copper; Gold,41.33527778,20.33138889,Asir
+MODS 0046,MAHAWIYAH(ABU AL MAADAN),Occurrence,Unclassified,Other / unclassified,Gold,Silver; Copper,41.36055556,20.35222222,Asir
+MODS 0047,SHAIB ALMURATH (ASSWADA),Occurrence,Auriferous quartz-vein; Unclassified,Vein / shear-zone,Gold,Silver; Copper,41.35833333,20.36111111,Asir
+MODS 1312,MANDAHAH  AS SULFA (JABAL HARIQ),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.36027778,20.36166667,Asir
+MODS 2701,JABAL RABDHAN S,Prospect,Volcanic massive sulfide (VMS); Volcanic sedimentary,VMS / volcanogenic,Copper,Zinc,41.40594444,20.40702778,Asir
+MODS 1309,WADI HALAIYIL (UMM AL JANADAL),Occurrence,Unclassified,Other / unclassified,Gold,Copper; Gossan,41.36166667,20.42083333,Asir
+MODS 1310,WADI HALAYIL N (KHAYAL AL MASNA'AH),Occurrence,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Copper; Zinc; Silver,41.35277778,20.43055556,Asir
+MODS 0045,AL QISARAH  (RI' AS SSIFER),Occurrence,Volcanic sedimentary; Unclassified,VMS / volcanogenic,Copper,Silver; Zinc,41.1,20.46666667,Asir
+MODS 3007,WADI AYTHAN (WADI AL FAQLI),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,40.25911111,20.35741667,Asir
+MODS 2715,WADI AL UNAYQAH (GHUMAYQAH NORTHEAST),Occurrence,Unclassified,Other / unclassified,Silver,Copper,40.43263889,20.3585,Asir
+MODS 3006,JABAL BAUDAN (WADI AL LITH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Gold; Cobalt,40.44722222,20.45,Asir
+MODS 1134,JABAL ABU SADI,Occurrence,Volcanic,VMS / volcanogenic,Copper,Gold; Silver,40.03416667,20.45091667,Asir
+MODS 2714,JABAL ABU SADI-N,Occurrence,Unclassified,Other / unclassified,Copper,,40.02638889,20.46388889,Asir
+MODS 3004,AD DIMAH (JABAL QALQAL),Occurrence,Volcanic,VMS / volcanogenic,Copper,,40.71111111,20.51527778,Asir
+MODS 1138,WADI AL AKHMAS (WADI GHALAH ),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper,40.2,20.51666667,Asir
+MODS 1141,WADI NAHRA (WADI HARGH,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Gold; Copper; Lead,40.31666667,20.63333333,Asir
+MODS 2703,SHAIB MUTAANAH (BILAJAMAH),Prospect,Hydrothermal,"Hydrothermal, unspecified",Zinc,Silver; Copper,41.36666667,20.51666667,Asir
+MODS 2702,JABAL AL MALHA-SW (MULHAL 2),Prospect,Volcanic,VMS / volcanogenic,Silver,Gold; Copper; Gossan,41.35833333,20.525,Asir
+MODS 0466,JABAL AL MALHA (MULHAL),Prospect,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Lead; Silver,41.37847222,20.54397222,Asir
+MODS 0465,SHAIB MUHRE (MEHAID),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc; Gold,41.375,20.55833333,Asir
+MODS 2704,JABAL RABDHAN-N (RABATHAH NORTH),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Copper,Zinc,41.40833333,20.56944444,Asir
+MODS 2827,SHAIB MUHRE-NE (JABAL MOHR),Occurrence,Hydrothermal; Unclassified,"Hydrothermal, unspecified",Copper,Zinc; Silver; Gossan,41.38611111,20.575,Asir
+MODS 0464,SHAIB AT TAYR (SHA'AB AT TARE),Prospect,Volcanic massive sulfide (VMS); Volcanic,VMS / volcanogenic,Copper,Silver; Zinc; Gold,41.38883333,20.59511111,Asir
+MODS 0468,AL QIHAB,Prospect,Unclassified,Other / unclassified,Copper,Gold; Barites,41.39288889,20.68275,Asir
+MODS 3017,AL JABALAT-S (JIBALAT SOUTH),Prospect,Hydrothermal,"Hydrothermal, unspecified",Molybdenum,Copper; Tin; Bismuth,41.23305556,20.70047222,Asir
+MODS 0467,MULQATAH,Prospect,Hydrothermal,"Hydrothermal, unspecified",Copper,Silver; Zinc; Gold,41.38144444,20.75444444,Asir
+MODS 1136,WADI DHARA (WADI HARGH ),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Silver; Copper,40.31666667,20.75,Asir
+MODS 3005,WADI AL LITH (WADI AL FILH),Occurrence,Volcanic,VMS / volcanogenic,Copper,Gold,40.53333333,20.82222222,Asir
+MODS 2089,BIR AL HUSNIYAH (WADI SADIYAH),Occurrence,Unclassified,Other / unclassified,Copper,Cobalt; Nickel,40.2,20.83333333,Asir
+MODS 2741,JABAL SALM-NE,Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Copper; Silver,42.38930556,20.78536111,Asir
+MODS 4388,JIBAL GHALLAH-N(BIR NAMI NORTH),Occurrence,Unclassified,Other / unclassified,Gold,Copper,42.41666667,21.75,Asir
+MODS 2246,SINDAT AL JIZAH(RANYAH VILLAGE),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,42.75641667,21.45675,Asir
+MODS 4005,DIL AL GHUTHAYRA (SHAIB LAMISAH),Prospect,Volcanic sedimentary,VMS / volcanogenic,Graphite,Copper,42.60119444,22.54669444,Afif
+MODS 2095,SHAIB AL LAMISAH (SHA'IB LAMISAH),Prospect,Volcanic sedimentary,VMS / volcanogenic,Copper,Silver; Zinc,42.50977778,22.58161111,Afif
+MODS 2178,SHAIB AL LAMISAH-N (SHA'IB LAMISAH NORTH GOSSAN),Prospect,Volcanic sedimentary,VMS / volcanogenic,Zinc,Silver; Copper; Gold,42.50658333,22.62430556,Afif
+MODS 3276,BI'R AT TAWILAH-SE1,Prospect,Granitic intrsions; Unclassified,Other / unclassified,Tungsten,Copper; Tin; Fluorite,42.73094444,22.75386111,Afif
+MODS 2688,BI'R AT TAWILAH-N,Prospect,Hydrothermal,"Hydrothermal, unspecified",Tungsten,Tin; Copper; Lead; Fluorite,42.71861111,22.77597222,Afif
+MODS 3329,DIL AL MANTHURAH-SW(GHUTHAYLIB),Occurrence,Unclassified,Other / unclassified,Copper,Lead; Gold; Silver,42.72425,22.82491667,Afif
+MODS 0040,MA'MILAH,Prospect,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Copper; Silver,41.30847222,21.06169444,Asir
+MODS 2021,WADI TWAYRIQ,Occurrence,Volcanic,VMS / volcanogenic,Copper,Zinc; Lead,40.36,21.43563889,Jiddah
+MODS 2022,AL BJAYDI (AL BAJAYDI),Occurrence,Unclassified,Other / unclassified,Copper,Nickel,40.11927778,21.48602778,Jiddah
+MODS 1091,WADI KINDAH (JABAL AL USHAYRAH),Occurrence,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Copper,40.53480556,21.80941667,Jiddah
+MODS 2016,JIBAL HIDAN (JABAL HADHN EAST),Occurrence,Unclassified,Other / unclassified,Iron,Lead; Copper; Fluorite,40.99672222,23.02494444,Jiddah
+MODS 2283,JJIBAL HIDAN-NW (JABAL IHDAN EAST),Occurrence,Unclassified,Other / unclassified,Iron,Copper; Fluorite,40.99355556,23.02775,Jiddah
+MODS 2278,SHAIB AL LUWA-N (JABAL ABU ARIS WEST),Occurrence,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Copper,Lead,41.06666667,23.03333333,Jiddah
+MODS 4519,AL GHARIF-NW3 (WADI AL HODAIBA NORTH-WEST),Prospect,Hydrothermal,"Hydrothermal, unspecified",Barites,Copper; Zinc; Silver,41.74158333,21.77875,Asir
+MODS 4520,AL GHARIF-NW2 (WADI AL HODAIBA NORTH-WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Manganese; Barites,41.74158333,21.78472222,Asir
+MODS 4513,BIR AL GHALLIYAH-S1 (WADI AL GHAWAL SOUTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Silver,41.72791667,21.82322222,Asir
+MODS 3881,AR RUJUM-SE1 (AR RJUM),Deposit,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper,41.94027778,22.27361111,Asir
+MODS 3875,AR RUJUM-S (AR RJUM),Prospect,Volcanic sedimentary,VMS / volcanogenic,Zinc,Silver; Gold; Copper; Lead,41.91944444,22.28055556,Asir
+MODS 3252,BIR AL GHALLIYAH (WADI AL GHAWAL NORTH),Occurrence,Unclassified,Other / unclassified,Copper,Barites,41.72922222,21.83494444,Asir
+MODS 4486,AL MAHAZAH (BMJ 019),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper,41.73761111,22.46755556,Asir
+MODS 4472,AR RUJUM-SW (AR RJUM),Deposit,Volcanic sedimentary,VMS / volcanogenic,Zinc,Silver; Copper; Lead,41.9125,22.29444444,Asir
+MODS 4463,AR RUJUM-SW (AR RJUM),Deposit,Volcanic sedimentary,VMS / volcanogenic,Zinc,Silver; Copper; Gold,41.9125,22.29444444,Asir
+MODS 3359,ABAR SUMSAAH (BMJ006),Prospect,Hydrothermal,"Hydrothermal, unspecified",Iron,Copper; Gold,41.81666667,22.58888889,Asir
+MODS 2079,SHAIB AL MUZAYRIAH (WADI MAZARAH),Occurrence,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Copper,,41.45,23.46666667,Jiddah
+MODS 0349,SHAIB AR RUWAYLIYAH (SAHEL ROKBA),Occurrence,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Copper,,41.53802778,23.47311111,Jiddah
+MODS 0269,AL ABAL (JABAL HEMEMA WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.59411111,23.68677778,Jiddah
+MODS 0284,JIDHIB GHUZAYYILAT-SW9 (JADIB GUZZAYYIL),Prospect,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Copper,41.63338889,23.73738889,Jiddah
+MODS 0482,SABKHAT JUMAN-W (SABKHAH AL MANJUR),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Lead; Zinc; Silver,42.42972222,23.04122222,Afif
+MODS 0489,SABKHAT JUMAN -NE(AL UZAYLAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Nickel; Copper; Lead; Zinc; Silver,42.50191667,23.05438889,Afif
+MODS 0486,ABRAQ ABBAB (ABRAQ ABAB),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Lead; Zinc; Silver,42.618,23.06497222,Afif
+MODS 0477,ZIRIBAT AL MARAMA (AL ATRUR),Occurrence,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Lead; Copper; Zinc; Silver,42.16177778,23.27880556,Afif
+MODS 0479,ABRAQ AR RIYAN (JABAL ABRAQ HUMAYRAH),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Lead; Zinc; Copper; Silver,42.44522222,23.14794444,Afif
+MODS 0478,WADI  AL MALIYAH-W (WADI MA'LIYAH),Prospect,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Copper; Lead; Zinc; Silver,42.38713889,23.22830556,Afif
+MODS 0491,IBLAT UMM AL MANAZIL -W (ABRAQ ABAB),Occurrence,Unclassified,Other / unclassified,Gossan,Nickel; Zinc; Copper; Lead,42.59833333,23.23891667,Afif
+MODS 0490,IBLAT UMM AL MANAZIL (ABRAQ ABAB),Occurrence,Unclassified,Other / unclassified,Gossan,Nickel; Zinc; Copper; Lead,42.59816667,23.23922222,Afif
+MODS 0494,"SHAIB UMM AL MANAZIL (WADI DA""KAH)",Occurrence,Unclassified,Other / unclassified,Gossan,Nickel; Zinc; Copper; Lead,42.56713889,23.27369444,Afif
+MODS 0501,"ASH SHAFA-S (WADI DA""KAH)",Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Nickel; Copper; Zinc; Lead; Silver,42.60266667,23.28166667,Afif
+MODS 0495,IBLAT UMM AL MANAZIL(WADI DU'AIKAH),Occurrence,Unclassified,Other / unclassified,Gossan,Zinc; Nickel; Copper; Lead,42.54091667,23.31686111,Afif
+MODS 0502,IBLAT UMM AL MANAZIL-W (WADI DU'AIKAH),Occurrence,Unclassified,Other / unclassified,Gossan,Nickel; Copper; Zinc; Lead; Silver; Gold,42.50777778,23.33583333,Afif
+MODS 0493,WADI AD DUAYKAH (WADI DU'AIKAH),Occurrence,Unclassified,Other / unclassified,Gossan,Nickel; Zinc; Copper; Lead,42.52636111,23.34683333,Afif
+MODS 0496,WADI AD DUAYKAH (WADI DU'AIKAH),Occurrence,Unclassified,Other / unclassified,Gossan,Nickel; Zinc; Copper; Lead,42.52227778,23.35044444,Afif
+MODS 0500,ASH SHAFA (NUMAN),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Nickel; Copper; Zinc; Lead; Silver,42.59027778,23.36430556,Afif
+MODS 0483,WADI MISHQAR ASH SHUWATIN (WADI AL MASHQAR),Occurrence,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Copper; Zinc; Lead; Silver,42.47927778,23.38616667,Afif
+MODS 0497,SHIAB SUHILAH (WADI SUHAYLAH),Occurrence,Unclassified,Other / unclassified,Gossan,Nickel; Zinc; Copper; Lead,42.51638889,23.38672222,Afif
+MODS 0488,SHIAB SUHILAH (SUHAYLA),Prospect,Unclassified,Other / unclassified,Gossan,Nickel; Zinc; Copper; Lead; Silver; Gold,42.50136111,23.39347222,Afif
+MODS 0492,AR RAQIYAT,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc; Nickel; Lead,42.91444444,23.48388889,Afif
+MODS 0505,BIR SIJA NORTHEAST,Occurrence,Unclassified,Other / unclassified,Gossan,Copper; Zinc; Lead,42.82191667,23.63194444,Afif
+MODS 0507,JABAL AL MISHAF (JABAL AL MUSHAIF SOUTH),Occurrence,Unclassified,Other / unclassified,Gossan,Lead; Zinc; Copper,42.73444444,23.69116667,Afif
+MODS 3462,AFIF PROSPECT SOUTH,Occurrence,Unclassified,Other / unclassified,Lead,Zinc; Copper,42.81777778,23.70983333,Afif
+MODS 0508,JABAL AL MISHAF- N (JABAL AL MUSHAIF NORTHEAST),Occurrence,Unclassified,Other / unclassified,Gossan,Copper; Zinc; Lead,42.74005556,23.73713889,Afif
+MODS 0913,BURQAN HUBAYRIN-SW3 (JABAL AL HIBR SOUTHEAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Silver; Copper; Lead; Zinc,42.13233333,23.66827778,Afif
+MODS 0914,BURQAN HUBAYRIN-SW4 (JABAL AL HIBR SOUTHEAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Silver; Copper; Lead; Zinc,42.13872222,23.66863889,Afif
+MODS 0499,ABAR AS SUHILAH (WADI SUHAYLAH),Occurrence,Unclassified,Other / unclassified,Gossan,Nickel; Copper; Zinc; Lead,42.50183333,23.43086111,Afif
+MODS 0498,ABAR AS SUHILAH-N (WADI SUHAYLAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Nickel; Zinc; Copper; Lead; Silver,42.50677778,23.43208333,Afif
+MODS 0487,ABAR AS SUHILAH-S (BI'R SUHAYLAH),Occurrence,Unclassified,Other / unclassified,Gossan,Nickel; Zinc; Copper; Lead; Silver; Gold,42.50463889,23.43566667,Afif
+MODS 0902,WADI SURUR-S1 (AL HAZARAH SOUTH),Occurrence,Unclassified,Other / unclassified,Gossan,Lead; Copper; Zinc,42.40238889,23.50652778,Afif
+MODS 0901,WADI SURUR (AL HAZARAH SOUTH),Occurrence,Unclassified,Other / unclassified,Gossan,Lead; Zinc; Copper,42.40338889,23.51175,Afif
+MODS 0512,SHIAB DUGHAYTHIRAH (WADI SUHAYLAH),Occurrence,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Copper; Zinc; Silver,42.51138889,23.61002778,Afif
+MODS 0919,BURQAN HUBAYRIN-SE9 (JABAL AL HIBR EAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Silver; Copper; Lead; Zinc,42.15905556,23.68744444,Afif
+MODS 0916,BURQAN HUBAYRIN-SE2 (JABAL AL HIBR EAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Silver; Copper; Lead; Zinc,42.15061111,23.68794444,Afif
+MODS 0917,BURQAN HUBAYRIN -SE4 (JABAL AL HIBR EAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Silver; Copper; Lead,42.14413889,23.69461111,Afif
+MODS 0918,BURQAN HUBAYRIN -SE8 (JABAL AL HIBR EAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Silver; Copper; Lead; Zinc,42.15291667,23.69672222,Afif
+MODS 0920,BURQAN HUBAYRIN-SE10 (JABAL AL HIBR EAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Silver; Copper; Lead; Zinc,42.15005556,23.71988889,Afif
+MODS 0921,HIDAB HASLAT (JABAL AL HIBR NORTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Silver; Copper; Lead; Zinc,42.09480556,23.79491667,Afif
+MODS 0900,ABAR AL GHATHMAH (WADI JARIR WEST),Occurrence,Unclassified,Other / unclassified,Gossan,Zinc; Copper; Lead,42.27452778,23.82655556,Afif
+MODS 0905,SHAIB RUGHWAH (JABAL TUKHFAH SOUTHEAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Silver; Molybdenum; Copper,42.22525,23.91816667,Afif
+MODS 0906,JIBAL AL ISIBIYAT  (JABAL AL USAYBIYAT WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Silver; Molybdenum; Copper,42.29775,23.94166667,Afif
+MODS 0899,JABAL TUKHFAH ASH SHAHBA (JABAL TUKHFAH NORTHEAST),Occurrence,Unclassified,Other / unclassified,Gossan,Lead; Zinc; Copper,42.18861111,23.98794444,Afif
+MODS 0908,JABAL TUKHFAH ASH SHAHBA-E (JABAL TUKHFAH EAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Molybdenum; Silver; Copper,42.24675,23.98936111,Afif
+MODS 1629,"DULAYAT UMM ZARAYIB SW (JABAL AS SASSA,SW)",Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.72008333,23.51786111,Jiddah
+MODS 0281,DULAYAT UMM ZARAYIB -SW (JABAL AS SASSA SOUTHWEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.70883333,23.51983333,Jiddah
+MODS 1628,QUWAYIDAT AL GHAMR,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Iron,Copper,41.71305556,23.54988889,Jiddah
+MODS 4336,DULAYAT UMM QUBUR(KHURUM UMM AL QUBUR 2),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper,41.72805556,23.6225,Jiddah
+MODS 0270,SHAIB UMM AL AWSHAZ (JABAL AS SASSA WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.7475,23.63,Jiddah
+MODS 0363,AL MUGHAYRA (MUGHERAH EAST),Occurrence,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Silver; Copper; Lead; Zinc,41.98372222,23.47486111,Afif
+MODS 0909,QA WAHIB-SW (JABAL AL HIBR SOUTH SOUTHWEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper,42.00141667,23.57533333,Afif
+MODS 0909,QA WAHIB-SW (JABAL AL HIBR SOUTH SOUTHWEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper,42.00141667,23.57533333,Afif
+MODS 0282,JABAL KHURB (JABAL KHORB),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.90861111,23.58994444,Afif
+MODS 0286,JABAL KHURB (JABAL KHORB),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Lead; Zinc,41.902,23.59213889,Afif
+MODS 0288,QA MIQARR AN NAAM (MANGAR AN NA'AM SOUTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Lead; Zinc; Silver,41.96027778,23.59513889,Afif
+MODS 2217,DULAYAT AL JUMAYMA (WADI ASH SHIBA),Occurrence,Unclassified,Other / unclassified,Gossan,Copper; Zinc; Lead,41.79166667,23.69444444,Jiddah
+MODS 0285,SHUQAYRA JIZA (JABAL GEZA),Prospect,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Silver; Copper; Lead; Zinc,41.88886111,23.70944444,Afif
+MODS 0271,DULAYAT AL JUMAYMA (JABAL AL AUSHE),Occurrence,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Copper,Lead; Zinc; Gold,41.79583333,23.71805556,Jiddah
+MODS 4335,DULAYAT UMM QUBUR NORTH (KHURUM UMM AL QUBUR 3),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc; Silver,41.74277778,23.655,Jiddah
+MODS 1630,JIDHIB GHUZAYYILAT -SW4 (JADIB GUZZAYYIL),Occurrence,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Silver; Copper,41.67144444,23.71713889,Jiddah
+MODS 0272,JIDHIB GHUZAYYILAT-SW (JADIB GUZZAYYIL),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.66591667,23.72119444,Jiddah
+MODS 0274,WADI ASH SHIBAH (WADI ASH SHEBA),Occurrence,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Copper,,41.76363889,23.76197222,Jiddah
+MODS 4213,BIR AL AUJA (WADI ASH SHIBA),Prospect,Hydrothermal,"Hydrothermal, unspecified",Gossan,Lead; Gold; Silver,41.72511111,23.78438889,Jiddah
+MODS 4212,ABAR UMM SUMAYYID (WADI ASH SHIBA),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gossan,Lead; Gold; Silver,41.725,23.80833333,Jiddah
+MODS 4214,SHAIB ABU KHARIT (WADI ASH SHIBA),Prospect,Hydrothermal,"Hydrothermal, unspecified",Gossan,Lead; Gold; Silver,41.70833333,23.84166667,Jiddah
+MODS 2218,WADI ASH SHIBAH (WADI ASH SHIBA),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Lead; Zinc,41.70833333,23.84722222,Jiddah
+MODS 2220,WADI ASH SHIBAH (WADI ASH SHIBA),Occurrence,Stratiform deposits,Other / unclassified,Copper,Zinc,41.71388889,23.84861111,Jiddah
+MODS 1623,SHUQRAN AL JARIYAH (JABAL AL JERFA SE),Occurrence,Unclassified,Other / unclassified,Gossan,Copper,41.79972222,23.80838889,Afif
+MODS 0276,JIBAL AL QAYASIR SOUTH (JABAL AL GOB),Occurrence,Ophiolites; Hydrothermal,"Hydrothermal, unspecified",Copper,Silver; Gold; Lead,41.79861111,23.85113889,Afif
+MODS 0278,HIDAB HASLAT (JABAL HASLA),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.9925,23.85861111,Afif
+MODS 0310,SHAIB AL MUKAYLI  (WADI ASH SHEBA),Occurrence,Unclassified,Other / unclassified,Gossan,Zinc; Copper; Lead; Silver; Gold,41.87758333,24.05616667,Afif
+MODS 1498,JIBAL AS SUFRAH-SE  (AS SAFRA MINE SOUTHEAST),Prospect,Unclassified,Other / unclassified,Copper,Lead; Zinc; Gold; Silver,41.95986111,24.16166667,Afif
+MODS 0275,WADI ASH SHIBAH (WADI ASH SHEBA),Occurrence,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Copper,,41.68261111,23.97883333,Jiddah
+MODS 2221,SHAIB BADANAH (JABAL BIDAN),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.72361111,23.9875,Jiddah
+MODS 0293,THARB (BIR MENWAR),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc; Silver; Lead; Gold; Antimony,41.76527778,24.24916667,Afif
+MODS 0301,THARB (BIR MENWAR),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Silver; Gold; Copper; Lead; Zinc,41.74722222,24.26583333,Afif
+MODS 1505,SHAIB ASH SHUWAYTIN EAST (BIR MENWAR NORTH),Occurrence,Unclassified,Other / unclassified,Copper,,41.76972222,24.27166667,Afif
+MODS 0294,DIL ABU NUBTAH  (JABAL UMENUPTA),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc; Lead; Silver; Gold,41.73008333,24.32541667,Afif
+MODS 0302,DIL ABU NUBTAH-E (UMENUPTA),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gossan,Silver; Gold; Copper; Lead; Zinc,41.76297222,24.33266667,Afif
+MODS 1503,DIL ABU NUBTAH-NW1 (JABAL UMENUPTA),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.71583333,24.33805556,Afif
+MODS 1499,DIL ABU NUBTAH-NW1 (JABAL UMENUPTA),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.71583333,24.33805556,Afif
+MODS 3080,JIDHIB GHUZAYYILAT-SW10 (JADIB GHUZAYYIL),Occurrence,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Copper,41.65111111,23.73927778,Jiddah
+MODS 1632,JIDHIB GHUZAYYILAT -NW (JADIB GUZZAYYIL),Occurrence,Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Silver; Copper,41.65055556,23.76611111,Jiddah
+MODS 1633,BIR JAMLA (WADI NASFAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.58511111,23.80497222,Jiddah
+MODS 0273,SHAIB AN NASIFAH (WADI NASFAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Lead; Zinc; Gold,41.5135,23.85830556,Jiddah
+MODS 1634,SHAIB AN NASIFAH-N  (WADI NASFAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.59666667,23.85972222,Jiddah
+MODS 0591,WADI AL HISU (WADI AL HISSU),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead; Zinc; Gold,41.65088889,24.60680556,Afif
+MODS 1493,JIBAL AS SUFRAH -S1 (AS SAFRA SOUTHEAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.90125,24.18963889,Afif
+MODS 1492,JIBAL AS SUFRAH -S (AS SAFRA SOUTHEAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.90569444,24.20266667,Afif
+MODS 0033,JIBAL AS SUFRAH (JABAL AS SAFRA),Occurrence,Unclassified,Other / unclassified,Copper,Zinc,41.95555556,24.21666667,Afif
+MODS 0002,JIBAL AS SUFRAH-N2 (AS SAFRA),Prospect,Epithermal/shear zone,Epithermal (Al Amar type),Copper,Gold,41.89736111,24.22216667,Afif
+MODS 1495,JIBAL AS SUFRAH (AS SAFRA NORTH),Prospect,Hydrothermal,"Hydrothermal, unspecified",Copper,Gold; Silver,41.89772222,24.22816667,Afif
+MODS 1497,JIBAL AS SUFRAH-NE (AS SAFRA),Prospect,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.90563889,24.23330556,Afif
+MODS 1496,JIBAL AS SUFRAH-NE1 (AS SAFRA),Prospect,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.89713889,24.23797222,Afif
+MODS 0388,JIBAL AS SUFRAH -N(AS SAFRA-AL MENASSI),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Copper,Silver; Lead; Gold; Zinc,41.89944444,24.24194444,Afif
+MODS 0309,JABAL AL MINASSI (JABAL AL MENASSI),Occurrence,Unclassified,Other / unclassified,Gossan,Zinc; Copper; Lead; Silver; Gold,41.88919444,24.26780556,Afif
+MODS 0387,AL MINASSI (AL MENASSI),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Copper; Zinc; Lead; Silver; Gold,41.89777778,24.27305556,Afif
+MODS 0298,SHAIB AL FARDAKHIYAH (WADI AL FURDUKHIYAH SOUTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper,41.85377778,24.31130556,Afif
+MODS 0303,SHAIB AL FARDAKHIYAH-NE (WADI AL FURDUKHIYAH SOUTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Silver; Gold; Lead; Zinc,41.86605556,24.34044444,Afif
+MODS 1504,SHAIB AL FARDAKHIYAH-NE1 (WADI AL FURDUKHIYAH),Occurrence,Unclassified,Other / unclassified,Gossan,Copper; Lead; Zinc; Gold; Silver,41.87444444,24.38888889,Afif
+MODS 0308,SHAIB AL FARDAKHIYAH-NE2 (WADI AL FURDUKHIYAH),Occurrence,Unclassified,Other / unclassified,Gossan,Silver; Gold; Copper; Lead; Zinc,41.86833333,24.40055556,Afif
+MODS 0304,JABAL TAWBAN (JABAL THUBAN NORTH),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Silver; Gold; Copper; Lead; Zinc,41.78738889,24.41927778,Afif
+MODS 0306,AL MAHAM SOUTH (MAHAM SOUTH),Prospect,Volcanic sedimentary,VMS / volcanogenic,Gossan,Copper; Lead; Zinc; Gold; Silver,41.96277778,24.4245,Afif
+MODS 0280,SHAIB AL HUFAYR (JABAL HAFARRAH EAST),Occurrence,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Copper,,41.31194444,23.58777778,Jiddah
+MODS 3354,JIBAL AD DIYAHIN-N5 (JABAL HADB DAHIN),Occurrence,Volcanic,VMS / volcanogenic,Copper,,41.24083333,23.64333333,Jiddah
+MODS 3357,JIBAL AD DIYAHIN -N4 (JABAL HADB DAHIN),Occurrence,Volcanic,VMS / volcanogenic,Copper,Barites,41.24055556,23.64555556,Jiddah
+MODS 3356,JIBAL AD DIYAHIN-N6 (JABAL HADB DAHIN),Occurrence,Volcanic,VMS / volcanogenic,Copper,,41.24083333,23.64972222,Jiddah
+MODS 0268,SHAIB AL KHAR (JABAL HEFAR WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.19394444,23.66263889,Jiddah
+MODS 3167,ABAR FUJAYJ WEST (JABAL FURQAYN NORTH),Occurrence,Unclassified,Other / unclassified,Copper,,41.38055556,24.15,Jiddah
+MODS 1491,ABAR FUJAYJ WEST (BIR FJEJ),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.38333333,24.15444444,Jiddah
+MODS 0569,AYN AL QARAH (KURAMA),Occurrence,Volcanic,VMS / volcanogenic,Copper,,40.38047222,24.59586111,
+MODS 0354,AL UMAQ - W (JABAL SAYID NORTH),Occurrence,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Copper,,40.86038889,23.92797222,
+MODS 0015,UMAQ,Prospect,Mafic and ultramafic intrustions; Ophiolites,Other / unclassified,Copper,Zinc,40.96411111,23.96894444,Jiddah
+MODS 1059,DULAYAT ABU HABL (JABAL ABU ABAL),Occurrence,Unclassified,Other / unclassified,Copper,,40.97091667,24.01875,Hulayfah
+MODS 1490,DUKHAYSH AL KHUTAYLIYAH (JABAL RATALAN EAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Silver; Gold; Lead; Zinc,41.09361111,24.08,Hijaz
+MODS 0331,SHAIB AL BURAYKAH NORTH  (JABAL RATALAN),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Silver; Gold; Lead; Zinc,41.02083333,24.08083333,Hijaz
+MODS 0329,DIL AL MUSAYQIR (BIR FJEJ WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.34661111,24.16247222,Jiddah
+MODS 0596,JIBAL AL HUMAYMAH (JABAL MAKHRUQAH EAST),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Lead; Zinc; Copper; Silver; Gold,41.38047222,24.59586111,Afif
+MODS 3205,JABAL RIK AL HAMAR,Occurrence,Volcanic sedimentary,VMS / volcanogenic,Pyrite,Copper; Sulfur,41.40711111,25.36872222,Afif
+MODS 0019,AN NIMARAH (AN NIMMAR),Prospect,Volcanic massive sulfide (VMS),VMS / volcanogenic,Zinc,Silver; Copper; Lead,41.11177778,25.52808333,Afif
+MODS 0374,SHAIB UMM SHIKAA (BIR ARJAH),Occurrence,Unclassified,Other / unclassified,Iron,Copper,40.92825,25.30336111,Afif
+MODS 0377,SHAIB ABU HARAMIL-SW (JABAL AT TUWALAH),Occurrence,Unclassified,Other / unclassified,Copper,Zinc; Lead; Titanium; Vanadium; Iron,40.84127778,25.40741667,Hulayfah
+MODS 0386,JABAL MARKUZ JITHILIYAH  (AN NAKHIL),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,40.30519444,25.14597222,Hijaz
+MODS 2319,JABAL MARKUZ JITHILIYAH  (AN NAKHIL),Occurrence,Unclassified,Other / unclassified,Copper,,40.30644444,25.14894444,Hijaz
+MODS 0372,JIBAL AL GHUBAYYAH (JABAL AT TUWALAH),Occurrence,Unclassified,Other / unclassified,Copper,,40.88072222,25.43305556,Afif
+MODS 0375,SHAIB ABU HARAMIL (JABAL AT TUWALAH),Occurrence,Unclassified,Other / unclassified,Iron,Zinc; Copper; Lead,40.84780556,25.43772222,Hulayfah
+MODS 0376,SHAIB ABU HARAMIL-NW (JABAL AT TUWALAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Iron,Copper; Lead; Zinc,40.83333333,25.45,Hulayfah
+MODS 0373,SHAIB AS SAHAQ (JABAL AT TUWALAH),Occurrence,Unclassified,Other / unclassified,Iron,Vanadium; Titanium; Nickel; Copper; Lead,40.87916667,25.45416667,Afif
+MODS 0381,SHAIB AS SAHAQ-NW2 (JABAL AT TUWALAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Iron,Lead; Copper; Molybdenum,40.83847222,25.48186111,Afif
+MODS 0503,DULAYAT ASH SHUQAYRA (WADI AT TAMIYAH),Occurrence,Unclassified,Other / unclassified,Gossan,Copper; Lead; Zinc,42.9855,23.74238889,Afif
+MODS 0504,JIBAL AT TURUDIYAT-S (JABAL AL MUSHAIF NORTHWEST),Occurrence,Unclassified,Other / unclassified,Gossan,Copper; Zinc; Lead,42.69333333,23.75333333,Afif
+MODS 0510,WADI ASH SHUBRUM (AFIF MAIN PROSPECT),Prospect,Hydrothermal,"Hydrothermal, unspecified",Copper,Lead; Zinc,42.81525,23.77530556,Afif
+MODS 0509,JIBAL AT TURUDIYAT-SW (JABAL ATRUDI SOUTHWEST),Occurrence,Unclassified,Other / unclassified,Gossan,Nickel; Copper; Zinc; Lead,42.63152778,23.79758333,Afif
+MODS 0511,JIBAL AT TURUDIYAT (JABAL ATRUDI WEST),Occurrence,Unclassified,Other / unclassified,Gossan,Lead; Nickel; Copper; Zinc,42.63161111,23.81366667,Afif
+MODS 0506,FAYDAT AL BAQARAH (JABAL SUWAYYAN),Occurrence,Unclassified,Other / unclassified,Gossan,Copper; Nickel; Zinc; Lead,42.55658333,23.99186111,Afif
+MODS 1586,AR RAHIYYAH (ARAHIYAH),Occurrence,Low-sulfide Au-quartz vein,Vein / shear-zone,Copper,Gold,42.68758333,24.29238889,Afif
+MODS 3101,JABAL SUFU,Occurrence,Unclassified,Other / unclassified,Gossan,Copper; Lead; Zinc,42.69816667,24.33333333,Afif
+MODS 3102,JABAL SUFU,Occurrence,Unclassified,Other / unclassified,Gossan,Copper; Lead; Zinc,42.69644444,24.3345,Afif
+MODS 1276,JABAL AL ABD (ABD),Occurrence,Low-sulfide Au-quartz vein,Vein / shear-zone,Copper,Gold,42.18625,24.33238889,Afif
+MODS 1279,WADI AL BAHARAH (AL BOHARAH),Occurrence,(Low -sulfide Au- quarts vein ),Vein / shear-zone,Gold,Copper; Nickel; Tungsten,42.26438889,24.57675,Afif
+MODS 1112,WADI  UMM SHIH (UMM SHIEH SOUTH),Occurrence,(Low -sulfide Au- quarts vein ); Auriferous quartz-vein,Vein / shear-zone,Copper,Gold; Lead; Silver,42.25916667,24.72222222,Afif
+MODS 1086,JABAL THARA,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Zinc; Copper; Lead,42.03388889,24.75777778,Afif
+MODS 1110,AL HUTAYMIYAH (AL HITAIMIYAH ),Occurrence,(Low -sulfide Au- quarts vein ); Auriferous quartz-vein,Vein / shear-zone,Gold,Copper; Lead; Silver,42.23477778,24.77883333,Afif
+MODS 2100,SINFAN UMM SHIEH (UMM SHIEH),Prospect,(Low -sulfide Au- quarts vein ); Auriferous quartz-vein,Vein / shear-zone,Gold,Copper; Lead; Zinc; Antimony; Silver,42.23055556,24.78055556,Afif
+MODS 2988,JABAL AD DARMUH,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,42.73980556,24.64747222,Afif
+MODS 3618,DARIYAH (SOUTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,42.9275,24.69611111,Afif
+MODS 3062,DARIYAH (SOUTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc,42.92527778,24.69666667,Afif
+MODS 1601,HISHSHASH AL QUNAYNAH(QUNNAH SOUTH),Prospect,Auriferous quartz-vein; Low-sulfide Au-quartz vein,Vein / shear-zone,Gold,Silver; Lead; Copper; Zinc,43.08330556,24.73330556,Afif
+MODS 1600,HISHSHASH AL QUNAYNAH (QUNNAH NORTH),Prospect,Auriferous quartz-vein; Low-sulfide Au-quartz vein,Vein / shear-zone,Gold,Copper; Lead; Zinc,43.09538889,24.77213889,Afif
+MODS 3168,AS SAFWIYAH -NORTH (ABAR AS SAFWIYAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,42.63055556,24.33888889,Afif
+MODS 1275,ZAFAR,Occurrence,(Low -sulfide Au- quarts vein ),Vein / shear-zone,Gold,Copper; Lead,42.48333333,24.53333333,Afif
+MODS 2660,ABRAQ SHAWFAN-S (MAHAFIR AR  RADAM),Occurrence,Epigenetic,Other / unclassified,Gold,Tungsten; Copper,42.57247222,25.05769444,Afif
+MODS 0955,ADH DHUAYBI (AD DUIBI),Occurrence,Unclassified,Other / unclassified,Copper,,42.68172222,25.22747222,Afif
+MODS 0957,DULAY AD DARABIL(AD DIRABI),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Silver; Copper; Lead,42.67933333,25.28102778,Afif
+MODS 1108,ASH SHUMTA (SOUTH),Prospect,(Low -sulfide Au- quarts vein ); Auriferous quartz-vein,Vein / shear-zone,Gold,Silver,42.27216667,24.79463889,Afif
+MODS 1070,JABAL AL GHULB SOUTH (GULB),Occurrence,Auriferous quartz-vein; Low-sulfide Au-quartz vein,Vein / shear-zone,Gold,Lead; Copper,42.10591667,24.82961111,Afif
+MODS 1084,WADI AL HUTAYMIYAH (AL 'AITIYAH) NORTH,Occurrence,(Low -sulfide Au- quarts vein ); Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Silver; Lead; Copper,42.36536111,24.83294444,Afif
+MODS 1603,SHA'BAT UMM SAFIH,Occurrence,Auriferous quartz-vein; Low-sulfide Au-quartz vein,Vein / shear-zone,Gold,Silver; Copper; Lead,42.70152778,24.82738889,Afif
+MODS 3064,AD DARAH (JABAL SHU'B AD DARAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Silver; Gold,43.11075,24.83419444,Afif
+MODS 4261,DULU(DILAN) AL LIAAH SOUTH EAST,Occurrence,Unclassified,Other / unclassified,Copper,Lead; Silver,43.13030556,25.01427778,Afif
+MODS 3946,DULU(DILAN)AL LIAAH,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Molybdenum; Bismuth,43.07952778,25.04561111,Afif
+MODS 3114,HISHSHAT AKKASH(SUKHAYBARAT NORTHEAST),Prospect,Unclassified,Other / unclassified,Gold,Silver; Lead; Copper; Molybdenum; Tungsten,42.08741667,25.49463889,Afif
+MODS 3940,HISHSHAT AKKASH-W(AKKASH WEST),Occurrence,Unclassified,Other / unclassified,Gold,Copper,42.02905556,25.49772222,Afif
+MODS 0956,JABAL AL LUHAYB(JABAL KUTAYFAH),Occurrence,Unclassified,Other / unclassified,Copper,,42.85283333,25.16097222,Afif
+MODS 0958,JABAL AL QINAYNAH(JARRAR),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Silver; Lead; Copper,42.79913889,25.39566667,Afif
+MODS 0959,DULU AL MAYSARIYAH(UMM JIRFAN),Occurrence,Unclassified,Other / unclassified,Gold,Silver; Lead; Antimony; Copper,42.77872222,25.60938889,Afif
+MODS 1604,WADI AL JURAYYIR,Occurrence,Unclassified,Other / unclassified,Gold,Tin; Copper; Lead,42.76713889,25.85294444,Afif
+MODS 1550,WADI AL KHUNAYQIYAH(WADI LADDA(BH3)),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Zinc; Lead,45.05441389,24.2753,Ar Rayn
+MODS 0072,ORE BODY-4 (KHNAIGUIYAH),Mining Project,Volcanic massive sulfide (VMS); Hydrothermal,VMS / volcanogenic,Zinc,Copper; Iron; Manganese,45.0909,24.27555556,Ar Rayn
+MODS 3654,BIR AL KHIS-N (BIR AL KHAIS),Prospect,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc; Iron; Manganese,45.03458333,24.27677778,Ar Rayn
+MODS 0143,WADI UMM HISHAH (UMM HIDJA),Occurrence,Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Copper,Zinc; Gold; Silver,44.99113889,24.27919444,Ar Rayn
+MODS 0073,ORE BODY 3-S (KHNAIGUYAH),Mining Project,Volcanic sedimentary; Unclassified,VMS / volcanogenic,Zinc,Copper,45.0897,24.27941389,Ar Rayn
+MODS 4499,AL KHUNAYQIYAH EAST OF ORE BODY 4 (KHNAIGUIYAH),Prospect,Unclassified,Other / unclassified,Zinc,Copper,45.09444444,24.28083333,Ar Rayn
+MODS 0775,WADI UMM HISHAH -S (WADI UMM HIJAH),Occurrence,Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Copper,,44.98627778,24.28219444,Ar Rayn
+MODS 0768,WADI UMM HISHAH-SE (MRARHA),Occurrence,Cu-Au Quartz-Carbonate vein/Shear; Hydrothermal,Vein / shear-zone,Copper,,44.99530556,24.28344444,Ar Rayn
+MODS 0774,DAHLAT UMM HISHAH-S2 (WADI UMM HIJAH NORTH),Occurrence,Cu-Au Quartz-Carbonate vein/Shear; Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Gold,Copper,45.004,24.28419444,Ar Rayn
+MODS 1981,DAHLAT AL HINU (KHNAIGUIYAH (AREA 3 NORTH ;ANOMALY 29JF)),Prospect,Volcanic sedimentary,VMS / volcanogenic,Gold,Copper; Lead; Zinc,45.0542,24.28611111,Ar Rayn
+MODS 0771,ORE BODY 1 (KHNAIGUYAH),Mining Project,Volcanic massive sulfide (VMS); Hydrothermal,VMS / volcanogenic,Zinc,Copper,45.06894444,24.28891667,Ar Rayn
+MODS 0773,DAHLAT UMM HISHAH (WADI UMM HIJAH NORTH),Occurrence,Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Copper,,45.00169444,24.28966667,Ar Rayn
+MODS 0770,ORE BODY 2 (KHNAIGUYAH),Mining Project,Volcanic sedimentary; Hydrothermal,VMS / volcanogenic,Zinc,Copper; Manganese,45.08027778,24.28980556,Ar Rayn
+MODS 0779,DAHLAT UMM HISHAH-N (WADI UMM HIJAH NORTH),Occurrence,Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Copper,,45.00219444,24.29094444,Ar Rayn
+MODS 0158,SHAIB ABU MAAN (MARHAN),Occurrence,Cu-Au Quartz-Carbonate vein/Shear; Auriferous quartz-vein; Hydrothermal,Vein / shear-zone,Gold,Copper; Zinc,45.01105556,24.29511111,Ar Rayn
+MODS 0776,WADI UMM HISHAH-NE (WADI UMM HIJAH),Occurrence,Unconformity U-Au; Hydrothermal,"Hydrothermal, unspecified",Copper,,44.99602778,24.29572222,Ar Rayn
+MODS 0778,AMSHAT MUGHAYRA-E1 (MSHAT MUGHAYRAH EAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.99588889,24.29575,Ar Rayn
+MODS 0777,AMSHAT MUGHAYRA-E (MSHAT MUGHAYRAH EAST),Occurrence,Hydrothermal; Hematite-rich Fe-oxide Cu-Au,Fe-oxide Cu-Au,Copper,Iron; Gold,44.9953,24.2986,Ar Rayn
+MODS 0801,SHAIB RAQAN-S (HAMRURAH SOUTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Zinc; Lead; Copper,44.42547222,24.33580556,Ad Dawadimi
+MODS 0793,AR RIDAYNIYYAH_S1,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead; Zinc; Copper,44.64922222,24.33755556,Ad Dawadimi
+MODS 0149,SHAIB HUMRUR (SAMRAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Gold; Zinc; Lead; Copper,44.40422222,24.34019444,Ad Dawadimi
+MODS 0847,SHAIB RAQAN-SW1 (SAMRAH SOUTHEAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Zinc; Lead; Copper,44.421,24.34169444,Ad Dawadimi
+MODS 0800,SHAIB RAQAN-NE (HAMRURAH SOUTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Zinc; Lead; Copper,44.43908333,24.34172222,Ad Dawadimi
+MODS 0807,SHAIB HUMRUR-NW (SAMRAH SOUTH EAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Gold; Zinc; Lead; Copper,44.39575,24.34641667,Ad Dawadimi
+MODS 0785,AR RIDAYNIYYAH_S3,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Zinc; Lead; Copper,44.64880556,24.34669444,Ad Dawadimi
+MODS 0757,SHAIB RAQAN (HAMRURAH SOUTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Zinc,Lead; Copper; Gold; Silver,44.42991667,24.34677778,Ad Dawadimi
+MODS 0755,"SHAIB HUMRUR-NE (AL HAMRURAH,HAMROURAH SOUTH)",Occurrence,Hydrothermal,"Hydrothermal, unspecified",Zinc,Lead; Copper,44.41908333,24.34927778,Ad Dawadimi
+MODS 0786,AR RIDAYNIYYAH_SW1,Prospect,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead; Zinc; Copper,44.63902778,24.34997222,Ad Dawadimi
+MODS 0782,AR RIDAYNIYYAH_SW2,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead; Zinc; Copper,44.62405556,24.35305556,Ad Dawadimi
+MODS 0153,AR RIDAYNIYYAH_S4,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead; Zinc; Copper; Gold,44.64886111,24.35508333,Ad Dawadimi
+MODS 0699,HISHSHAT AL HASRAJ (AR RADYNIAH EAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Lead; Copper,44.72586111,24.36352778,Ad Dawadimi
+MODS 0780,AR RIDAYNIYYAH_W,Prospect,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead; Zinc; Copper,44.63422222,24.36652778,Ad Dawadimi
+MODS 5082,HISHSHAT AL HASRAJ,Occurrence,Ophiolites,Other / unclassified,Gold,Copper; Zinc,44.7315,24.36991667,Ad Dawadimi
+MODS 0146,AR RIDAYNIYYAH_NW,Prospect,Hydrothermal,"Hydrothermal, unspecified",Silver,Zinc; Lead; Copper; Gold,44.63666667,24.37136111,Ad Dawadimi
+MODS 0789,AR RIDAYNIYYAH_NW5,Prospect,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead; Zinc; Copper,44.63161111,24.37152778,Ad Dawadimi
+MODS 0783,AR RIDAYNIYYAH_NW4,Prospect,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead; Zinc; Copper; Gold,44.64925,24.37566667,Ad Dawadimi
+MODS 0790,AR RIDAYNIYYAH_NW6,Prospect,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead; Zinc; Copper,44.64330556,24.38055556,Ad Dawadimi
+MODS 0791,AR RIDAYNIYYAH_NW7,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead; Zinc; Copper,44.64344444,24.38577778,Ad Dawadimi
+MODS 0792,AR RIDAYNIYYAH_NW3,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead; Zinc; Copper,44.64463889,24.38838889,Ad Dawadimi
+MODS 0806,AR RIDAYNIYYAH_NE1,Prospect,Hydrothermal,"Hydrothermal, unspecified",Copper,Lead,44.69583333,24.38975,Ad Dawadimi
+MODS 0818,SINAF ADH DHIB (WASSET),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead; Zinc,44.43805556,24.44241667,Ad Dawadimi
+MODS 3206,DULAYAT AL HULAYMAH (AR RIDANIYAH),Occurrence,Unclassified,Other / unclassified,Copper,,44.69263889,24.45816667,Ad Dawadimi
+MODS 0829,AD DUWADIMI,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Zinc; Lead; Copper,44.40583333,24.47916667,Ad Dawadimi
+MODS 3149,ORE BODY2-NE (KHNAIGUIYAH;),Prospect,Unclassified,Other / unclassified,Copper,Silver; Zinc,45.08111111,24.3006,Ar Rayn
+MODS 1978,ORE BODY 1 NE (KHNAIGUIYAH(AREA2),Prospect,Volcanic massive sulfide (VMS); Hydrothermal,VMS / volcanogenic,Manganese,Lead; Zinc; Copper,45.07447222,24.30066667,Ar Rayn
+MODS 1998,DAHLAT UMM HISHAH-N1 (SMARAN(JF 6)),Prospect,Volcanic sedimentary; Magnitite-rich Fe-oxide Cu-Au (Kiruna-type),VMS / volcanogenic,Copper,Silver; Iron,45.00697778,24.30805556,Ar Rayn
+MODS 1999,SHAIB MUGHAYRA (SMERAN WEST(JF 6),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,44.98019444,24.31255556,Ar Rayn
+MODS 2076,SINFAN MUHARIBAH (S) (AL VLOW CENTRAL),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,,44.36888889,24.41947222,Ad Dawadimi
+MODS 0798,SINAF AL HUZAYMIYAH (W) (MATERAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Zinc; Lead; Copper,44.35416667,24.445,Ad Dawadimi
+MODS 0828,AD DUWADIMI (AS SMALAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Zinc; Lead; Copper,44.36338889,24.46275,Ad Dawadimi
+MODS 0150,HIDAB AL BAYDATAYN (AD DAWADIMI),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead; Zinc; Copper,44.225,24.475,Ad Dawadimi
+MODS 0831,SHAIB HASHSHASHAH (N) (AD DAWADIMI),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead; Zinc; Copper,44.32133333,24.47658333,Ad Dawadimi
+MODS 0830,AL ULUWAH   (AD DAWADIMI),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead; Zinc,44.33,24.48269444,Ad Dawadimi
+MODS 0832,SHAIB HASHSHASHAH (NE) (AD DAWADIMI),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead; Copper,44.32386111,24.49125,Ad Dawadimi
+MODS 0833,AD DUWADIMI,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Zinc; Lead; Copper,44.34661111,24.49436111,Ad Dawadimi
+MODS 3449,AS SIDRIYAH-SE1 (AD DAWADIMI NORTHWEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead; Zinc,44.365,24.50138889,Ad Dawadimi
+MODS 3450,AS SIDRIYAH-S (AD DAWADIMI NORTHWEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead; Zinc; Gold,44.35833333,24.50138889,Ad Dawadimi
+MODS 1580,AS SIDRIYAH-SE (SIDRIYAH SOUTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead,44.34572222,24.50166667,Ad Dawadimi
+MODS 1607,AD DUWADIMI-SW (AD DAWADIMI NW),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Zinc; Lead,44.37388889,24.50527778,Ad Dawadimi
+MODS 1584,AD DUWADIMI-SW1 (SIDRIYAH SOUTHEAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead,44.365,24.50527778,Ad Dawadimi
+MODS 3442,AD DUWADIMI -W (SIDRIYAH SOUTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead; Zinc,44.35916667,24.50555556,Ad Dawadimi
+MODS 1575,SHAIB HASHSHASHAH (HCHAB),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead,44.32472222,24.50777778,Ad Dawadimi
+MODS 1552,AD DUWADIMI (AD DAWADIMI NW),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead,44.37638889,24.50833333,Ad Dawadimi
+MODS 1574,AS SIDRIYAH-SW (HCHAB),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead,44.32916667,24.50833333,Ad Dawadimi
+MODS 1576,AS SIDRIYAH-SW1 (HCHAB),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead,44.33380556,24.50969444,Ad Dawadimi
+MODS 1585,AD DUWADIMI-NW (SIDRIYAH SOUTHEAST),Prospect,Hydrothermal,"Hydrothermal, unspecified",Silver,Zinc; Lead,44.35861111,24.51361111,Ad Dawadimi
+MODS 3461,AS SIDRIYAH-SW4 (HCHAB),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead; Zinc,44.31671389,24.51386111,Ad Dawadimi
+MODS 1572,AS SIDRIYAH-SW-5 (HCHAB),Prospect,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead,44.33088889,24.51475,Ad Dawadimi
+MODS 3453,AS SIDRIYAH-NE (SIDRIYAH SOUTHEAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead; Zinc,44.36013889,24.51522222,Ad Dawadimi
+MODS 3439,AD DUWADIMI-N1(SIDRIYAH SOUTHEAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead; Zinc,44.35666667,24.51583333,Ad Dawadimi
+MODS 1581,AS SIDRIYAH-SE4 (SIDRIYAH SOUTHEAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead; Gold,44.34527778,24.51611111,Ad Dawadimi
+MODS 1606,AD DUWADIMI-NW1 (SIDRIYAH SOUTHEAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead,44.36555556,24.51666667,Ad Dawadimi
+MODS 1578,AS SIDRIYAH-W (MUSIDAH EAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead,44.31808333,24.52363889,Ad Dawadimi
+MODS 3460,AS SIDRIYAH-W1 (SIDRIYAH WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead; Zinc,44.33473056,24.52536667,Ad Dawadimi
+MODS 1579,AS SIDRIYAH-W2 (MUSIDAH EAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead,44.31111111,24.52638889,Ad Dawadimi
+MODS 1558,AS SIDRIYAH-SE8 (SIDRIYAH EAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead; Zinc,44.35527778,24.52694444,Ad Dawadimi
+MODS 3444,AS SIDRIYAH-N (SIDRIYAH NORTHEAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead; Zinc,44.3425,24.52777778,Ad Dawadimi
+MODS 1583,AS SIDRIYAH-NW1 (SIDRIYAH WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead; Copper,44.32686111,24.53013889,Ad Dawadimi
+MODS 3443,AS SIDRIYAH-SE9 (SIDRIYAH NORTHEAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead; Zinc,44.34583333,24.53055556,Ad Dawadimi
+MODS 1555,AS SIDRIYAH-NE1 (SIDRIYAH NORTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Zinc; Lead; Copper,44.34527778,24.53305556,Ad Dawadimi
+MODS 1556,AS SIDRIYAH-NE2 (SIDRIYAH NORTHEAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead; Zinc; Gold,44.35416667,24.53388889,Ad Dawadimi
+MODS 1573,AS SIDRIYAH-NW7 (SIDRIYAH NORTHWEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead,44.31716667,24.538,Ad Dawadimi
+MODS 3448,AS SIDRIYAH-NW5 (SIDRIYAH NORTHWEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead; Zinc,44.31936111,24.53813889,Ad Dawadimi
+MODS 1554,AS SIDRIYAH-NE4 (SIDRIYAH NORTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead,44.34333333,24.53972222,Ad Dawadimi
+MODS 1568,SINAF AS SIDRIYAH-W (SIDRIYAH NORTHWEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead,44.31869444,24.54522222,Ad Dawadimi
+MODS 3629,MUSIDDAH -NE2 (MUSIDAH NORTH),Occurrence,Unclassified,Other / unclassified,Silver,Copper,44.29055556,24.54602778,Ad Dawadimi
+MODS 1560,SINAF AS SIDRIYAH (SIDRIYAH NORTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead; Zinc,44.33861111,24.5475,Ad Dawadimi
+MODS 1566,SINAF AS SIDRIYAH-NE (SIDRIYAH NORTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead,44.34833333,24.55194444,Ad Dawadimi
+MODS 1567,SINAF AS SIDRIYAH-N (SIDRIYAH NORTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead,44.34138889,24.55361111,Ad Dawadimi
+MODS 1569,SHAIB AL QURAYY (JABAL AL KHILLAH SOUTH),Prospect,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead; Zinc; Copper; Gold,44.31680556,24.55986111,Ad Dawadimi
+MODS 1561,HADABAT UMM RAKWAH (JABAL AL KHILLAH SOUTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead; Zinc,44.35666667,24.58111111,Ad Dawadimi
+MODS 1564,HADABAT UMM RAKWAH-NW (JABAL AL KHILLAH SOUTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead,44.34527778,24.5875,Ad Dawadimi
+MODS 0834,AD DUWADIMI,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Zinc; Lead; Copper,44.40111111,24.495,Ad Dawadimi
+MODS 1571,SHAIB ABU KHALAS-E (AD DAWADIMI EAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Zinc; Copper,44.43972222,24.5025,Ad Dawadimi
+MODS 0070,DULAYAT HUMAYYAN (HUMAYYAN),Prospect,Ophiolites,Other / unclassified,Copper,Nickel,44.65666667,24.52877778,Ad Dawadimi
+MODS 1549,SHAIB AT TASRIR-W  (TASPHIR WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead,44.40958333,24.68525,Ad Dawadimi
+MODS 1548,SHAIB ARJA-NE (ARJAH NORTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead,44.39838889,24.71,Ad Dawadimi
+MODS 1565,HADABAT UMM RAKWAH-NW2 (JABAL AL KHILLAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead; Zinc,44.34138889,24.59555556,Ad Dawadimi
+MODS 1541,HIDAB AS SIDRIYAH-NE (SIDRAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead; Zinc; Copper,44.35086111,24.61183333,Ad Dawadimi
+MODS 1547,SHAIB ABU MARWAH-SE1 (SIDRAH EAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead; Copper,44.38758333,24.61908333,Ad Dawadimi
+MODS 3624,AL BIJADIYAH (BDJADI EAST),Occurrence,Unclassified,Other / unclassified,Gold,Lead; Zinc; Molybdenum; Copper; Tungsten; Silver; Tin,43.77191667,24.29561111,Afif
+MODS 1543,SHAIB AL KASHTAH (JIDRAH NORTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead; Zinc; Copper; Gold,44.33197222,24.63525,Ad Dawadimi
+MODS 1544,SHAIB ABU MARWAH-SW (ARJAH SOUTHWEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Lead; Zinc,44.34883333,24.66122222,Ad Dawadimi
+MODS 3436,SHAIB ABU MARWAH-SE (ARJAH EAST),Prospect,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead; Zinc,44.36675,24.66455556,Ad Dawadimi
+MODS 1545,SHAIB ARJA-S (EAST OF ARJAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Zinc; Lead,44.38305556,24.66822222,Ad Dawadimi
+MODS 3435,SHAIB ABU MARWAH-SE  (ARJAH WEST),Prospect,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead; Zinc,44.36091667,24.66983333,Ad Dawadimi
+MODS 0135,SHAIB ABU MARWAH (ARJAH WEST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Silver,Copper; Lead; Zinc,44.36091667,24.66983333,Ad Dawadimi
+MODS 4309,SHAIB UMM ADHIR-S3 (UMM ADHER),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Silver,43.47638889,24.77861111,Afif
+MODS 2108,SHAIB UMM ADHIR (UMM ADIR MINE),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Copper; Arsenic; Silver,43.47794444,24.78883333,Afif
+MODS 4308,SHAIB UMM ADHIR-W2 (UMM ADHIR),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Silver,43.46422222,24.78980556,Afif
+MODS 2109,JIBAL HILLIT (JABAL HILLEET),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Copper,43.47008333,24.79294444,Afif
+MODS 3670,WADKHA (BURM AT WATHAKA),Occurrence,Unclassified,Other / unclassified,Copper,Silver,43.88488889,25.26697222,Afif
+MODS 0300,DIL ABU NUBTAH-N (JABAL UMENUPTA)),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Silver; Gold; Copper; Lead; Zinc,41.73216667,24.34627778,Afif
+MODS 1501,JABAL TAWBAN -W (JABAL THUBAN NORTH),Occurrence,Unclassified,Other / unclassified,Gossan,Copper; Lead; Zinc; Gold,41.77908333,24.42183333,Afif
+MODS 1502,JABAL TAWBAN -N(JABAL THUBAN N),Occurrence,Unclassified,Other / unclassified,Gossan,Silver; Gold; Copper; Lead; Zinc,41.78244444,24.43688889,Afif
+MODS 0299,WADI UNAYZAH SOUTH (WADI AL NAYZAH),Prospect,Hydrothermal,"Hydrothermal, unspecified",Gossan,Zinc; Copper; Lead; Silver; Gold,41.71294444,24.46297222,Afif
+MODS 1500,WADI UNAYZAH - NE  (WADI AL NAYZAH),Occurrence,Unclassified,Other / unclassified,Copper,Gold; Zinc; Lead,41.71841667,24.46894444,Afif
+MODS 0583,JIDHIB UNAYZAT (JABAL AN NAYZAH),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Lead; Copper; Silver; Gold,41.75472222,24.51916667,Afif
+MODS 0576,WADI UNAYZAH-NE1 (AL NAYZAH SOUTH),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Silver; Copper,41.77755556,24.53952778,Afif
+MODS 0590,AL MUNDASSAH (JABAL MENDESSA),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Copper,Zinc; Lead; Silver; Gold,41.66972222,24.54361111,Afif
+MODS 0577,JIDHIB AL HAMIR  (AL NAYZAH),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Silver; Copper; Antimony,41.77958333,24.55980556,Afif
+MODS 0578,JIDHIB AL HAMIR-NE  (AL NAYZAH NORTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.78411111,24.56944444,Afif
+MODS 0297,AL MAHAM NORTH,Prospect,Auriferous quartz-vein,Vein / shear-zone,Gold,Arsenic; Nickel,41.9615,24.43069444,Afif
+MODS 0296,BIR TAWAN,Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Silver; Copper,41.84916667,24.43361111,Afif
+MODS 0392,JABAL TAWBAN- NE1 (JABAL THUBAN NORTH),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Silver; Copper,41.80869444,24.45816667,Afif
+MODS 0393,JABAL TAWBAN -NE2  (JABAL THUBAN NORTH),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Silver; Copper,41.8215,24.46605556,Afif
+MODS 0307,SHAIB AL FARDAKHIYAH-NE5 (WADI AL FURDUKHIYAH NORTH),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Silver; Copper; Zinc; Gold; Lead,41.89086111,24.47238889,Afif
+MODS 0305,JABAL TAWBAN -N1 (JABAL THUBAN NORTH),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Silver; Gold; Copper; Lead; Zinc,41.79641667,24.49983333,Afif
+MODS 0581,WADI FURAYDIKH -NE (AL OBAID SOUTH),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gold,Silver; Zinc; Copper; Lead,41.80075,24.52038889,Afif
+MODS 4294,SHAIB AL FARDAKHIYAH-N (AL FURDUKHIYAH),Occurrence,Sedimentary rocks,Other / unclassified,Gold,Zinc; Lead; Copper,41.86197222,24.53252778,Afif
+MODS 0589,WADI FURAYDIKH- NORTH1 (AL OBAID SOUTH),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Gold; Zinc; Lead; Copper; Silver,41.79141667,24.53280556,Afif
+MODS 0582,WADI FURAYDIKH NORTH (AL OBAID SOUTH),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Copper; Lead; Gold; Silver,41.79255556,24.54280556,Afif
+MODS 0579,DULAY AL UBAYD WEST(AL OBAID),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Antimony,41.80077778,24.55630556,Afif
+MODS 4295,TALAL   (TALAL),Occurrence,Sedimentary rocks,Other / unclassified,Gold,Copper; Lead,41.97138889,24.70277778,Afif
+MODS 4296,TALAL-E (TALAL),Occurrence,Sedimentary rocks,Other / unclassified,Gold,Copper; Lead,41.97638889,24.70277778,Afif
+MODS 4297,TALAL -E1 (TALAL),Occurrence,Sedimentary rocks,Other / unclassified,Gold,Copper; Zinc; Lead,41.97222222,24.70305556,Afif
+MODS 0588,DIL ABU NUBTAH-NW2 (JABAL BURHAH EAST),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Zinc; Lead; Copper; Silver,41.91802778,24.72511111,Afif
+MODS 4288,DULAYAT DARABIN-S (JABAL ZARABIN SOUTH PROSPECT),Occurrence,Sedimentary rocks,Other / unclassified,Gold,Lead; Copper; Zinc; Silver; Quartz,41.88661111,24.74152778,Afif
+MODS 0587,DULAYAT DARABIN-S1 (JABAL ZARABIN SOUTH),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Zinc; Lead; Copper; Silver,41.88586111,24.75391667,Afif
+MODS 0592,UMM ASH SHITIN   (UMM ASH SHATUM),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Lead; Zinc; Copper; Silver; Gold,41.57083333,24.72333333,Afif
+MODS 0593,UMM ASH SHITIN  (UMM ASH SHATUM),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gossan,Zinc; Copper; Lead; Silver; Gold,41.57416667,24.74138889,Afif
+MODS 0594,UMM ASH SHITIN  (UMM ASH SHATUM),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gossan,Copper; Lead; Zinc; Silver; Gold,41.54008333,24.76486111,Afif
+MODS 0600,SHUQRAN AR RUBUD ( JABAL FURQAYN SOUTH),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Zinc; Molybdenum; Lead; Copper; Silver; Gold,41.64208333,24.80394444,Afif
+MODS 0601,AL MAHAMAH  NORTH EAST (JABAL FURQAYN SOUTH),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Zinc; Copper; Lead; Silver; Gold,41.63611111,24.80972222,Afif
+MODS 0602,JIBAL AR RUBUD (JABAL FURQAYN),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Zinc; Lead; Copper; Silver; Gold,41.62944444,24.85597222,Afif
+MODS 0448,WADI GHAYHAB (JABAL AL MA'ZAH),Occurrence,Unclassified,Other / unclassified,Gossan,Silver; Copper; Lead; Zinc; Gold,41.43594444,24.87716667,Afif
+MODS 0447,AL MA'ZAH,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc; Lead; Silver,41.44388889,24.88611111,Afif
+MODS 0603,JABAL FIRGAYN SOUTH (BULGHAH SOUTH),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Molybdenum; Lead; Zinc; Copper; Silver; Gold,41.56647222,24.90386111,Afif
+MODS 0595,JABAL MAKHRUQAH,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gossan,Lead; Zinc; Copper; Silver; Gold,41.73113889,24.65808333,Afif
+MODS 0597,JABAL MAKHRUQAH EAST-NW,Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Copper; Lead; Zinc; Silver; Gold,41.71252778,24.69955556,Afif
+MODS 0598,JABAL MAKHRUQAH EAST-N,Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Copper; Zinc; Lead; Silver; Gold,41.721,24.72111111,Afif
+MODS 0599,SHAIB HADBAN AL JANUBI ( (JABAL FURQAYN SOUTH),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Zinc; Lead; Copper; Molybdenum; Silver; Gold,41.66138889,24.79994444,Afif
+MODS 0449,AN NAFAZI (JABAL AL MA'ZAH),Occurrence,Unclassified,Other / unclassified,Gossan,Copper; Lead; Zinc; Iron; Molybdenum,41.44308333,24.91538889,Afif
+MODS 0450,SHAIB AL MARADAH (JABAL MARDAH),Prospect,Volcanic massive sulfide (VMS),VMS / volcanogenic,Nickel,Lead; Zinc; Copper; Iron; Gossan,41.44611111,24.92669444,Afif
+MODS 0604,BILGHAH (BULGHAH),Open pit mine,Volcanic sedimentary,VMS / volcanogenic,Gossan,Zinc; Copper; Lead; Silver; Gold,41.56497222,24.93713889,Afif
+MODS 0605,BILGHAH-N (BULGHAH),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Zinc; Copper; Lead; Silver; Gold,41.56583333,24.94313889,Afif
+MODS 0612,BILGHAH-NE (BULGHAH),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Zinc; Copper; Lead; Silver; Gold,41.57694444,24.95138889,Afif
+MODS 0606,BILGHAH-N1 (BULGHAH),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Zinc; Copper; Lead; Silver; Gold,41.55902778,24.954,Afif
+MODS 0607,BILGHAH-2 (BULGHAH),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Zinc; Copper; Lead; Silver; Gold,41.56488889,24.967,Afif
+MODS 0611,BILGHAH-NE1 (BULGHAH),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Zinc; Copper; Lead; Silver; Gold,41.57944444,24.97222222,Afif
+MODS 0608,BILGHAH-3 (BULGHAH),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gold,Silver; Zinc; Lead; Copper; Gossan,41.56611111,24.97669444,Afif
+MODS 0609,BILGHAH-4 (BULGHAH),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Zinc; Gold; Copper; Lead; Silver,41.56486111,24.98536111,Afif
+MODS 0395,DIL ABU NUBTAH (BULGHAT-ABU-NUBTAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.59694444,24.98972222,Afif
+MODS 0446,SAMRA AS SAQA (JABAL AS SAQ'AH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc; Lead; Gold; Silver,41.42125,24.98977778,Afif
+MODS 0610,BILGHAH-NE2 (BULGHAH),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Copper; Lead; Zinc; Gold; Silver,41.57163889,24.9985,Afif
+MODS 0586,DULAYAT DARABIN (JABAL ZARABIN),Occurrence,Volcanic sedimentary,VMS / volcanogenic,Gossan,Copper; Zinc; Lead; Silver,41.88802778,24.78061111,Afif
+MODS 4289,DULAYAT DARABIN-SW (JABAL ZARABIN SOUTH PROSPECT),Occurrence,Sedimentary rocks,Other / unclassified,Gold,Copper; Lead; Zinc; Silver; Quartz,41.87216667,24.78775,Afif
+MODS 0584,SHAIB AL JUWAYYAH  (JABAL MENASSI),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc; Lead; Silver,41.9275,24.8025,Afif
+MODS 4287,SHAIB UQAYRIBAN (AL BIHRAH),Occurrence,Unclassified,Other / unclassified,Gold,Silver; Copper; Lead,41.85197222,24.86766667,Afif
+MODS 0585,SHAIB AL JUWAYYAH (AL JUWAIYAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Gold; Silver; Zinc; Lead,41.97136111,24.96413889,Afif
+MODS 0403,ABAR ABLA-S (WADI BULGHAH EAST),Occurrence,Unclassified,Other / unclassified,Copper,,41.84755556,25.08783333,Afif
+MODS 0396,WADI MABUJ(WADI SAHUQ),Occurrence,Unconformity U-Au,Other / unclassified,Copper,,41.78872222,25.15005556,Afif
+MODS 0219,SHAIB AL MURAYR (JABAL SUBHAH),Occurrence,Unclassified,Other / unclassified,Copper,Zinc; Lead; Tungsten,41.41275,25.19463889,Afif
+MODS 4559,JABAL AL HUMAYMAH-SE1(JABAL JUMAYAH MIDEAST),Prospect,Pegmatitic,Other / unclassified,Gold,Copper,41.64927778,25.29938889,Afif
+MODS 0864,UMM RAUSHAN (SFID),Occurrence,Unclassified,Other / unclassified,Copper,Silver; Gold; Zinc,40.65852778,25.54919444,Hulayfah
+MODS 0858,BIR HUWAYMIDAH-SE2 (JABAL AT TIN),Occurrence,Unclassified,Other / unclassified,Copper,,40.76519444,25.59372222,Hulayfah
+MODS 0856,BIR HUWAYMIDAH (JABAL AT TIN),Occurrence,Unclassified,Other / unclassified,Copper,Silver; Gold; Zinc,40.75913889,25.59888889,Hulayfah
+MODS 0877,JIBAL HUWAYMIDAT-SW1 (JABAL AT TIN),Occurrence,Unclassified,Other / unclassified,Iron,Silver; Gold; Copper; Zinc,40.76255556,25.60025,Hulayfah
+MODS 0944,BIR HUWAYMIDAH-S (J'BALAH),Prospect,Unclassified,Other / unclassified,Iron,Silver; Gold; Copper,40.76741667,25.55313889,Hulayfah
+MODS 0947,JIBAL AL HAMRA-N (JIBALA),Prospect,Unclassified,Other / unclassified,Iron,Copper,40.77144444,25.56786111,Hulayfah
+MODS 0517,AL AYTHAMAH,Prospect,Unclassified,Other / unclassified,Copper,Zinc; Lead,41.12638889,25.52988889,Afif
+MODS 0542,JIBAL AL KHUYAYSHAT(JABAL NUQRAH),Occurrence,Unclassified,Other / unclassified,Iron,Copper,41.36397222,25.57297222,Afif
+MODS 0562,WADI ASH SHUAYLA-SE,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Tungsten,Silver; Gold; Copper; Zinc; Lead; Molybdenum,41.401,25.59066667,Afif
+MODS 0566,WADI ASH SHUAYLA-S,Occurrence,Unclassified,Other / unclassified,Tungsten,Silver; Copper,41.38686111,25.61325,Afif
+MODS 0557,WADI ASH SHUAYLA-SE1,Occurrence,Unclassified,Other / unclassified,Copper,Molybdenum; Zinc,41.38641667,25.62147222,Afif
+MODS 0534,WADI ASH SHUAYLA,Occurrence,Unclassified,Other / unclassified,Copper,Lead; Zinc; Gold; Silver,41.36672222,25.62744444,Afif
+MODS 0945,JIBAL AL HAMRA (JABAL AL HAMRA),Prospect,Unclassified,Other / unclassified,Iron,Silver; Copper,40.77144444,25.56786111,Hulayfah
+MODS 0946,BIR HUWAYMIDAH-SE (JIBALA),Prospect,Unclassified,Other / unclassified,Iron,Copper,40.77116667,25.56936111,Hulayfah
+MODS 0876,JIBAL HUWAYMIDAT-SW2 (JABAL AT TIN),Occurrence,Unclassified,Other / unclassified,Copper,Silver; Gold; Zinc,40.76575,25.61497222,Hulayfah
+MODS 0867,JIBAL HUWAYMIDAT-S1 (JABAL HADID),Prospect,Unclassified,Other / unclassified,Iron,Silver; Gold; Copper,40.78213889,25.62005556,Hulayfah
+MODS 0942,JIBAL AT TIN (JABAL AL HAMRA),Occurrence,Unclassified,Other / unclassified,Copper,Silver; Zinc,40.75408333,25.68822222,Hulayfah
+MODS 0943,JIBAL AT TIN-S (JABAL AL HAMRA),Occurrence,Unclassified,Other / unclassified,Copper,,40.75516667,25.69536111,Hulayfah
+MODS 0884,SHAIB  MUBARI-S (WADI MUSAYNA'AH),Occurrence,Unclassified,Other / unclassified,Copper,,40.68308333,25.70375,Hulayfah
+MODS 0925,SHAIB AL MAGHAR (MUSAYNA'AH),Prospect,Unclassified,Other / unclassified,Copper,Iron,40.71616667,25.70941667,Hulayfah
+MODS 0875,SHAIB  MUBARI (WADI MUSAYNA'AH),Occurrence,Unclassified,Other / unclassified,Copper,Silver; Zinc,40.68563889,25.71341667,Hulayfah
+MODS 0922,MUSAYNIAT-S (MUSAYNA'AH SOUTH),Prospect,Unclassified,Other / unclassified,Iron,Copper,40.72638889,25.71519444,Hulayfah
+MODS 0930,MUSAYNIAT-S2 (MUSAYNA'AH),Occurrence,Porphyry Cu,Porphyry,Copper,Zinc; Iron; Silver,40.73958333,25.72219444,Hulayfah
+MODS 0924,MUSAYNIAT-S1 (MUSAYNA'AH),Occurrence,Unclassified,Other / unclassified,Copper,Silver; Zinc; Iron,40.72122222,25.72613889,Hulayfah
+MODS 0952,MUSAYNIAT-N1 (MUSAYNA'AH NORTH),Occurrence,Unclassified,Other / unclassified,Copper,Zinc; Iron; Silver,40.725,25.74027778,Hulayfah
+MODS 0951,MUSAYNIAT-N (MUSAYNA'AH NORTH),Prospect,Unclassified,Other / unclassified,Copper,Zinc; Iron,40.72608333,25.74052778,Hulayfah
+MODS 0935,JIBAL MUSAYNIAT-SW3 (JABAL MUSAYNA'AH),Occurrence,Unclassified,Other / unclassified,Iron,Copper,40.75344444,25.7495,Hulayfah
+MODS 0923,MUSAYNIAT-3 (MUSAYNA'AH NORTH),Prospect,Unclassified,Other / unclassified,Copper,Iron,40.73097222,25.75683333,Hulayfah
+MODS 0870,BIR TULUHAH-SW (BIR TULHA),Occurrence,Ophiolites,Other / unclassified,Copper,Silver; Zinc,40.805,25.70219444,Hulayfah
+MODS 0887,BIR TULUHAH-SW1,Occurrence,Unclassified,Other / unclassified,Copper,,40.81716667,25.71158333,Hulayfah
+MODS 0866,BIR TULUHAH-E,Occurrence,Unclassified,Other / unclassified,Copper,,40.84119444,25.72727778,Afif
+MODS 0933,JIBAL MUSAYNIAT-SW5 (JABAL MUSAYNA'AH),Occurrence,Unclassified,Other / unclassified,Iron,Copper,40.77186111,25.75644444,Hulayfah
+MODS 0927,JIBAL MUSAYNIAT (JABAL AT TUWAYN),Prospect,Unclassified,Other / unclassified,Iron,Copper,40.78313889,25.77519444,Hulayfah
+MODS 0882,NAKHLAH (JABAL NAKHL),Occurrence,Unclassified,Other / unclassified,Copper,,40.96147222,25.78358333,Afif
+MODS 0928,JIBAL AT TIN (JABAL AT TUWAYN),Prospect,Unclassified,Other / unclassified,Iron,Copper,40.79566667,25.78419444,Hulayfah
+MODS 0931,JIBAL MUSAYNIAT-NW (JABAL MUSAYNA'AH),Occurrence,Unclassified,Other / unclassified,Iron,Gold; Copper; Zinc,40.77063889,25.80077778,Hulayfah
+MODS 0932,JIBAL AT TUWAYN-SW,Occurrence,Unclassified,Other / unclassified,Copper,Lead; Zinc,40.78527778,25.80705556,Hulayfah
+MODS 0519,WADI ASH SHUAYLA-NE(WADI SHAELA),Occurrence,Unclassified,Other / unclassified,Gossan,Copper; Zinc; Lead,41.40369444,25.64111111,Afif
+MODS 0514,WADI KHUWAYSH (WADI AL ABUB),Occurrence,Unclassified,Other / unclassified,Gossan,Lead; Gold; Silver; Copper,41.38138889,25.6525,Afif
+MODS 0567,JIBAL AL KHUYAYSHAT-N1(JABAL AR RUWEISH),Occurrence,Unclassified,Other / unclassified,Gossan,Copper; Lead; Zinc,41.33938889,25.65538889,Afif
+MODS 0518,WADI KHUWAYSH-N(WADI AL ABUB),Prospect,Unclassified,Other / unclassified,Copper,Zinc,41.38375,25.67719444,Afif
+MODS 0545,ASMAR AL ISHAR(JABAL AL ACHAR),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Copper,41.2255,25.84594444,Afif
+MODS 0394,JABAL AL HUMAYMAH(JUMAYMAH NORTH,Occurrence,Unclassified,Other / unclassified,Copper,Lead; Zinc,41.60972222,25.30916667,Afif
+MODS 0543,JIBAL ASH SHUMT-W(JABAL ASFAR),Occurrence,Unclassified,Other / unclassified,Copper,,41.46194444,25.50033333,Afif
+MODS 0544,JIBAL IFAYYAH (JABAL NUQRAH),Occurrence,Unclassified,Other / unclassified,Copper,,41.41666667,25.55555556,Afif
+MODS 0564,SUFRAN AN NAQRAH AL JANUBIYAH-S(NUQRAH),Occurrence,Unclassified,Other / unclassified,Copper,Silver; Zinc; Gold; Lead,41.46111111,25.57361111,Afif
+MODS 0560,SUMR AN NUQRAH(NUQRAH),Occurrence,Unclassified,Other / unclassified,Copper,Molybdenum; Zinc,41.42916667,25.57916667,Afif
+MODS 0563,SUFRAN AN NAQRAH AL JANUBIYAH(NUQRAH),Occurrence,Unclassified,Other / unclassified,Copper,Zinc,41.45555556,25.58194444,Afif
+MODS 0013,AN NAQRAH SOUTH (NUQRAH SOUTH),Deposit,Volcanic massive sulfide (VMS),VMS / volcanogenic,Copper,Silver; Zinc; Gold; Lead,41.44302778,25.59438889,Afif
+MODS 0565,SHAIB AN NAQRAH-SE,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Silver; Lead; Zinc; Gold,41.45022222,25.60652778,Afif
+MODS 0552,SHAIB AN NAQRAH-S,Prospect,Unclassified,Other / unclassified,Gossan,Copper; Zinc,41.4395,25.61311111,Afif
+MODS 0551,SHAIB AN NAQRAH,Occurrence,Unclassified,Other / unclassified,Copper,,41.44027778,25.61708333,Afif
+MODS 0014,AN NAQRAH NORTH,Deposit,Volcanic massive sulfide (VMS),VMS / volcanogenic,Copper,Silver; Zinc; Gold; Lead,41.44038889,25.64080556,Afif
+MODS 0556,SUFRAN ANAQRAH-SE1(NUQRAH),Occurrence,Unclassified,Other / unclassified,Copper,Iron,41.45527778,25.64888889,Afif
+MODS 0555,SUFRAN ANAQRAH-E (NUQRAH),Occurrence,Unclassified,Other / unclassified,Copper,Molybdenum; Zinc,41.45188889,25.65683333,Afif
+MODS 0537,SUFRAN ANAQRAH-NE(NUQRAH),Occurrence,Unclassified,Other / unclassified,Copper,Zinc,41.45211111,25.66269444,Afif
+MODS 0384,JABAL AL HUMAYMAH(JABAL AR RHADAH),Occurrence,Unclassified,Other / unclassified,Copper,,41.65983333,25.66575,Afif
+MODS 0554,SUFRAN ANAQRAH-N(NUQRAH),Occurrence,Unclassified,Other / unclassified,Copper,Molybdenum; Silver; Gold; Fluorite,41.45466667,25.67455556,Afif
+MODS 0553,SUFRAN ANAQRAH-NW(NUQRAH),Prospect,Unclassified,Other / unclassified,Gossan,Copper; Zinc,41.43055556,25.69027778,Afif
+MODS 0549,SHAIB DULAYAT SILIM(JABAL AL MUSAMAH),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Silver; Lead; Copper; Zinc,41.49233333,25.78047222,Afif
+MODS 0546,DULAYAT SILIM(JABAL AL MUSAMAH),Occurrence,Unclassified,Other / unclassified,Gold,Copper,41.47822222,25.78925,Afif
+MODS 0405,SUKHAYBRAH (SUKHAYBARAT AL GHARBIYAH),Open pit mine,Auriferous quartz-vein,Vein / shear-zone,Gold,Silver; Copper,41.95416667,25.45416667,Afif
+MODS 4568,MISHASH AR RAFI,Occurrence,Unclassified,Other / unclassified,Copper,Zinc,41.95291667,26.08097222,Afif
+MODS 4270,IBLAT AR RIHAYL-SW (WADI SHA),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.975,26.11722222,Afif
+MODS 0550,DULAYAT SILIM-N(AL MUSAMAH),Occurrence,Auriferous quartz-vein,Vein / shear-zone,Gold,Silver; Copper; Tungsten,41.46647222,25.80463889,Afif
+MODS 0547,JABAL AJAJAN,Occurrence,Unclassified,Other / unclassified,Copper,,41.44852778,25.94244444,Afif
+MODS 3903,DIL AL GHARRA (AL GHARRA),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Quartz,Copper; Gossan,41.50180556,26.19194444,Ha’il
+MODS 4326,DIL AL GHARRA-NW (JABAL AL GHARRAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Silver,41.50180556,26.19194444,Ha’il
+MODS 3899,DILAN SUMAR AL HAR-S (AL JAYB),Occurrence,Volcanic,VMS / volcanogenic,Copper,,41.90744444,26.91536111,Ha’il
+MODS 3104,DILAN SUMAR AL HAR (JABAL AQAB),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Gold; Silver; Lead,41.89588889,26.92427778,Ha’il
+MODS 3943,NUFUD AL KHUTAYM (MIBARI SOUTH),Occurrence,Unclassified,Other / unclassified,Copper,Silver; Gold,42.62594444,25.64641667,Afif
+MODS 3944,MIBARI,Prospect,Porphyry Cu-Au-Mo,Porphyry,Copper,Molybdenum; Gold,42.5705,25.67041667,Afif
+MODS 3941,AL KHAYMAH,Prospect,( Low - sulfide Au- quartz veine); Quartz pebble conglomerate Au-u,Vein / shear-zone,Gold,Copper,42.50288889,25.67777778,Afif
+MODS 4217,AL HAJRAH-S (SILSILAH SOUTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Tungsten,Tin; Zinc; Silver; Copper; Lead,42.67780556,26.09180556,Afif
+MODS 3270,SHAIB AL JIFRAH (KHIDAR),Occurrence,Unclassified,Other / unclassified,Gold,Copper; Silver,42.19311111,26.28791667,Afif
+MODS 3672,SHAIB ABU KHARIT (HIBSHI QUARTZ VEINS),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Molybdenum,Copper,42.1765,26.30211111,Afif
+MODS 4216,AL HAJRAH-E (SILSILAH EAST),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Silver; Lead; Zinc,42.67355556,26.09716667,Afif
+MODS 3673,SHAIB MUDAYSIS-N (JABAL AT TIN SKARN),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Tin; Molybdenum,42.35833333,26.30483333,Afif
+MODS 3274,SHAIB MUDAYSIS (AN NIMRIYAH SOUTH),Occurrence,Unclassified,Other / unclassified,Copper,Lead,42.35791667,26.30611111,Afif
+MODS 3107,JIBAL AL KHIDAR,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Iron,Copper; Silver,42.17277778,26.31161111,Afif
+MODS 1264,SIMIRA (SAMIRAH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Gold,Copper; Lead; Zinc,42.15016667,26.54041667,Ha’il
+MODS 4508,JIBAL UMM QURYYAT - NW (NORTH QURRYAT),Occurrence,Unclassified,Other / unclassified,Copper,Nickel; Arsenic; Gold,36.61605556,26.25177778,Midyan
+MODS 2097,WADI AL JIDH (WADI JAD'HE),Occurrence,Volcanic,VMS / volcanogenic,Copper,Zinc,37.66666667,26.3,Hijaz
+MODS 0541,JIBAL ASH SHIZAM  (ASH SHIZM AREA),Prospect,Volcanic massive sulfide (VMS); Volcanic,VMS / volcanogenic,Copper,Silver; Zinc,37.54041667,26.45458333,Midyan
+MODS 0657,JIBAL AS SUDAH (JABAL AS SUDA),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Gold,38.12291667,26.31611111,Hijaz
+MODS 0661,JIBAL AS SUDAH-N (JABAL AS SUDA),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Silver; Gold,38.11888889,26.32352778,Hijaz
+MODS 0938,JIBAL MUSAYNIAT-N (WADI AT TUWAYN),Occurrence,Unclassified,Other / unclassified,Iron,Silver; Copper; Zinc; Gold,40.79133333,25.82783333,Afif
+MODS 0936,JIBAL MUSAYNIAT-N1 (WADI AT TUWAYN),Occurrence,Unclassified,Other / unclassified,Iron,Zinc; Copper,40.78902778,25.84163889,Afif
+MODS 0890,JIBAL AT TUWAYN-N (JABAL AFNA),Occurrence,Unclassified,Other / unclassified,Copper,Silver; Zinc,40.80738889,25.84386111,Afif
+MODS 0895,JABAL AL MARKUZ (JABAL AFNA),Occurrence,Unclassified,Other / unclassified,Iron,Silver; Zinc; Copper,40.82638889,25.87916667,Afif
+MODS 0954,MUSAYNIAT-N2 (MUSAYNA'AH NORTH),Occurrence,Unclassified,Other / unclassified,Copper,Iron,40.73141667,25.75888889,Hulayfah
+MODS 0953,MUSAYINAT-N4 (MUSAYNA'AH NORTH),Occurrence,Unclassified,Other / unclassified,Copper,Silver; Zinc; Iron,40.72977778,25.76088889,Hulayfah
+MODS 0891,WADI AL MAKHRUQ (WADI HULAYFAH),Occurrence,Unclassified,Other / unclassified,Copper,Silver; Zinc,40.68558333,25.85327778,Hulayfah
+MODS 0530,JIBAL MIGID(JABAL UMM ABAL),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,41.02441667,25.91430556,Afif
+MODS 0531,JIBAL UMM QAYF (JABAL UMM ABAL),Occurrence,Unclassified,Other / unclassified,Lead,Silver; Gold; Zinc; Copper,41.06633333,25.93430556,Afif
+MODS 3036,JADHIBAT AL AFRA-SE,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Lead; Gold,40.89633333,26.13033333,Afif
+MODS 3034,JADHIBAT AL AFRA-SE2,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Lead; Zinc,40.87308333,26.16011111,Afif
+MODS 3037,JADHIBAT AL AFRA-SE4,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,40.81769444,26.16025,Hulayfah
+MODS 1274,JADHIBAT AL AFRA,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Lead; Gold,40.78730556,26.21155556,Afif
+MODS 1588,AR RAWD,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Fluorite,40.66605556,26.16977778,Hulayfah
+MODS 3900,SAMRA ASSAF,Occurrence,Volcanic,VMS / volcanogenic,Copper,,40.51730556,26.32127778,Hulayfah
+MODS 4222,JIBAL WASMAH-N,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Fluorite,Copper; Iron,40.96283333,26.30677778,Ha’il
+MODS 3038,DARGHAT-SW(ZARGHAT SOUTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Lead; Zinc; Silver,40.50883333,26.35413889,Hulayfah
+MODS 1425,WADI AL KHANTAQI SOUTH (WADI MEHO,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Silver; Zinc,36.25391667,27.30405556,Midyan
+MODS 1426,WADI AL-KHANTAQI(WADI MATTELIAN),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc,36.28208333,27.33852778,Midyan
+MODS 1231,JABAL HARAL (AL MUGHR),Occurrence,Unclassified,Other / unclassified,Copper,,36.43194444,27.31611111,Midyan
+MODS 1230,TALAT UMM RUMAYTH-SE (AL MUGHR),Occurrence,Unclassified,Other / unclassified,Copper,,36.40194444,27.33888889,Midyan
+MODS 1228,"TALAT UMM RUMAYTH-SE1 (AL MUGHR,RAYDAN AREA)",Occurrence,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Copper,,36.38888889,27.35,Midyan
+MODS 1229,TALAT UMM RUMAYTH-SE2 (AL MUGHR),Occurrence,Unclassified,Other / unclassified,Copper,,36.38111111,27.35111111,Midyan
+MODS 1233,TALAT UMM RUMAYTH-NE (AL MUGHR),Occurrence,Unclassified,Other / unclassified,Copper,,36.37111111,27.35611111,Midyan
+MODS 1225,SHUWAQ-S (SHAWAQ),Occurrence,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Copper,,36.48805556,27.38916667,Midyan
+MODS 1227,SHUWAQ-E(SHAWAQ),Occurrence,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Copper,,36.51194444,27.39333333,Midyan
+MODS 1226,WADI SHUWAQ-E1 (SHAWAQ),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,36.50805556,27.39444444,Midyan
+MODS 1223,SHUWAQ-S1 (SHAWAQ),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,36.49305556,27.39638889,Midyan
+MODS 1222,SHUWAQ-SE (SHAWAQ),Occurrence,Volcanic,VMS / volcanogenic,Copper,,36.49,27.41694444,Midyan
+MODS 1224,"SHUWAQ -SE1 (SHAWAQNRAYDAN AREA,PCR 8))",Occurrence,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Copper,,36.49305556,27.41861111,Midyan
+MODS 1217,SHUWAQ-SW (SHAWAQ),Occurrence,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Copper,,36.46888889,27.42055556,Midyan
+MODS 1221,SHUWAQ-SE2(SHAWAQ),Occurrence,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Copper,,36.49111111,27.42055556,Midyan
+MODS 1218,SHUWAQ-SW1 (SHAWAQ),Occurrence,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Copper,,36.46611111,27.42222222,Midyan
+MODS 1219,SHUWAQ-E3 (SHAWAQ),Occurrence,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Copper,,36.48611111,27.42305556,Midyan
+MODS 1220,SHUWAQ-E2 (SHAWAQ),Occurrence,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Copper,,36.48805556,27.42305556,Midyan
+MODS 1215,SHUWAQ (SHAWAQ),Occurrence,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Copper,Zinc; Silver,36.49091667,27.42358333,Midyan
+MODS 1232,TALAT UMM RUMAYTH-SE3 (AL MUGHR),Occurrence,Unclassified,Other / unclassified,Copper,,36.36111111,27.36111111,Midyan
+MODS 1234,TALAT UMM RUMAYTH-SE4 (AL MUGHR),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,36.33888889,27.36666667,Midyan
+MODS 1216,BIR SHUBAYKAN (AL MUGHR),Occurrence,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Copper,,36.34452778,27.37183333,Midyan
+MODS 1190,TALAT UMM RUMAYTH (WADI SHBEKAHN),Occurrence,Volcanic; Hydrothermal,"Hydrothermal, unspecified",Copper,Silver; Zinc,36.35347222,27.37219444,Midyan
+MODS 4958,JABAL AL KHUNSUR (KHUM AL KHUMSAK),Occurrence,Volcanic,VMS / volcanogenic,Copper,Gold,36.22363889,27.47886111,Midyan
+MODS 3327,WADI AL QATTAR (WADI HUJAIL),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,Silver; Zinc; Gold,36.17963889,27.49258333,Midyan
+MODS 3312,AL QAHAD (AS SADD),Occurrence,Unclassified,Other / unclassified,Copper,Zinc; Molybdenum,35.79397222,28.0,Midyan
+MODS 2484,SHARMAH (ASH SHARMAH NW),Occurrence,Unclassified,Other / unclassified,Copper,Lead,35.25386111,28.04444444,Midyan
+MODS 1055,WADI ASH SHIRMAH,Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,35.4,28.08333333,Midyan
+MODS 2485,ARAYQ AL KUFFAR(AYNUNAH),Occurrence,Unclassified,Other / unclassified,Copper,Lead,35.16111111,28.09055556,Midyan
+MODS 2486,ARAYQ AL KUFFAR-E (AYNUNAH),Occurrence,Unclassified,Other / unclassified,Copper,,35.16666667,28.09055556,Midyan
+MODS 2487,ARAYQ AL KUFFAR-E1(AYNUNAH),Occurrence,Unclassified,Other / unclassified,Copper,,35.18091667,28.09077778,Midyan
+MODS 1056,MUZAIBIYAH (MUZUBIA),Prospect,Hydrothermal,"Hydrothermal, unspecified",Zinc,Copper; Lead,35.38366667,28.09483333,Midyan
+MODS 1058,"WADI AYNUNAH (KHURAYBAH,NW)",Occurrence,Unclassified,Other / unclassified,Copper,,35.16666667,28.11666667,Midyan
+MODS 3314,JABAL AL  MARW-S,Occurrence,Unclassified,Other / unclassified,Molybdenum,Copper; Lead; Zinc,35.41416667,28.14233333,Midyan
+MODS 1054,WADI ABU QUSAYBAH(JABAL ZUHD SOUTH),Occurrence,Hydrothermal,"Hydrothermal, unspecified",Copper,,35.28333333,28.23333333,Midyan
+MODS 3320,JABAL AZ ZUKRAH(WADI HAWJA),Occurrence,Unclassified,Other / unclassified,Copper,,35.75005556,28.35608333,Midyan
+MODS 2491,JABAL FAYYAH,Occurrence,Unclassified,Other / unclassified,Copper,,34.74966667,28.38136111,Midyan
+MODS 3318,WADI AL HAMDAH-W,Occurrence,Volcanic,VMS / volcanogenic,Barites,Copper,34.79883333,28.419,Midyan
+MODS 3324,WADI MUWASS-N (WADI AMLASS),Occurrence,Unclassified,Other / unclassified,Copper,,35.28461111,28.56491667,Midyan
+MODS 3325,JABAL AS SABIL,Occurrence,Mafic and ultramafic intrustions,Other / unclassified,Manganese,Copper; Iron; Titanium,34.91666667,28.56666667,Midyan
+MODS 2791,JABAL AL QALLUM (M'SAYL AREA),Occurrence,Sedimentary rocks,Other / unclassified,Molybdenum,Copper; Zirconium; Lithium; Beryllium; Boron,35.33333333,28.58333333,Midyan

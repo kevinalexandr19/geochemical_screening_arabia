@@ -1,0 +1,14 @@
+# Versions used for the published run (Python 3.13)
+numpy==2.5.3
+pandas==3.0.5
+pyarrow==26.0.1
+geopandas==1.2.0
+shapely==2.2.0
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+openpyxl==3.1.5
+# Stage 2 (catchments)
+rasterio==1.5.2
+pysheds==0.5
+numba==0.68.1

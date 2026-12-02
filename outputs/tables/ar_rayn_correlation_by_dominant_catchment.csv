@@ -1,0 +1,9 @@
+split,cls,n,n_blocks,pair,r,lo,hi
+dominant catchment group,Al Amar group,154,24,Cu-Au,0.22946779985560398,-0.05178481096091852,0.45575102996518246
+dominant catchment group,Al Amar group,154,24,Cu-Zn,0.49680045655158356,0.23906760027922475,0.7201124701055955
+dominant catchment group,felsic intermediate intrusions,425,26,Cu-Au,0.439978483704852,0.23773099070359163,0.6177587164304166
+dominant catchment group,felsic intermediate intrusions,425,26,Cu-Zn,0.7283282397351398,0.5774626021612566,0.8328378662938402
+dominant catchment group,mafic ultramafic intrusions,42,17,Cu-Au,0.6605550097344837,0.4195885873556438,0.8277872475429345
+dominant catchment group,mafic ultramafic intrusions,42,17,Cu-Zn,0.5539640673956711,0.2149952541579468,0.7874082839230865
+difference,at least half Al Amar group minus other catchments,656,28,Cu-Au,-0.2315380513416312,-0.4870840370498086,0.006585684460486674
+difference,at least half Al Amar group minus other catchments,656,28,Cu-Zn,-0.25028201804539485,-0.5135341764683439,-0.03081420090810891

@@ -1,0 +1,11 @@
+# Input data (not redistributed; see README)
+SGS_geochemistry_raw.parquet
+SGS_geology_250k.parquet
+mineral_occurrences/
+dem/
+world_10m/
+countries_10m/
+arabian_shield_area/
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/

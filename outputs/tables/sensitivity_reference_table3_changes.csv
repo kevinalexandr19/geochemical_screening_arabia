@@ -1,0 +1,90 @@
+Terrane,Stage,El,before,after,variant
+Ad Dawadimi,Low,Au,not listed,resolved,sym36
+Ad Dawadimi,High,S,unresolved,resolved,sym36
+Ar Rayn,Low,W,not listed,unresolved,sym36
+Ar Rayn,Intermediate,W,not listed,unresolved,sym36
+Asir,High,Ag,not listed,unresolved,sym36
+Asir,High,Te,not listed,unresolved,sym36
+Ha’il,Low,S,not listed,unresolved,sym36
+Hijaz,Low,S,not listed,resolved,sym36
+Hijaz,High,Au,not listed,unresolved,sym36
+Hijaz,High,Te,not listed,unresolved,sym36
+Hulayfah,Low,Te,not listed,unresolved,sym36
+Hulayfah,Low,Zn,unresolved,resolved,sym36
+Jiddah,Low,Te,unresolved,resolved,sym36
+Jiddah,High,Mo,unresolved,resolved,sym36
+Jiddah,High,S,not listed,unresolved,sym36
+Jiddah,High,Te,unresolved,resolved,sym36
+Jiddah,High,Zn,unresolved,resolved,sym36
+Ad Dawadimi,Low,Au,not listed,unresolved,clr43
+Ar Rayn,Intermediate,W,not listed,unresolved,clr43
+Hulayfah,Low,S,unresolved,not listed,clr43
+Hulayfah,High,Zn,unresolved,not listed,clr43
+Jiddah,Low,Te,unresolved,resolved,clr43
+Jiddah,High,Mo,unresolved,resolved,clr43
+Jiddah,High,S,not listed,unresolved,clr43
+Jiddah,High,Te,unresolved,resolved,clr43
+Midyan,High,S,unresolved,not listed,clr43
+Ad Dawadimi,Low,Sb,resolved,not listed,clr11
+Ad Dawadimi,Low,Te,not listed,unresolved,clr11
+Ad Dawadimi,Intermediate,Ag,resolved,not listed,clr11
+Ad Dawadimi,Intermediate,Sb,resolved,not listed,clr11
+Ad Dawadimi,High,S,unresolved,resolved,clr11
+Ad Dawadimi,High,Sn,not listed,unresolved,clr11
+Ad Dawadimi,High,Te,not listed,unresolved,clr11
+Ad Dawadimi,High,W,not listed,unresolved,clr11
+Afif,High,Au,resolved,not listed,clr11
+Afif,High,S,not listed,unresolved,clr11
+Afif,High,Sn,not listed,resolved,clr11
+Ar Rayn,Low,Au,resolved,unresolved,clr11
+Ar Rayn,Intermediate,Au,resolved,unresolved,clr11
+Ar Rayn,Intermediate,Zn,not listed,unresolved,clr11
+Ar Rayn,High,Au,unresolved,not listed,clr11
+Ar Rayn,High,Mo,not listed,resolved,clr11
+Ar Rayn,High,Sn,not listed,resolved,clr11
+Ar Rayn,High,W,not listed,unresolved,clr11
+Ar Rayn,High,Zn,not listed,unresolved,clr11
+Asir,Low,Au,resolved,not listed,clr11
+Asir,Low,Te,resolved,not listed,clr11
+Asir,Intermediate,Au,resolved,not listed,clr11
+Asir,Intermediate,Sn,not listed,resolved,clr11
+Asir,Intermediate,Te,resolved,not listed,clr11
+Asir,High,Sn,not listed,resolved,clr11
+Ha’il,Low,S,not listed,unresolved,clr11
+Ha’il,Intermediate,Sb,resolved,not listed,clr11
+Ha’il,High,Au,unresolved,not listed,clr11
+Ha’il,High,Te,unresolved,not listed,clr11
+Ha’il,High,W,unresolved,not listed,clr11
+Ha’il,High,Zn,not listed,resolved,clr11
+Hijaz,Low,Au,resolved,not listed,clr11
+Hijaz,Low,S,not listed,resolved,clr11
+Hijaz,Intermediate,Au,resolved,not listed,clr11
+Hijaz,Intermediate,Sn,not listed,resolved,clr11
+Hijaz,High,Sn,not listed,resolved,clr11
+Hulayfah,Low,S,unresolved,resolved,clr11
+Hulayfah,Low,Te,not listed,unresolved,clr11
+Hulayfah,Low,Zn,unresolved,resolved,clr11
+Hulayfah,Intermediate,S,not listed,unresolved,clr11
+Hulayfah,Intermediate,Te,not listed,unresolved,clr11
+Hulayfah,Intermediate,Zn,unresolved,resolved,clr11
+Hulayfah,High,S,not listed,resolved,clr11
+Hulayfah,High,Sn,not listed,unresolved,clr11
+Hulayfah,High,Zn,unresolved,resolved,clr11
+Jiddah,Low,Au,resolved,not listed,clr11
+Jiddah,Low,Sn,not listed,resolved,clr11
+Jiddah,Low,Te,unresolved,not listed,clr11
+Jiddah,Intermediate,Au,resolved,not listed,clr11
+Jiddah,Intermediate,S,not listed,unresolved,clr11
+Jiddah,Intermediate,Sn,not listed,resolved,clr11
+Jiddah,Intermediate,Te,unresolved,not listed,clr11
+Jiddah,High,Ag,unresolved,not listed,clr11
+Jiddah,High,Au,resolved,not listed,clr11
+Jiddah,High,Bi,unresolved,not listed,clr11
+Jiddah,High,Mo,unresolved,not listed,clr11
+Jiddah,High,S,not listed,resolved,clr11
+Jiddah,High,Sn,not listed,resolved,clr11
+Jiddah,High,Te,unresolved,not listed,clr11
+Jiddah,High,Zn,unresolved,resolved,clr11
+Midyan,Low,Au,resolved,not listed,clr11
+Midyan,High,Sn,not listed,resolved,clr11
+Hijaz,Intermediate,Au,resolved,unresolved,au_replaced

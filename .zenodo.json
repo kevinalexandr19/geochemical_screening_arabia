@@ -1,0 +1,14 @@
+{
+  "title": "Terrane-scale screening of copper–pathfinder associations in Arabian Shield stream sediments: code and results",
+  "upload_type": "software",
+  "description": "<p>Jupyter notebook and results for the manuscript <em>Terrane-scale screening of copper–pathfinder associations in Arabian Shield stream sediments: implications for Cu–Au exploration</em>. The notebook reproduces every table, figure and number in the main text and supplementary material from the Geochemical Survey of the Arabian Shield (GSAS) stream-sediment data. Input data from the Saudi Geological Survey and the Copernicus DEM are not redistributed.</p><p>Code: MIT License. Results in the outputs folder: CC BY 4.0 (see LICENSE-data).</p>",
+  "creators": [
+    {"name": "Gomez, Kevin Alexander", "affiliation": "Khalifa University of Science and Technology"},
+    {"name": "Koeshidayatullah, Ardiansyah"},
+    {"name": "Zoheir, Basem"},
+    {"name": "Gamaleldien, Hamed"}
+  ],
+  "license": "MIT",
+  "keywords": ["Arabian Shield", "stream-sediment geochemistry", "compositional data analysis", "copper exploration", "Ar Rayn terrane", "catchment analysis"],
+  "version": "1.0.0"
+}
