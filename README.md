@@ -1,5 +1,7 @@
 # Terrane-scale screening of copper–pathfinder associations in Arabian Shield stream sediments
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24763800.svg)](https://doi.org/10.5281/zenodo.24763800)
+
 Code and results for the manuscript *Terrane-scale screening of copper–pathfinder associations in Arabian Shield stream sediments: implications for Cu–Au exploration* (Gomez, Koeshidayatullah, Zoheir, Gamaleldien).
 
 `GSAS_Cu_screening_reproducibility.ipynb` reproduces every table, figure and number in the main text and the supplementary material from the Geochemical Survey of the Arabian Shield (GSAS) stream-sediment data. The notebook is stored with its outputs, so it can be read on GitHub without running it.
@@ -72,4 +74,4 @@ Random seeds are fixed. The bootstrap, permutation and catchment blocks take mos
 
 ## Citation
 
-If you use this code or these results, cite the article and this repository (see `CITATION.cff`, or use "Cite this repository" on GitHub).
+If you use this code or these results, cite the article and this repository: Gomez, K. A., Koeshidayatullah, A., Zoheir, B., Gamaleldien, H. (2026). Terrane-scale screening of copper–pathfinder associations in Arabian Shield stream sediments: code and results (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24763800 (see also `CITATION.cff`, or "Cite this repository" on GitHub).

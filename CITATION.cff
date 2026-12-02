@@ -13,6 +13,7 @@ authors:
   - family-names: Gamaleldien
     given-names: Hamed
 version: 1.0.0
+doi: 10.5281/zenodo.24763800
 date-released: 2026-12-03
 license: MIT
 repository-code: "https://github.com/kevinalexandr19/geochemical_screening_arabia"
