@@ -14,7 +14,6 @@ Hulayfah,Low,Zn,unresolved,resolved,sym36
 Jiddah,Low,Te,unresolved,resolved,sym36
 Jiddah,High,Mo,unresolved,resolved,sym36
 Jiddah,High,S,not listed,unresolved,sym36
-Jiddah,High,Te,unresolved,resolved,sym36
 Jiddah,High,Zn,unresolved,resolved,sym36
 Ad Dawadimi,Low,Au,not listed,unresolved,clr43
 Ar Rayn,Intermediate,W,not listed,unresolved,clr43
@@ -23,7 +22,6 @@ Hulayfah,High,Zn,unresolved,not listed,clr43
 Jiddah,Low,Te,unresolved,resolved,clr43
 Jiddah,High,Mo,unresolved,resolved,clr43
 Jiddah,High,S,not listed,unresolved,clr43
-Jiddah,High,Te,unresolved,resolved,clr43
 Midyan,High,S,unresolved,not listed,clr43
 Ad Dawadimi,Low,Sb,resolved,not listed,clr11
 Ad Dawadimi,Low,Te,not listed,unresolved,clr11
@@ -83,7 +81,7 @@ Jiddah,High,Bi,unresolved,not listed,clr11
 Jiddah,High,Mo,unresolved,not listed,clr11
 Jiddah,High,S,not listed,resolved,clr11
 Jiddah,High,Sn,not listed,resolved,clr11
-Jiddah,High,Te,unresolved,not listed,clr11
+Jiddah,High,Te,resolved,not listed,clr11
 Jiddah,High,Zn,unresolved,resolved,clr11
 Midyan,Low,Au,resolved,not listed,clr11
 Midyan,High,Sn,not listed,resolved,clr11
