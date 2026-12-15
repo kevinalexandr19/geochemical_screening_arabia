@@ -1,6 +1,6 @@
 # Copper–pathfinder associations in Arabian Shield stream sediments: terrane-scale screening for Cu–Au exploration
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24763800.svg)](https://doi.org/10.5281/zenodo.24763800)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24763799.svg)](https://doi.org/10.5281/zenodo.24763799)
 
 Code and results for the manuscript *Copper–pathfinder associations in Arabian Shield stream sediments: terrane-scale screening for Cu–Au exploration* (Gomez, Koeshidayatullah, Zoheir, Gamaleldien).
 
@@ -74,4 +74,4 @@ Random seeds are fixed. The bootstrap, permutation and catchment blocks take mos
 
 ## Citation
 
-If you use this code or these results, cite the article and this repository: Gomez, K. A., Koeshidayatullah, A., Zoheir, B., Gamaleldien, H. (2026). Copper–pathfinder associations in Arabian Shield stream sediments: code and results. Zenodo. https://doi.org/10.5281/zenodo.24763800 (see also `CITATION.cff`, or "Cite this repository" on GitHub).
+If you use this code or these results, cite the article and this repository: Gomez, K. A., Koeshidayatullah, A., Zoheir, B., Gamaleldien, H. (2026). Copper–pathfinder associations in Arabian Shield stream sediments: code and results. Zenodo. https://doi.org/10.5281/zenodo.24763799 (see also `CITATION.cff`, or "Cite this repository" on GitHub).
